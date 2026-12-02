@@ -29,7 +29,8 @@ Vh h, phi, gradWNorm;
 
 for (int stage = 0; stage <= 9; stage++) {
     n = 1.0 - 0.1 * stage;
-    cout << "n = " << n << endl;
+    cout << "stage = " << stage
+         << " , n = " << n << endl;
 
     // Initialisation
     w = 0;
