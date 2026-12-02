@@ -24,7 +24,7 @@ real cpu = clock();
 
 
 for (int stage = 0; stage <= 9; stage++) {
-    n = 1.0 - 0.1 * stage;
+    n = 0.1 - 0.01 * stage;
     cout << "stage = " << stage
          << " , n = " << n << endl;
 

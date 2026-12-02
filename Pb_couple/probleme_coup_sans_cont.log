@@ -1,0 +1,5359 @@
+alpha = 0
+stage = 0 , n = 1
+Iteration 1 : errW = 0.23125 , errT = 108.141 , errMu = 0
+ , alpha = 0
+ , n = 1
+Iteration 2 : errW = 0 , errT = 0 , errMu = 0
+ , alpha = 0
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.076574 , errT = 2.88115 , errMu = 154.947
+ , alpha = 0
+ , n = 0.94
+Iteration 2 : errW = 0.137563 , errT = 2.56688 , errMu = 146.121
+ , alpha = 0
+ , n = 0.94
+Iteration 3 : errW = 0.0135991 , errT = 0.253341 , errMu = 5.02433
+ , alpha = 0
+ , n = 0.94
+Iteration 4 : errW = 0.000841897 , errT = 0.0156765 , errMu = 0.293076
+ , alpha = 0
+ , n = 0.94
+Iteration 5 : errW = 5.05809e-05 , errT = 0.000941795 , errMu = 0.017582
+ , alpha = 0
+ , n = 0.94
+Iteration 6 : errW = 3.03404e-06 , errT = 5.64962e-05 , errMu = 0.00105591
+ , alpha = 0
+ , n = 0.94
+Iteration 7 : errW = 1.81995e-07 , errT = 3.38918e-06 , errMu = 6.34052e-05
+ , alpha = 0
+ , n = 0.94
+Iteration 8 : errW = 1.09175e-08 , errT = 2.03329e-07 , errMu = 3.80685e-06
+ , alpha = 0
+ , n = 0.94
+Iteration 9 : errW = 6.54955e-10 , errT = 1.2199e-08 , errMu = 2.28541e-07
+ , alpha = 0
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.025356 , errT = 3.79094 , errMu = 622.879
+ , alpha = 0
+ , n = 0.88
+Iteration 2 : errW = 0.148299 , errT = 2.77008 , errMu = 590.472
+ , alpha = 0
+ , n = 0.88
+Iteration 3 : errW = 0.0449826 , errT = 0.838946 , errMu = 22.1113
+ , alpha = 0
+ , n = 0.88
+Iteration 4 : errW = 0.00611968 , errT = 0.114062 , errMu = 2.34411
+ , alpha = 0
+ , n = 0.88
+Iteration 5 : errW = 0.000745246 , errT = 0.0138896 , errMu = 0.277583
+ , alpha = 0
+ , n = 0.88
+Iteration 6 : errW = 8.95568e-05 , errT = 0.00166927 , errMu = 0.0332885
+ , alpha = 0
+ , n = 0.88
+Iteration 7 : errW = 1.07459e-05 , errT = 0.000200318 , errMu = 0.00399744
+ , alpha = 0
+ , n = 0.88
+Iteration 8 : errW = 1.28924e-06 , errT = 2.40359e-05 , errMu = 0.000480056
+ , alpha = 0
+ , n = 0.88
+Iteration 9 : errW = 1.54683e-07 , errT = 2.88412e-06 , errMu = 5.76453e-05
+ , alpha = 0
+ , n = 0.88
+Iteration 10 : errW = 1.85597e-08 , errT = 3.46083e-07 , errMu = 6.92145e-06
+ , alpha = 0
+ , n = 0.88
+Iteration 11 : errW = 2.22698e-09 , errT = 4.15297e-08 , errMu = 8.3099e-07
+ , alpha = 0
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.00839617 , errT = 4.05478 , errMu = 2036.01
+ , alpha = 0
+ , n = 0.82
+Iteration 2 : errW = 0.114933 , errT = 2.14954 , errMu = 1953.49
+ , alpha = 0
+ , n = 0.82
+Iteration 3 : errW = 0.0764608 , errT = 1.42774 , errMu = 60.2239
+ , alpha = 0
+ , n = 0.82
+Iteration 4 : errW = 0.0180964 , errT = 0.337609 , errMu = 8.17762
+ , alpha = 0
+ , n = 0.82
+Iteration 5 : errW = 0.00342449 , errT = 0.0638816 , errMu = 1.40243
+ , alpha = 0
+ , n = 0.82
+Iteration 6 : errW = 0.000621795 , errT = 0.0116005 , errMu = 0.250486
+ , alpha = 0
+ , n = 0.82
+Iteration 7 : errW = 0.000112069 , errT = 0.0020911 , errMu = 0.0450619
+ , alpha = 0
+ , n = 0.82
+Iteration 8 : errW = 2.0173e-05 , errT = 0.000376459 , errMu = 0.00811626
+ , alpha = 0
+ , n = 0.82
+Iteration 9 : errW = 3.63059e-06 , errT = 6.77605e-05 , errMu = 0.00146202
+ , alpha = 0
+ , n = 0.82
+Iteration 10 : errW = 6.53416e-07 , errT = 1.21964e-05 , errMu = 0.000263343
+ , alpha = 0
+ , n = 0.82
+Iteration 11 : errW = 1.17603e-07 , errT = 2.19532e-06 , errMu = 4.74299e-05
+ , alpha = 0
+ , n = 0.82
+Iteration 12 : errW = 2.11669e-08 , errT = 3.95157e-07 , errMu = 8.54178e-06
+ , alpha = 0
+ , n = 0.82
+Iteration 13 : errW = 3.80986e-09 , errT = 7.1129e-08 , errMu = 1.53822e-06
+ , alpha = 0
+ , n = 0.82
+Iteration 14 : errW = 6.85753e-10 , errT = 1.28035e-08 , errMu = 2.7699e-07
+ , alpha = 0
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00278023 , errT = 4.09753 , errMu = 6303.61
+ , alpha = 0
+ , n = 0.76
+Iteration 2 : errW = 0.0739263 , errT = 1.38459 , errMu = 6114.53
+ , alpha = 0
+ , n = 0.76
+Iteration 3 : errW = 0.0929583 , errT = 1.73801 , errMu = 144.716
+ , alpha = 0
+ , n = 0.76
+Iteration 4 : errW = 0.0355449 , errT = 0.663741 , errMu = 21.1331
+ , alpha = 0
+ , n = 0.76
+Iteration 5 : errW = 0.00957584 , errT = 0.178777 , errMu = 4.5227
+ , alpha = 0
+ , n = 0.76
+Iteration 6 : errW = 0.00236259 , errT = 0.044114 , errMu = 1.05715
+ , alpha = 0
+ , n = 0.76
+Iteration 7 : errW = 0.000570644 , errT = 0.0106568 , errMu = 0.252338
+ , alpha = 0
+ , n = 0.76
+Iteration 8 : errW = 0.000137134 , errT = 0.00256138 , errMu = 0.0605306
+ , alpha = 0
+ , n = 0.76
+Iteration 9 : errW = 3.2917e-05 , errT = 0.000614904 , errMu = 0.0145357
+ , alpha = 0
+ , n = 0.76
+Iteration 10 : errW = 7.89937e-06 , errT = 0.000147581 , errMu = 0.00349114
+ , alpha = 0
+ , n = 0.76
+Iteration 11 : errW = 1.89564e-06 , errT = 3.54187e-05 , errMu = 0.000838452
+ , alpha = 0
+ , n = 0.76
+Iteration 12 : errW = 4.5491e-07 , errT = 8.50036e-06 , errMu = 0.000201352
+ , alpha = 0
+ , n = 0.76
+Iteration 13 : errW = 1.09171e-07 , errT = 2.04008e-06 , errMu = 4.83506e-05
+ , alpha = 0
+ , n = 0.76
+Iteration 14 : errW = 2.61997e-08 , errT = 4.89621e-07 , errMu = 1.16097e-05
+ , alpha = 0
+ , n = 0.76
+Iteration 15 : errW = 6.28773e-09 , errT = 1.17511e-07 , errMu = 2.78755e-06
+ , alpha = 0
+ , n = 0.76
+Iteration 16 : errW = 1.50903e-09 , errT = 2.82031e-08 , errMu = 6.69275e-07
+ , alpha = 0
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.000920622 , errT = 4.0579 , errMu = 19191.5
+ , alpha = 0
+ , n = 0.7
+Iteration 2 : errW = 0.0408606 , errT = 0.766507 , errMu = 18760.8
+ , alpha = 0
+ , n = 0.7
+Iteration 3 : errW = 0.0889501 , errT = 1.66534 , errMu = 345.75
+ , alpha = 0
+ , n = 0.7
+Iteration 4 : errW = 0.0532278 , errT = 0.994834 , errMu = 48.5809
+ , alpha = 0
+ , n = 0.7
+Iteration 5 : errW = 0.0198279 , errT = 0.370442 , errMu = 11.7122
+ , alpha = 0
+ , n = 0.7
+Iteration 6 : errW = 0.00635093 , errT = 0.118665 , errMu = 3.2959
+ , alpha = 0
+ , n = 0.7
+Iteration 7 : errW = 0.00194266 , errT = 0.0363049 , errMu = 0.970968
+ , alpha = 0
+ , n = 0.7
+Iteration 8 : errW = 0.000586069 , errT = 0.0109546 , errMu = 0.289966
+ , alpha = 0
+ , n = 0.7
+Iteration 9 : errW = 0.000176084 , errT = 0.0032918 , errMu = 0.0869374
+ , alpha = 0
+ , n = 0.7
+Iteration 10 : errW = 5.28414e-05 , errT = 0.00098797 , errMu = 0.0260936
+ , alpha = 0
+ , n = 0.7
+Iteration 11 : errW = 1.58522e-05 , errT = 0.000296418 , errMu = 0.00783362
+ , alpha = 0
+ , n = 0.7
+Iteration 12 : errW = 4.75526e-06 , errT = 8.89254e-05 , errMu = 0.00235174
+ , alpha = 0
+ , n = 0.7
+Iteration 13 : errW = 1.42646e-06 , errT = 2.66772e-05 , errMu = 0.000705978
+ , alpha = 0
+ , n = 0.7
+Iteration 14 : errW = 4.27907e-07 , errT = 8.00302e-06 , errMu = 0.000211917
+ , alpha = 0
+ , n = 0.7
+Iteration 15 : errW = 1.28365e-07 , errT = 2.40088e-06 , errMu = 6.36086e-05
+ , alpha = 0
+ , n = 0.7
+Iteration 16 : errW = 3.85079e-08 , errT = 7.20265e-07 , errMu = 1.90918e-05
+ , alpha = 0
+ , n = 0.7
+Iteration 17 : errW = 1.15521e-08 , errT = 2.16081e-07 , errMu = 5.73007e-06
+ , alpha = 0
+ , n = 0.7
+Iteration 18 : errW = 3.46556e-09 , errT = 6.4825e-08 , errMu = 1.71972e-06
+ , alpha = 0
+ , n = 0.7
+Iteration 19 : errW = 1.03966e-09 , errT = 1.94479e-08 , errMu = 5.16114e-07
+ , alpha = 0
+ , n = 0.7
+alpha = 0.001
+stage = 0 , n = 1
+Iteration 1 : errW = 0.245649 , errT = 0.652589 , errMu = 5.16823
+ , alpha = 0.001
+ , n = 1
+Iteration 2 : errW = 9.89569e-05 , errT = 0.00205369 , errMu = 0.0301609
+ , alpha = 0.001
+ , n = 1
+Iteration 3 : errW = 3.15484e-07 , errT = 6.53943e-06 , errMu = 9.47813e-05
+ , alpha = 0.001
+ , n = 1
+Iteration 4 : errW = 1.00412e-09 , errT = 2.08177e-08 , errMu = 3.01746e-07
+ , alpha = 0.001
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.0813705 , errT = 3.10155 , errMu = 141.166
+ , alpha = 0.001
+ , n = 0.94
+Iteration 2 : errW = 0.146615 , errT = 2.77165 , errMu = 137.603
+ , alpha = 0.001
+ , n = 0.94
+Iteration 3 : errW = 0.014876 , errT = 0.282248 , errMu = 4.81626
+ , alpha = 0.001
+ , n = 0.94
+Iteration 4 : errW = 0.000959149 , errT = 0.0184148 , errMu = 0.288918
+ , alpha = 0.001
+ , n = 0.94
+Iteration 5 : errW = 6.00659e-05 , errT = 0.00116645 , errMu = 0.0178803
+ , alpha = 0.001
+ , n = 0.94
+Iteration 6 : errW = 3.758e-06 , errT = 7.35929e-05 , errMu = 0.00111054
+ , alpha = 0.001
+ , n = 0.94
+Iteration 7 : errW = 2.35221e-07 , errT = 4.63503e-06 , errMu = 6.90705e-05
+ , alpha = 0.001
+ , n = 0.94
+Iteration 8 : errW = 1.47272e-08 , errT = 2.91561e-07 , errMu = 4.3004e-06
+ , alpha = 0.001
+ , n = 0.94
+Iteration 9 : errW = 9.22204e-10 , errT = 1.83229e-08 , errMu = 2.67976e-07
+ , alpha = 0.001
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0269439 , errT = 4.10058 , errMu = 581.125
+ , alpha = 0.001
+ , n = 0.88
+Iteration 2 : errW = 0.158504 , errT = 3.00055 , errMu = 555.84
+ , alpha = 0.001
+ , n = 0.88
+Iteration 3 : errW = 0.0485569 , errT = 0.91925 , errMu = 20.8183
+ , alpha = 0.001
+ , n = 0.88
+Iteration 4 : errW = 0.00673357 , errT = 0.128065 , errMu = 2.23147
+ , alpha = 0.001
+ , n = 0.88
+Iteration 5 : errW = 0.000837028 , errT = 0.016018 , errMu = 0.267774
+ , alpha = 0.001
+ , n = 0.88
+Iteration 6 : errW = 0.00010269 , errT = 0.00197506 , errMu = 0.0325904
+ , alpha = 0.001
+ , n = 0.88
+Iteration 7 : errW = 1.25815e-05 , errT = 0.000242899 , errMu = 0.0039755
+ , alpha = 0.001
+ , n = 0.88
+Iteration 8 : errW = 1.54139e-06 , errT = 2.98442e-05 , errMu = 0.000485276
+ , alpha = 0.001
+ , n = 0.88
+Iteration 9 : errW = 1.88851e-07 , errT = 3.66465e-06 , errMu = 5.9261e-05
+ , alpha = 0.001
+ , n = 0.88
+Iteration 10 : errW = 2.31387e-08 , errT = 4.49781e-07 , errMu = 7.23929e-06
+ , alpha = 0.001
+ , n = 0.88
+Iteration 11 : errW = 2.83504e-09 , errT = 5.51827e-08 , errMu = 8.84604e-07
+ , alpha = 0.001
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.00892178 , errT = 4.40621 , errMu = 1909.85
+ , alpha = 0.001
+ , n = 0.82
+Iteration 2 : errW = 0.123233 , errT = 2.33662 , errMu = 1838.35
+ , alpha = 0.001
+ , n = 0.82
+Iteration 3 : errW = 0.0825188 , errT = 1.56331 , errMu = 56.2726
+ , alpha = 0.001
+ , n = 0.82
+Iteration 4 : errW = 0.019756 , errT = 0.374974 , errMu = 7.67477
+ , alpha = 0.001
+ , n = 0.82
+Iteration 5 : errW = 0.0037895 , errT = 0.072203 , errMu = 1.32589
+ , alpha = 0.001
+ , n = 0.82
+Iteration 6 : errW = 0.000697565 , errT = 0.0133396 , errMu = 0.238847
+ , alpha = 0.001
+ , n = 0.82
+Iteration 7 : errW = 0.000127463 , errT = 0.00244445 , errMu = 0.0433717
+ , alpha = 0.001
+ , n = 0.82
+Iteration 8 : errW = 2.32614e-05 , errT = 0.000447073 , errMu = 0.00788937
+ , alpha = 0.001
+ , n = 0.82
+Iteration 9 : errW = 4.24431e-06 , errT = 8.17105e-05 , errMu = 0.00143582
+ , alpha = 0.001
+ , n = 0.82
+Iteration 10 : errW = 7.74409e-07 , errT = 1.49281e-05 , errMu = 0.000261377
+ , alpha = 0.001
+ , n = 0.82
+Iteration 11 : errW = 1.41296e-07 , errT = 2.72648e-06 , errMu = 4.759e-05
+ , alpha = 0.001
+ , n = 0.82
+Iteration 12 : errW = 2.57798e-08 , errT = 4.97843e-07 , errMu = 8.66637e-06
+ , alpha = 0.001
+ , n = 0.82
+Iteration 13 : errW = 4.70348e-09 , errT = 9.08856e-08 , errMu = 1.57842e-06
+ , alpha = 0.001
+ , n = 0.82
+Iteration 14 : errW = 8.58116e-10 , errT = 1.65891e-08 , errMu = 2.87522e-07
+ , alpha = 0.001
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00295421 , errT = 4.47604 , errMu = 5922.66
+ , alpha = 0.001
+ , n = 0.76
+Iteration 2 : errW = 0.0795321 , errT = 1.51068 , errMu = 5753.01
+ , alpha = 0.001
+ , n = 0.76
+Iteration 3 : errW = 0.100618 , errT = 1.90886 , errMu = 134.475
+ , alpha = 0.001
+ , n = 0.76
+Iteration 4 : errW = 0.0387729 , errT = 0.735827 , errMu = 19.6453
+ , alpha = 0.001
+ , n = 0.76
+Iteration 5 : errW = 0.0105489 , errT = 0.200669 , errMu = 4.2218
+ , alpha = 0.001
+ , n = 0.76
+Iteration 6 : errW = 0.00262946 , errT = 0.0501598 , errMu = 0.991994
+ , alpha = 0.001
+ , n = 0.76
+Iteration 7 : errW = 0.000641617 , errT = 0.0122686 , errMu = 0.238208
+ , alpha = 0.001
+ , n = 0.76
+Iteration 8 : errW = 0.000155766 , errT = 0.00298392 , errMu = 0.0575158
+ , alpha = 0.001
+ , n = 0.76
+Iteration 9 : errW = 3.77702e-05 , errT = 0.000724561 , errMu = 0.0139076
+ , alpha = 0.001
+ , n = 0.76
+Iteration 10 : errW = 9.15597e-06 , errT = 0.000175834 , errMu = 0.00336442
+ , alpha = 0.001
+ , n = 0.76
+Iteration 11 : errW = 2.21936e-06 , errT = 4.26571e-05 , errMu = 0.000814055
+ , alpha = 0.001
+ , n = 0.76
+Iteration 12 : errW = 5.37942e-07 , errT = 1.03463e-05 , errMu = 0.000196994
+ , alpha = 0.001
+ , n = 0.76
+Iteration 13 : errW = 1.30386e-07 , errT = 2.50898e-06 , errMu = 4.76762e-05
+ , alpha = 0.001
+ , n = 0.76
+Iteration 14 : errW = 3.16017e-08 , errT = 6.08342e-07 , errMu = 1.15398e-05
+ , alpha = 0.001
+ , n = 0.76
+Iteration 15 : errW = 7.6591e-09 , errT = 1.47484e-07 , errMu = 2.79343e-06
+ , alpha = 0.001
+ , n = 0.76
+Iteration 16 : errW = 1.85622e-09 , errT = 3.57517e-08 , errMu = 6.76271e-07
+ , alpha = 0.001
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.000978202 , errT = 4.45969 , errMu = 18041.5
+ , alpha = 0.001
+ , n = 0.7
+Iteration 2 : errW = 0.0441117 , errT = 0.839479 , errMu = 17649.8
+ , alpha = 0.001
+ , n = 0.7
+Iteration 3 : errW = 0.0966947 , errT = 1.83749 , errMu = 319.696
+ , alpha = 0.001
+ , n = 0.7
+Iteration 4 : errW = 0.0582072 , errT = 1.10536 , errMu = 44.8073
+ , alpha = 0.001
+ , n = 0.7
+Iteration 5 : errW = 0.0218452 , errT = 0.41536 , errMu = 10.8243
+ , alpha = 0.001
+ , n = 0.7
+Iteration 6 : errW = 0.00705411 , errT = 0.134407 , errMu = 3.05552
+ , alpha = 0.001
+ , n = 0.7
+Iteration 7 : errW = 0.00217537 , errT = 0.0415331 , errMu = 0.90354
+ , alpha = 0.001
+ , n = 0.7
+Iteration 8 : errW = 0.000661584 , errT = 0.012652 , errMu = 0.271
+ , alpha = 0.001
+ , n = 0.7
+Iteration 9 : errW = 0.000200366 , errT = 0.00383664 , errMu = 0.0816381
+ , alpha = 0.001
+ , n = 0.7
+Iteration 10 : errW = 6.06067e-05 , errT = 0.00116164 , errMu = 0.0246271
+ , alpha = 0.001
+ , n = 0.7
+Iteration 11 : errW = 1.83253e-05 , errT = 0.000351505 , errMu = 0.00743251
+ , alpha = 0.001
+ , n = 0.7
+Iteration 12 : errW = 5.54016e-06 , errT = 0.000106331 , errMu = 0.00224358
+ , alpha = 0.001
+ , n = 0.7
+Iteration 13 : errW = 1.67482e-06 , errT = 3.2159e-05 , errMu = 0.000677323
+ , alpha = 0.001
+ , n = 0.7
+Iteration 14 : errW = 5.06287e-07 , errT = 9.72485e-06 , errMu = 0.000204499
+ , alpha = 0.001
+ , n = 0.7
+Iteration 15 : errW = 1.53041e-07 , errT = 2.94043e-06 , errMu = 6.17485e-05
+ , alpha = 0.001
+ , n = 0.7
+Iteration 16 : errW = 4.62599e-08 , errT = 8.88992e-07 , errMu = 1.86465e-05
+ , alpha = 0.001
+ , n = 0.7
+Iteration 17 : errW = 1.39826e-08 , errT = 2.6875e-07 , errMu = 5.63122e-06
+ , alpha = 0.001
+ , n = 0.7
+Iteration 18 : errW = 4.22626e-09 , errT = 8.12398e-08 , errMu = 1.70074e-06
+ , alpha = 0.001
+ , n = 0.7
+Iteration 19 : errW = 1.27736e-09 , errT = 2.45564e-08 , errMu = 5.13692e-07
+ , alpha = 0.001
+ , n = 0.7
+alpha = 0.002
+stage = 0 , n = 1
+Iteration 1 : errW = 0.261208 , errT = 0.584629 , errMu = 9.93789
+ , alpha = 0.002
+ , n = 1
+Iteration 2 : errW = 0.000190046 , errT = 0.00397452 , errMu = 0.0499127
+ , alpha = 0.002
+ , n = 1
+Iteration 3 : errW = 1.31589e-06 , errT = 2.73969e-05 , errMu = 0.000338423
+ , alpha = 0.002
+ , n = 1
+Iteration 4 : errW = 9.07105e-09 , errT = 1.88905e-07 , errMu = 2.33185e-06
+ , alpha = 0.002
+ , n = 1
+Iteration 5 : errW = 6.25342e-11 , errT = 1.30238e-09 , errMu = 1.60772e-08
+ , alpha = 0.002
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.0865492 , errT = 3.34156 , errMu = 128.748
+ , alpha = 0.002
+ , n = 0.94
+Iteration 2 : errW = 0.156353 , errT = 2.99379 , errMu = 129.822
+ , alpha = 0.002
+ , n = 0.94
+Iteration 3 : errW = 0.0163481 , errT = 0.315824 , errMu = 4.63336
+ , alpha = 0.002
+ , n = 0.94
+Iteration 4 : errW = 0.00110633 , errT = 0.0218438 , errMu = 0.288084
+ , alpha = 0.002
+ , n = 0.94
+Iteration 5 : errW = 7.29105e-05 , errT = 0.00146709 , errMu = 0.0186126
+ , alpha = 0.002
+ , n = 0.94
+Iteration 6 : errW = 4.80767e-06 , errT = 9.80176e-05 , errMu = 0.00121147
+ , alpha = 0.002
+ , n = 0.94
+Iteration 7 : errW = 3.17437e-07 , errT = 6.53171e-06 , errMu = 7.91744e-05
+ , alpha = 0.002
+ , n = 0.94
+Iteration 8 : errW = 2.09769e-08 , errT = 4.34451e-07 , errMu = 5.18982e-06
+ , alpha = 0.002
+ , n = 0.94
+Iteration 9 : errW = 1.38688e-09 , errT = 2.88587e-08 , errMu = 3.40934e-07
+ , alpha = 0.002
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0286588 , errT = 4.43952 , errMu = 543.152
+ , alpha = 0.002
+ , n = 0.88
+Iteration 2 : errW = 0.16952 , errT = 3.25141 , errMu = 524.223
+ , alpha = 0.002
+ , n = 0.88
+Iteration 3 : errW = 0.0525202 , errT = 1.0091 , errMu = 19.6466
+ , alpha = 0.002
+ , n = 0.88
+Iteration 4 : errW = 0.00745238 , errT = 0.144561 , errMu = 2.13543
+ , alpha = 0.002
+ , n = 0.88
+Iteration 5 : errW = 0.000950169 , errT = 0.0186443 , errMu = 0.261024
+ , alpha = 0.002
+ , n = 0.88
+Iteration 6 : errW = 0.00011964 , errT = 0.00236849 , errMu = 0.0324419
+ , alpha = 0.002
+ , n = 0.88
+Iteration 7 : errW = 1.50502e-05 , errT = 0.000299893 , errMu = 0.00404667
+ , alpha = 0.002
+ , n = 0.88
+Iteration 8 : errW = 1.89369e-06 , errT = 3.79147e-05 , errMu = 0.000505645
+ , alpha = 0.002
+ , n = 0.88
+Iteration 9 : errW = 2.38332e-07 , errT = 4.78872e-06 , errMu = 6.32605e-05
+ , alpha = 0.002
+ , n = 0.88
+Iteration 10 : errW = 2.99999e-08 , errT = 6.04378e-07 , errMu = 7.92213e-06
+ , alpha = 0.002
+ , n = 0.88
+Iteration 11 : errW = 3.77654e-09 , errT = 7.62333e-08 , errMu = 9.92874e-07
+ , alpha = 0.002
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.00948969 , errT = 4.79281 , errMu = 1794.87
+ , alpha = 0.002
+ , n = 0.82
+Iteration 2 : errW = 0.132228 , errT = 2.54103 , errMu = 1733.23
+ , alpha = 0.002
+ , n = 0.82
+Iteration 3 : errW = 0.0891699 , errT = 1.71347 , errMu = 52.6826
+ , alpha = 0.002
+ , n = 0.82
+Iteration 4 : errW = 0.021645 , errT = 0.417834 , errMu = 7.22844
+ , alpha = 0.002
+ , n = 0.82
+Iteration 5 : errW = 0.00422192 , errT = 0.0821153 , errMu = 1.26173
+ , alpha = 0.002
+ , n = 0.82
+Iteration 6 : errW = 0.000790688 , errT = 0.0154823 , errMu = 0.230163
+ , alpha = 0.002
+ , n = 0.82
+Iteration 7 : errW = 0.000147026 , errT = 0.00289361 , errMu = 0.0423733
+ , alpha = 0.002
+ , n = 0.82
+Iteration 8 : errW = 2.73092e-05 , errT = 0.000539505 , errMu = 0.0078205
+ , alpha = 0.002
+ , n = 0.82
+Iteration 9 : errW = 5.07215e-06 , errT = 0.000100485 , errMu = 0.00144497
+ , alpha = 0.002
+ , n = 0.82
+Iteration 10 : errW = 9.42107e-07 , errT = 1.87037e-05 , errMu = 0.000267176
+ , alpha = 0.002
+ , n = 0.82
+Iteration 11 : errW = 1.74996e-07 , errT = 3.47972e-06 , errMu = 4.94291e-05
+ , alpha = 0.002
+ , n = 0.82
+Iteration 12 : errW = 3.25058e-08 , errT = 6.47136e-07 , errMu = 9.14904e-06
+ , alpha = 0.002
+ , n = 0.82
+Iteration 13 : errW = 6.03803e-09 , errT = 1.20314e-07 , errMu = 1.69413e-06
+ , alpha = 0.002
+ , n = 0.82
+Iteration 14 : errW = 1.12156e-09 , errT = 2.23628e-08 , errMu = 3.13818e-07
+ , alpha = 0.002
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00314226 , errT = 4.89481 , errMu = 5575.13
+ , alpha = 0.002
+ , n = 0.76
+Iteration 2 : errW = 0.0856321 , errT = 1.64902 , errMu = 5422.96
+ , alpha = 0.002
+ , n = 0.76
+Iteration 3 : errW = 0.109021 , errT = 2.09793 , errMu = 125.165
+ , alpha = 0.002
+ , n = 0.76
+Iteration 4 : errW = 0.042398 , errT = 0.817444 , errMu = 18.311
+ , alpha = 0.002
+ , n = 0.76
+Iteration 5 : errW = 0.0116766 , errT = 0.226224 , errMu = 3.95853
+ , alpha = 0.002
+ , n = 0.76
+Iteration 6 : errW = 0.00294843 , errT = 0.0574261 , errMu = 0.937641
+ , alpha = 0.002
+ , n = 0.76
+Iteration 7 : errW = 0.000728921 , errT = 0.0142583 , errMu = 0.227264
+ , alpha = 0.002
+ , n = 0.76
+Iteration 8 : errW = 0.000179305 , errT = 0.00351872 , errMu = 0.0554293
+ , alpha = 0.002
+ , n = 0.76
+Iteration 9 : errW = 4.40569e-05 , errT = 0.000866671 , errMu = 0.013546
+ , alpha = 0.002
+ , n = 0.76
+Iteration 10 : errW = 1.08226e-05 , errT = 0.000213284 , errMu = 0.00331323
+ , alpha = 0.002
+ , n = 0.76
+Iteration 11 : errW = 2.65849e-06 , errT = 5.24623e-05 , errMu = 0.000810804
+ , alpha = 0.002
+ , n = 0.76
+Iteration 12 : errW = 6.53025e-07 , errT = 1.28998e-05 , errMu = 0.000198496
+ , alpha = 0.002
+ , n = 0.76
+Iteration 13 : errW = 1.60405e-07 , errT = 3.17101e-06 , errMu = 4.86111e-05
+ , alpha = 0.002
+ , n = 0.76
+Iteration 14 : errW = 3.94001e-08 , errT = 7.7932e-07 , errMu = 1.19083e-05
+ , alpha = 0.002
+ , n = 0.76
+Iteration 15 : errW = 9.67753e-09 , errT = 1.91495e-07 , errMu = 2.91801e-06
+ , alpha = 0.002
+ , n = 0.76
+Iteration 16 : errW = 2.37695e-09 , errT = 4.70473e-08 , errMu = 7.15203e-07
+ , alpha = 0.002
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00104047 , errT = 4.90713 , errMu = 16991.8
+ , alpha = 0.002
+ , n = 0.7
+Iteration 2 : errW = 0.047664 , errT = 0.919859 , errMu = 16635.3
+ , alpha = 0.002
+ , n = 0.7
+Iteration 3 : errW = 0.105214 , errT = 2.02853 , errMu = 295.99
+ , alpha = 0.002
+ , n = 0.7
+Iteration 4 : errW = 0.063768 , errT = 1.22984 , errMu = 41.4074
+ , alpha = 0.002
+ , n = 0.7
+Iteration 5 : errW = 0.0241533 , errT = 0.467158 , errMu = 10.0337
+ , alpha = 0.002
+ , n = 0.7
+Iteration 6 : errW = 0.00787987 , errT = 0.153027 , errMu = 2.84647
+ , alpha = 0.002
+ , n = 0.7
+Iteration 7 : errW = 0.00245559 , errT = 0.047866 , errMu = 0.847031
+ , alpha = 0.002
+ , n = 0.7
+Iteration 8 : errW = 0.000754688 , errT = 0.014754 , errMu = 0.255881
+ , alpha = 0.002
+ , n = 0.7
+Iteration 9 : errW = 0.00023098 , errT = 0.00452557 , errMu = 0.0776825
+ , alpha = 0.002
+ , n = 0.7
+Iteration 10 : errW = 7.06061e-05 , errT = 0.00138566 , errMu = 0.0236254
+ , alpha = 0.002
+ , n = 0.7
+Iteration 11 : errW = 2.15749e-05 , errT = 0.000423934 , errMu = 0.00719061
+ , alpha = 0.002
+ , n = 0.7
+Iteration 12 : errW = 6.59177e-06 , errT = 0.000129643 , errMu = 0.00218949
+ , alpha = 0.002
+ , n = 0.7
+Iteration 13 : errW = 2.01386e-06 , errT = 3.96341e-05 , errMu = 0.000666901
+ , alpha = 0.002
+ , n = 0.7
+Iteration 14 : errW = 6.15232e-07 , errT = 1.21142e-05 , errMu = 0.000203189
+ , alpha = 0.002
+ , n = 0.7
+Iteration 15 : errW = 1.87945e-07 , errT = 3.70204e-06 , errMu = 6.19225e-05
+ , alpha = 0.002
+ , n = 0.7
+Iteration 16 : errW = 5.74126e-08 , errT = 1.13117e-06 , errMu = 1.88754e-05
+ , alpha = 0.002
+ , n = 0.7
+Iteration 17 : errW = 1.75375e-08 , errT = 3.45592e-07 , errMu = 5.75484e-06
+ , alpha = 0.002
+ , n = 0.7
+Iteration 18 : errW = 5.35691e-09 , errT = 1.05575e-07 , errMu = 1.7549e-06
+ , alpha = 0.002
+ , n = 0.7
+Iteration 19 : errW = 1.63624e-09 , errT = 3.22496e-08 , errMu = 5.35233e-07
+ , alpha = 0.002
+ , n = 0.7
+alpha = 0.003
+stage = 0 , n = 1
+Iteration 1 : errW = 0.278068 , errT = 0.498021 , errMu = 14.3447
+ , alpha = 0.003
+ , n = 1
+Iteration 2 : errW = 0.000259972 , errT = 0.00548328 , errMu = 0.0588496
+ , alpha = 0.003
+ , n = 1
+Iteration 3 : errW = 2.93748e-06 , errT = 6.1417e-05 , errMu = 0.000645602
+ , alpha = 0.003
+ , n = 1
+Iteration 4 : errW = 3.29256e-08 , errT = 6.88645e-07 , errMu = 7.22671e-06
+ , alpha = 0.003
+ , n = 1
+Iteration 5 : errW = 3.69135e-10 , errT = 7.72048e-09 , errMu = 8.10229e-08
+ , alpha = 0.003
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.0921534 , errT = 3.60337 , errMu = 117.604
+ , alpha = 0.003
+ , n = 0.94
+Iteration 2 : errW = 0.166837 , errT = 3.23493 , errMu = 122.709
+ , alpha = 0.003
+ , n = 0.94
+Iteration 3 : errW = 0.0180571 , errT = 0.355022 , errMu = 4.47396
+ , alpha = 0.003
+ , n = 0.94
+Iteration 4 : errW = 0.00129323 , errT = 0.0261752 , errMu = 0.290551
+ , alpha = 0.003
+ , n = 0.94
+Iteration 5 : errW = 9.05515e-05 , errT = 0.00187602 , errMu = 0.0198057
+ , alpha = 0.003
+ , n = 0.94
+Iteration 6 : errW = 6.35603e-06 , errT = 0.000133689 , errMu = 0.00136785
+ , alpha = 0.003
+ , n = 0.94
+Iteration 7 : errW = 4.47215e-07 , errT = 9.49953e-06 , errMu = 9.51782e-05
+ , alpha = 0.003
+ , n = 0.94
+Iteration 8 : errW = 3.15114e-08 , errT = 6.73698e-07 , errMu = 6.65569e-06
+ , alpha = 0.003
+ , n = 0.94
+Iteration 9 : errW = 2.22215e-09 , errT = 4.77156e-08 , errMu = 4.66928e-07
+ , alpha = 0.003
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0305156 , errT = 4.8113 , errMu = 508.633
+ , alpha = 0.003
+ , n = 0.88
+Iteration 2 : errW = 0.18142 , errT = 3.5247 , errMu = 495.339
+ , alpha = 0.003
+ , n = 0.88
+Iteration 3 : errW = 0.0569329 , errT = 1.10996 , errMu = 18.5894
+ , alpha = 0.003
+ , n = 0.88
+Iteration 4 : errW = 0.00830258 , errT = 0.164146 , errMu = 2.05526
+ , alpha = 0.003
+ , n = 0.88
+Iteration 5 : errW = 0.0010917 , errT = 0.0219293 , errMu = 0.257251
+ , alpha = 0.003
+ , n = 0.88
+Iteration 6 : errW = 0.000141912 , errT = 0.00288457 , errMu = 0.0328603
+ , alpha = 0.003
+ , n = 0.88
+Iteration 7 : errW = 1.84427e-05 , errT = 0.000378037 , errMu = 0.00422201
+ , alpha = 0.003
+ , n = 0.88
+Iteration 8 : errW = 2.39847e-06 , errT = 4.94554e-05 , errMu = 0.000544268
+ , alpha = 0.003
+ , n = 0.88
+Iteration 9 : errW = 3.12098e-07 , errT = 6.46255e-06 , errMu = 7.03278e-05
+ , alpha = 0.003
+ , n = 0.88
+Iteration 10 : errW = 4.06265e-08 , errT = 8.43806e-07 , errMu = 9.10337e-06
+ , alpha = 0.003
+ , n = 0.88
+Iteration 11 : errW = 5.28972e-09 , errT = 1.10108e-07 , errMu = 1.17992e-06
+ , alpha = 0.003
+ , n = 0.88
+Iteration 12 : errW = 6.88847e-10 , errT = 1.43614e-08 , errMu = 1.53091e-07
+ , alpha = 0.003
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0101049 , errT = 5.21915 , errMu = 1690.06
+ , alpha = 0.003
+ , n = 0.82
+Iteration 2 : errW = 0.141981 , errT = 2.76466 , errMu = 1637.23
+ , alpha = 0.003
+ , n = 0.82
+Iteration 3 : errW = 0.0964886 , errT = 1.88014 , errMu = 49.4407
+ , alpha = 0.003
+ , n = 0.82
+Iteration 4 : errW = 0.0238114 , errT = 0.467297 , errMu = 6.83622
+ , alpha = 0.003
+ , n = 0.82
+Iteration 5 : errW = 0.00474078 , errT = 0.0940556 , errMu = 1.20966
+ , alpha = 0.003
+ , n = 0.82
+Iteration 6 : errW = 0.000907116 , errT = 0.0181668 , errMu = 0.224444
+ , alpha = 0.003
+ , n = 0.82
+Iteration 7 : errW = 0.000172412 , errT = 0.0034771 , errMu = 0.0421052
+ , alpha = 0.003
+ , n = 0.82
+Iteration 8 : errW = 3.27451e-05 , errT = 0.00066372 , errMu = 0.0079284
+ , alpha = 0.003
+ , n = 0.82
+Iteration 9 : errW = 6.22027e-06 , errT = 0.000126541 , errMu = 0.0014959
+ , alpha = 0.003
+ , n = 0.82
+Iteration 10 : errW = 1.18191e-06 , errT = 2.41081e-05 , errMu = 0.000282631
+ , alpha = 0.003
+ , n = 0.82
+Iteration 11 : errW = 2.24616e-07 , errT = 4.59055e-06 , errMu = 5.34561e-05
+ , alpha = 0.003
+ , n = 0.82
+Iteration 12 : errW = 4.26931e-08 , errT = 8.73767e-07 , errMu = 1.01192e-05
+ , alpha = 0.003
+ , n = 0.82
+Iteration 13 : errW = 8.11549e-09 , errT = 1.66263e-07 , errMu = 1.91689e-06
+ , alpha = 0.003
+ , n = 0.82
+Iteration 14 : errW = 1.54276e-09 , errT = 3.16299e-08 , errMu = 3.63333e-07
+ , alpha = 0.003
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00334608 , errT = 5.35944 , errMu = 5258
+ , alpha = 0.003
+ , n = 0.76
+Iteration 2 : errW = 0.0922742 , errT = 1.80103 , errMu = 5121.45
+ , alpha = 0.003
+ , n = 0.76
+Iteration 3 : errW = 0.11825 , errT = 2.30747 , errMu = 116.776
+ , alpha = 0.003
+ , n = 0.76
+Iteration 4 : errW = 0.0464914 , errT = 0.910258 , errMu = 17.1261
+ , alpha = 0.003
+ , n = 0.76
+Iteration 5 : errW = 0.0129978 , errT = 0.256331 , errMu = 3.73272
+ , alpha = 0.003
+ , n = 0.76
+Iteration 6 : errW = 0.00333578 , errT = 0.0662857 , errMu = 0.894402
+ , alpha = 0.003
+ , n = 0.76
+Iteration 7 : errW = 0.000838511 , errT = 0.0167631 , errMu = 0.219714
+ , alpha = 0.003
+ , n = 0.76
+Iteration 8 : errW = 0.000209775 , errT = 0.00421249 , errMu = 0.0543745
+ , alpha = 0.003
+ , n = 0.76
+Iteration 9 : errW = 5.24323e-05 , errT = 0.00105632 , errMu = 0.013494
+ , alpha = 0.003
+ , n = 0.76
+Iteration 10 : errW = 1.31045e-05 , errT = 0.000264636 , errMu = 0.00335356
+ , alpha = 0.003
+ , n = 0.76
+Iteration 11 : errW = 3.27556e-06 , errT = 6.62623e-05 , errMu = 0.000834233
+ , alpha = 0.003
+ , n = 0.76
+Iteration 12 : errW = 8.18836e-07 , errT = 1.65854e-05 , errMu = 0.000207677
+ , alpha = 0.003
+ , n = 0.76
+Iteration 13 : errW = 2.04712e-07 , errT = 4.15017e-06 , errMu = 5.17318e-05
+ , alpha = 0.003
+ , n = 0.76
+Iteration 14 : errW = 5.11817e-08 , errT = 1.03829e-06 , errMu = 1.28931e-05
+ , alpha = 0.003
+ , n = 0.76
+Iteration 15 : errW = 1.27969e-08 , errT = 2.59719e-07 , errMu = 3.2148e-06
+ , alpha = 0.003
+ , n = 0.76
+Iteration 16 : errW = 3.19971e-09 , errT = 6.49589e-08 , errMu = 8.01907e-07
+ , alpha = 0.003
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.001108 , errT = 5.40707 , errMu = 16033.1
+ , alpha = 0.003
+ , n = 0.7
+Iteration 2 : errW = 0.0515484 , errT = 1.00859 , errMu = 15708.2
+ , alpha = 0.003
+ , n = 0.7
+Iteration 3 : errW = 0.114594 , errT = 2.24085 , errMu = 274.686
+ , alpha = 0.003
+ , n = 0.7
+Iteration 4 : errW = 0.0700035 , errT = 1.37048 , errMu = 38.3813
+ , alpha = 0.003
+ , n = 0.7
+Iteration 5 : errW = 0.0268176 , errT = 0.52733 , errMu = 9.34179
+ , alpha = 0.003
+ , n = 0.7
+Iteration 6 : errW = 0.00886347 , errT = 0.17532 , errMu = 2.67085
+ , alpha = 0.003
+ , n = 0.7
+Iteration 7 : errW = 0.00279961 , errT = 0.0556711 , errMu = 0.802684
+ , alpha = 0.003
+ , n = 0.7
+Iteration 8 : errW = 0.000872287 , errT = 0.0174169 , errMu = 0.245209
+ , alpha = 0.003
+ , n = 0.7
+Iteration 9 : errW = 0.000270699 , errT = 0.00542145 , errMu = 0.0753399
+ , alpha = 0.003
+ , n = 0.7
+Iteration 10 : errW = 8.39156e-05 , errT = 0.00168434 , errMu = 0.0232023
+ , alpha = 0.003
+ , n = 0.7
+Iteration 11 : errW = 2.60072e-05 , errT = 0.000522854 , errMu = 0.00715407
+ , alpha = 0.003
+ , n = 0.7
+Iteration 12 : errW = 8.06014e-06 , errT = 0.000162231 , errMu = 0.00220753
+ , alpha = 0.003
+ , n = 0.7
+Iteration 13 : errW = 2.4981e-06 , errT = 5.03225e-05 , errMu = 0.000681575
+ , alpha = 0.003
+ , n = 0.7
+Iteration 14 : errW = 7.74276e-07 , errT = 1.56064e-05 , errMu = 0.000210541
+ , alpha = 0.003
+ , n = 0.7
+Iteration 15 : errW = 2.39993e-07 , errT = 4.8393e-06 , errMu = 6.50655e-05
+ , alpha = 0.003
+ , n = 0.7
+Iteration 16 : errW = 7.439e-08 , errT = 1.50043e-06 , errMu = 2.01156e-05
+ , alpha = 0.003
+ , n = 0.7
+Iteration 17 : errW = 2.3059e-08 , errT = 4.65171e-07 , errMu = 6.22104e-06
+ , alpha = 0.003
+ , n = 0.7
+Iteration 18 : errW = 7.14782e-09 , errT = 1.44207e-07 , errMu = 1.92453e-06
+ , alpha = 0.003
+ , n = 0.7
+Iteration 19 : errW = 2.21571e-09 , errT = 4.47038e-08 , errMu = 5.95527e-07
+ , alpha = 0.003
+ , n = 0.7
+alpha = 0.004
+stage = 0 , n = 1
+Iteration 1 : errW = 0.296401 , errT = 0.388832 , errMu = 18.4216
+ , alpha = 0.004
+ , n = 1
+Iteration 2 : errW = 0.000288345 , errT = 0.00614571 , errMu = 0.0564612
+ , alpha = 0.004
+ , n = 1
+Iteration 3 : errW = 4.73969e-06 , errT = 9.94898e-05 , errMu = 0.000888683
+ , alpha = 0.004
+ , n = 1
+Iteration 4 : errW = 7.6862e-08 , errT = 1.61432e-06 , errMu = 1.43739e-05
+ , alpha = 0.004
+ , n = 1
+Iteration 5 : errW = 1.24709e-09 , errT = 2.61897e-08 , errMu = 2.33212e-07
+ , alpha = 0.004
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.098233 , errT = 3.88953 , errMu = 107.654
+ , alpha = 0.004
+ , n = 0.94
+Iteration 2 : errW = 0.178131 , errT = 3.49684 , errMu = 116.202
+ , alpha = 0.004
+ , n = 0.94
+Iteration 3 : errW = 0.0200548 , errT = 0.401007 , errMu = 4.33643
+ , alpha = 0.004
+ , n = 0.94
+Iteration 4 : errW = 0.0015326 , errT = 0.0317048 , errMu = 0.296136
+ , alpha = 0.004
+ , n = 0.94
+Iteration 5 : errW = 0.000115032 , errT = 0.00244053 , errMu = 0.0215194
+ , alpha = 0.004
+ , n = 0.94
+Iteration 6 : errW = 8.67119e-06 , errT = 0.000186766 , errMu = 0.00159531
+ , alpha = 0.004
+ , n = 0.94
+Iteration 7 : errW = 6.55747e-07 , errT = 1.42521e-05 , errMu = 0.000119514
+ , alpha = 0.004
+ , n = 0.94
+Iteration 8 : errW = 4.9677e-08 , errT = 1.08563e-06 , errMu = 9.00739e-06
+ , alpha = 0.004
+ , n = 0.94
+Iteration 9 : errW = 3.76684e-09 , errT = 8.26017e-08 , errMu = 6.81109e-07
+ , alpha = 0.004
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0325311 , errT = 5.22003 , errMu = 477.271
+ , alpha = 0.004
+ , n = 0.88
+Iteration 2 : errW = 0.194282 , errT = 3.82266 , errMu = 468.938
+ , alpha = 0.004
+ , n = 0.88
+Iteration 3 : errW = 0.0618678 , errT = 1.22359 , errMu = 17.6384
+ , alpha = 0.004
+ , n = 0.88
+Iteration 4 : errW = 0.00931721 , errT = 0.187619 , errMu = 1.98878
+ , alpha = 0.004
+ , n = 0.88
+Iteration 5 : errW = 0.00127082 , errT = 0.0260959 , errMu = 0.256189
+ , alpha = 0.004
+ , n = 0.88
+Iteration 6 : errW = 0.000171596 , errT = 0.0035735 , errMu = 0.0338569
+ , alpha = 0.004
+ , n = 0.88
+Iteration 7 : errW = 2.31833e-05 , errT = 0.000487419 , errMu = 0.0045146
+ , alpha = 0.004
+ , n = 0.88
+Iteration 8 : errW = 3.13602e-06 , errT = 6.63587e-05 , errMu = 0.000605146
+ , alpha = 0.004
+ , n = 0.88
+Iteration 9 : errW = 4.24588e-07 , errT = 9.02393e-06 , errMu = 8.13979e-05
+ , alpha = 0.004
+ , n = 0.88
+Iteration 10 : errW = 5.75179e-08 , errT = 1.22617e-06 , errMu = 1.0975e-05
+ , alpha = 0.004
+ , n = 0.88
+Iteration 11 : errW = 7.79464e-09 , errT = 1.66519e-07 , errMu = 1.4822e-06
+ , alpha = 0.004
+ , n = 0.88
+Iteration 12 : errW = 1.05655e-09 , errT = 2.26047e-08 , errMu = 2.00407e-07
+ , alpha = 0.004
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0107731 , errT = 5.69059 , errMu = 1594.5
+ , alpha = 0.004
+ , n = 0.82
+Iteration 2 : errW = 0.152566 , errT = 3.00957 , errMu = 1549.49
+ , alpha = 0.004
+ , n = 0.82
+Iteration 3 : errW = 0.104562 , errT = 2.06554 , errMu = 46.5229
+ , alpha = 0.004
+ , n = 0.82
+Iteration 4 : errW = 0.0263136 , errT = 0.524811 , errMu = 6.49129
+ , alpha = 0.004
+ , n = 0.82
+Iteration 5 : errW = 0.0053701 , errT = 0.10862 , errMu = 1.16793
+ , alpha = 0.004
+ , n = 0.82
+Iteration 6 : errW = 0.00105464 , errT = 0.0215861 , errMu = 0.221377
+ , alpha = 0.004
+ , n = 0.82
+Iteration 7 : errW = 0.00020587 , errT = 0.00425002 , errMu = 0.0425412
+ , alpha = 0.004
+ , n = 0.82
+Iteration 8 : errW = 4.01747e-05 , errT = 0.000834386 , errMu = 0.0082195
+ , alpha = 0.004
+ , n = 0.82
+Iteration 9 : errW = 7.84399e-06 , errT = 0.000163604 , errMu = 0.00159307
+ , alpha = 0.004
+ , n = 0.82
+Iteration 10 : errW = 1.53226e-06 , errT = 3.20551e-05 , errMu = 0.000309417
+ , alpha = 0.004
+ , n = 0.82
+Iteration 11 : errW = 2.9942e-07 , errT = 6.27738e-06 , errMu = 6.01901e-05
+ , alpha = 0.004
+ , n = 0.82
+Iteration 12 : errW = 5.85245e-08 , errT = 1.22885e-06 , errMu = 1.17223e-05
+ , alpha = 0.004
+ , n = 0.82
+Iteration 13 : errW = 1.14412e-08 , errT = 2.40494e-07 , errMu = 2.28501e-06
+ , alpha = 0.004
+ , n = 0.82
+Iteration 14 : errW = 2.23699e-09 , errT = 4.70569e-08 , errMu = 4.45726e-07
+ , alpha = 0.004
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00356767 , errT = 5.87664 , errMu = 4968.48
+ , alpha = 0.004
+ , n = 0.76
+Iteration 2 : errW = 0.0995135 , errT = 1.96831 , errMu = 4845.85
+ , alpha = 0.004
+ , n = 0.76
+Iteration 3 : errW = 0.128403 , errT = 2.54007 , errMu = 109.252
+ , alpha = 0.004
+ , n = 0.76
+Iteration 4 : errW = 0.0511372 , errT = 1.01641 , errMu = 16.0751
+ , alpha = 0.004
+ , n = 0.76
+Iteration 5 : errW = 0.0145599 , errT = 0.29219 , errMu = 3.5393
+ , alpha = 0.004
+ , n = 0.76
+Iteration 6 : errW = 0.00381202 , errT = 0.0772563 , errMu = 0.860671
+ , alpha = 0.004
+ , n = 0.76
+Iteration 7 : errW = 0.00097813 , errT = 0.0199769 , errMu = 0.21516
+ , alpha = 0.004
+ , n = 0.76
+Iteration 8 : errW = 0.000249882 , errT = 0.00513219 , errMu = 0.0542766
+ , alpha = 0.004
+ , n = 0.76
+Iteration 9 : errW = 6.37972e-05 , errT = 0.00131557 , errMu = 0.0137448
+ , alpha = 0.004
+ , n = 0.76
+Iteration 10 : errW = 1.62909e-05 , errT = 0.000336902 , errMu = 0.00348817
+ , alpha = 0.004
+ , n = 0.76
+Iteration 11 : errW = 4.16113e-06 , errT = 8.6231e-05 , errMu = 0.000886526
+ , alpha = 0.004
+ , n = 0.76
+Iteration 12 : errW = 1.06312e-06 , errT = 2.20635e-05 , errMu = 0.000225559
+ , alpha = 0.004
+ , n = 0.76
+Iteration 13 : errW = 2.71664e-07 , errT = 5.64394e-06 , errMu = 5.7439e-05
+ , alpha = 0.004
+ , n = 0.76
+Iteration 14 : errW = 6.94301e-08 , errT = 1.4435e-06 , errMu = 1.46373e-05
+ , alpha = 0.004
+ , n = 0.76
+Iteration 15 : errW = 1.77464e-08 , errT = 3.69147e-07 , errMu = 3.73222e-06
+ , alpha = 0.004
+ , n = 0.76
+Iteration 16 : errW = 4.53641e-09 , errT = 9.43945e-08 , errMu = 9.52103e-07
+ , alpha = 0.004
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00118148 , errT = 5.96787 , errMu = 15157.2
+ , alpha = 0.004
+ , n = 0.7
+Iteration 2 : errW = 0.0558007 , errT = 1.10671 , errMu = 14860.4
+ , alpha = 0.004
+ , n = 0.7
+Iteration 3 : errW = 0.124934 , errT = 2.47715 , errMu = 255.669
+ , alpha = 0.004
+ , n = 0.7
+Iteration 4 : errW = 0.0770198 , errT = 1.53005 , errMu = 35.6987
+ , alpha = 0.004
+ , n = 0.7
+Iteration 5 : errW = 0.0299164 , errT = 0.59787 , errMu = 8.73821
+ , alpha = 0.004
+ , n = 0.7
+Iteration 6 : errW = 0.0100484 , errT = 0.202389 , errMu = 2.5242
+ , alpha = 0.004
+ , n = 0.7
+Iteration 7 : errW = 0.00322801 , errT = 0.0654691 , errMu = 0.768785
+ , alpha = 0.004
+ , n = 0.7
+Iteration 8 : errW = 0.00102329 , errT = 0.0208644 , errMu = 0.238427
+ , alpha = 0.004
+ , n = 0.7
+Iteration 9 : errW = 0.000323179 , errT = 0.00661505 , errMu = 0.0744543
+ , alpha = 0.004
+ , n = 0.7
+Iteration 10 : errW = 0.000101979 , errT = 0.00209321 , errMu = 0.023322
+ , alpha = 0.004
+ , n = 0.7
+Iteration 11 : errW = 3.21777e-05 , errT = 0.000661803 , errMu = 0.00731782
+ , alpha = 0.004
+ , n = 0.7
+Iteration 12 : errW = 1.01546e-05 , errT = 0.00020915 , errMu = 0.00229874
+ , alpha = 0.004
+ , n = 0.7
+Iteration 13 : errW = 3.20512e-06 , errT = 6.60818e-05 , errMu = 0.000722725
+ , alpha = 0.004
+ , n = 0.7
+Iteration 14 : errW = 1.01179e-06 , errT = 2.08755e-05 , errMu = 0.000227386
+ , alpha = 0.004
+ , n = 0.7
+Iteration 15 : errW = 3.19441e-07 , errT = 6.59401e-06 , errMu = 7.15836e-05
+ , alpha = 0.004
+ , n = 0.7
+Iteration 16 : errW = 1.00864e-07 , errT = 2.08273e-06 , errMu = 2.25467e-05
+ , alpha = 0.004
+ , n = 0.7
+Iteration 17 : errW = 3.18503e-08 , errT = 6.5781e-07 , errMu = 7.10465e-06
+ , alpha = 0.004
+ , n = 0.7
+Iteration 18 : errW = 1.00583e-08 , errT = 2.07758e-07 , errMu = 2.23956e-06
+ , alpha = 0.004
+ , n = 0.7
+Iteration 19 : errW = 3.17655e-09 , errT = 6.56165e-08 , errMu = 7.06188e-07
+ , alpha = 0.004
+ , n = 0.7
+alpha = 0.005
+stage = 0 , n = 1
+Iteration 1 : errW = 0.31641 , errT = 0.252836 , errMu = 22.1986
+ , alpha = 0.005
+ , n = 1
+Iteration 2 : errW = 0.000244222 , errT = 0.00529461 , errMu = 0.0422358
+ , alpha = 0.005
+ , n = 1
+Iteration 3 : errW = 5.5116e-06 , errT = 0.00011609 , errMu = 0.000880737
+ , alpha = 0.005
+ , n = 1
+Iteration 4 : errW = 1.2133e-07 , errT = 2.55878e-06 , errMu = 1.92875e-05
+ , alpha = 0.005
+ , n = 1
+Iteration 5 : errW = 2.67443e-09 , errT = 5.63848e-08 , errMu = 4.25121e-07
+ , alpha = 0.005
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.104847 , errT = 4.20296 , errMu = 98.8295
+ , alpha = 0.005
+ , n = 0.94
+Iteration 2 : errW = 0.19031 , errT = 3.78145 , errMu = 110.248
+ , alpha = 0.005
+ , n = 0.94
+Iteration 3 : errW = 0.0224056 , errT = 0.455229 , errMu = 4.21879
+ , alpha = 0.005
+ , n = 0.94
+Iteration 4 : errW = 0.00184191 , errT = 0.0388306 , errMu = 0.304842
+ , alpha = 0.005
+ , n = 0.94
+Iteration 5 : errW = 0.000149409 , errT = 0.00323017 , errMu = 0.0238474
+ , alpha = 0.005
+ , n = 0.94
+Iteration 6 : errW = 1.21889e-05 , errT = 0.000267153 , errMu = 0.00191638
+ , alpha = 0.005
+ , n = 0.94
+Iteration 7 : errW = 9.97934e-07 , errT = 2.20367e-05 , errMu = 0.000155883
+ , alpha = 0.005
+ , n = 0.94
+Iteration 8 : errW = 8.18465e-08 , errT = 1.81493e-06 , errMu = 1.27527e-05
+ , alpha = 0.005
+ , n = 0.94
+Iteration 9 : errW = 6.71829e-09 , errT = 1.49337e-07 , errMu = 1.04598e-06
+ , alpha = 0.005
+ , n = 0.94
+Iteration 10 : errW = 5.51683e-10 , errT = 1.22806e-08 , errMu = 8.58843e-08
+ , alpha = 0.005
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0347255 , errT = 5.67051 , errMu = 448.792
+ , alpha = 0.005
+ , n = 0.88
+Iteration 2 : errW = 0.208198 , errT = 4.14772 , errMu = 444.794
+ , alpha = 0.005
+ , n = 0.88
+Iteration 3 : errW = 0.0674135 , errT = 1.35212 , errMu = 16.7828
+ , alpha = 0.005
+ , n = 0.88
+Iteration 4 : errW = 0.0105397 , errT = 0.216006 , errMu = 1.93435
+ , alpha = 0.005
+ , n = 0.88
+Iteration 5 : errW = 0.00150046 , errT = 0.0314498 , errMu = 0.257766
+ , alpha = 0.005
+ , n = 0.88
+Iteration 6 : errW = 0.000211808 , errT = 0.00450835 , errMu = 0.0354901
+ , alpha = 0.005
+ , n = 0.88
+Iteration 7 : errW = 2.99408e-05 , errT = 0.000643641 , errMu = 0.0049489
+ , alpha = 0.005
+ , n = 0.88
+Iteration 8 : errW = 4.2395e-06 , errT = 9.17177e-05 , errMu = 0.000694985
+ , alpha = 0.005
+ , n = 0.88
+Iteration 9 : errW = 6.00963e-07 , errT = 1.30552e-05 , errMu = 9.80178e-05
+ , alpha = 0.005
+ , n = 0.88
+Iteration 10 : errW = 8.52457e-08 , errT = 1.85694e-06 , errMu = 1.38604e-05
+ , alpha = 0.005
+ , n = 0.88
+Iteration 11 : errW = 1.20969e-08 , errT = 2.63993e-07 , errMu = 1.96311e-06
+ , alpha = 0.005
+ , n = 0.88
+Iteration 12 : errW = 1.71705e-09 , errT = 3.75175e-08 , errMu = 2.78318e-07
+ , alpha = 0.005
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0115014 , errT = 6.21342 , errMu = 1507.36
+ , alpha = 0.005
+ , n = 0.82
+Iteration 2 : errW = 0.164067 , errT = 3.27803 , errMu = 1469.25
+ , alpha = 0.005
+ , n = 0.82
+Iteration 3 : errW = 0.113492 , errT = 2.27226 , errMu = 43.896
+ , alpha = 0.005
+ , n = 0.82
+Iteration 4 : errW = 0.029226 , errT = 0.592189 , errMu = 6.18731
+ , alpha = 0.005
+ , n = 0.82
+Iteration 5 : errW = 0.0061424 , errT = 0.1266 , errMu = 1.13524
+ , alpha = 0.005
+ , n = 0.82
+Iteration 6 : errW = 0.00124439 , errT = 0.0260085 , errMu = 0.220823
+ , alpha = 0.005
+ , n = 0.82
+Iteration 7 : errW = 0.000250766 , errT = 0.00529281 , errMu = 0.0437085
+ , alpha = 0.005
+ , n = 0.82
+Iteration 8 : errW = 5.05432e-05 , errT = 0.00107392 , errMu = 0.00871676
+ , alpha = 0.005
+ , n = 0.82
+Iteration 9 : errW = 1.01957e-05 , errT = 0.000217619 , errMu = 0.00174588
+ , alpha = 0.005
+ , n = 0.82
+Iteration 10 : errW = 2.05809e-06 , errT = 4.4066e-05 , errMu = 0.000350657
+ , alpha = 0.005
+ , n = 0.82
+Iteration 11 : errW = 4.15638e-07 , errT = 8.91861e-06 , errMu = 7.05617e-05
+ , alpha = 0.005
+ , n = 0.82
+Iteration 12 : errW = 8.39663e-08 , errT = 1.80444e-06 , errMu = 1.42175e-05
+ , alpha = 0.005
+ , n = 0.82
+Iteration 13 : errW = 1.69665e-08 , errT = 3.64993e-07 , errMu = 2.86734e-06
+ , alpha = 0.005
+ , n = 0.82
+Iteration 14 : errW = 3.42885e-09 , errT = 7.3816e-08 , errMu = 5.78656e-07
+ , alpha = 0.005
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00380942 , errT = 6.45435 , errMu = 4704.03
+ , alpha = 0.005
+ , n = 0.76
+Iteration 2 : errW = 0.107415 , errT = 2.1526 , errMu = 4593.75
+ , alpha = 0.005
+ , n = 0.76
+Iteration 3 : errW = 0.139591 , errT = 2.79867 , errMu = 102.501
+ , alpha = 0.005
+ , n = 0.76
+Iteration 4 : errW = 0.0564399 , errT = 1.13853 , errMu = 15.1403
+ , alpha = 0.005
+ , n = 0.76
+Iteration 5 : errW = 0.0164256 , errT = 0.335351 , errMu = 3.37341
+ , alpha = 0.005
+ , n = 0.76
+Iteration 6 : errW = 0.00440556 , errT = 0.0910379 , errMu = 0.83516
+ , alpha = 0.005
+ , n = 0.76
+Iteration 7 : errW = 0.00115896 , errT = 0.0241725 , errMu = 0.213355
+ , alpha = 0.005
+ , n = 0.76
+Iteration 8 : errW = 0.000303686 , errT = 0.00637599 , errMu = 0.0551213
+ , alpha = 0.005
+ , n = 0.76
+Iteration 9 : errW = 7.95515e-05 , errT = 0.00167795 , errMu = 0.0143145
+ , alpha = 0.005
+ , n = 0.76
+Iteration 10 : errW = 2.08472e-05 , errT = 0.000441149 , errMu = 0.00372831
+ , alpha = 0.005
+ , n = 0.76
+Iteration 11 : errW = 5.46556e-06 , errT = 0.000115922 , errMu = 0.000972958
+ , alpha = 0.005
+ , n = 0.76
+Iteration 12 : errW = 1.43342e-06 , errT = 3.04513e-05 , errMu = 0.000254261
+ , alpha = 0.005
+ , n = 0.76
+Iteration 13 : errW = 3.76033e-07 , errT = 7.99744e-06 , errMu = 6.6514e-05
+ , alpha = 0.005
+ , n = 0.76
+Iteration 14 : errW = 9.86652e-08 , errT = 2.10006e-06 , errMu = 1.74136e-05
+ , alpha = 0.005
+ , n = 0.76
+Iteration 15 : errW = 2.58921e-08 , errT = 5.51405e-07 , errMu = 4.56173e-06
+ , alpha = 0.005
+ , n = 0.76
+Iteration 16 : errW = 6.79548e-09 , errT = 1.4477e-07 , errMu = 1.19557e-06
+ , alpha = 0.005
+ , n = 0.76
+Iteration 17 : errW = 1.78366e-09 , errT = 3.80076e-08 , errMu = 3.13462e-07
+ , alpha = 0.005
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00126176 , errT = 6.59955 , errMu = 14356.3
+ , alpha = 0.005
+ , n = 0.7
+Iteration 2 : errW = 0.0604636 , errT = 1.21539 , errMu = 14084.4
+ , alpha = 0.005
+ , n = 0.7
+Iteration 3 : errW = 0.136346 , errT = 2.7405 , errMu = 238.689
+ , alpha = 0.005
+ , n = 0.7
+Iteration 4 : errW = 0.084945 , errT = 1.71188 , errMu = 33.3164
+ , alpha = 0.005
+ , n = 0.7
+Iteration 5 : errW = 0.0335493 , errT = 0.681303 , errMu = 8.21038
+ , alpha = 0.005
+ , n = 0.7
+Iteration 6 : errW = 0.0114928 , errT = 0.235696 , errMu = 2.4018
+ , alpha = 0.005
+ , n = 0.7
+Iteration 7 : errW = 0.0037695 , errT = 0.0779749 , errMu = 0.743732
+ , alpha = 0.005
+ , n = 0.7
+Iteration 8 : errW = 0.00122059 , errT = 0.0254139 , errMu = 0.23508
+ , alpha = 0.005
+ , n = 0.7
+Iteration 9 : errW = 0.000393887 , errT = 0.00823967 , errMu = 0.0749259
+ , alpha = 0.005
+ , n = 0.7
+Iteration 10 : errW = 0.000127027 , errT = 0.00266614 , errMu = 0.0239762
+ , alpha = 0.005
+ , n = 0.7
+Iteration 11 : errW = 4.09707e-05 , errT = 0.000861967 , errMu = 0.00768986
+ , alpha = 0.005
+ , n = 0.7
+Iteration 12 : errW = 1.32182e-05 , errT = 0.000278561 , errMu = 0.00247009
+ , alpha = 0.005
+ , n = 0.7
+Iteration 13 : errW = 4.26568e-06 , errT = 9.00022e-05 , errMu = 0.000794313
+ , alpha = 0.005
+ , n = 0.7
+Iteration 14 : errW = 1.3769e-06 , errT = 2.90757e-05 , errMu = 0.00025565
+ , alpha = 0.005
+ , n = 0.7
+Iteration 15 : errW = 4.44522e-07 , errT = 9.3923e-06 , errMu = 8.23382e-05
+ , alpha = 0.005
+ , n = 0.7
+Iteration 16 : errW = 1.43532e-07 , errT = 3.03386e-06 , errMu = 2.65339e-05
+ , alpha = 0.005
+ , n = 0.7
+Iteration 17 : errW = 4.63504e-08 , errT = 9.79959e-07 , errMu = 8.55458e-06
+ , alpha = 0.005
+ , n = 0.7
+Iteration 18 : errW = 1.49692e-08 , errT = 3.16532e-07 , errMu = 2.75905e-06
+ , alpha = 0.005
+ , n = 0.7
+Iteration 19 : errW = 4.83477e-09 , errT = 1.02242e-07 , errMu = 8.90131e-07
+ , alpha = 0.005
+ , n = 0.7
+alpha = 0.006
+stage = 0 , n = 1
+Iteration 1 : errW = 0.338349 , errT = 0.0954599 , errMu = 25.7036
+ , alpha = 0.006
+ , n = 1
+Iteration 2 : errW = 8.52301e-05 , errT = 0.00192458 , errMu = 0.0177485
+ , alpha = 0.006
+ , n = 1
+Iteration 3 : errW = 2.56471e-06 , errT = 5.39988e-05 , errMu = 0.000353379
+ , alpha = 0.006
+ , n = 1
+Iteration 4 : errW = 7.33599e-08 , errT = 1.55489e-06 , errMu = 9.88681e-06
+ , alpha = 0.006
+ , n = 1
+Iteration 5 : errW = 2.11372e-09 , errT = 4.47309e-08 , errMu = 2.84886e-07
+ , alpha = 0.006
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.112064 , errT = 4.54711 , errMu = 91.0667
+ , alpha = 0.006
+ , n = 0.94
+Iteration 2 : errW = 0.203454 , errT = 4.09086 , errMu = 104.797
+ , alpha = 0.006
+ , n = 0.94
+Iteration 3 : errW = 0.02519 , errT = 0.519483 , errMu = 4.1191
+ , alpha = 0.006
+ , n = 0.94
+Iteration 4 : errW = 0.00224526 , errT = 0.0480943 , errMu = 0.316845
+ , alpha = 0.006
+ , n = 0.94
+Iteration 5 : errW = 0.000198319 , errT = 0.00434938 , errMu = 0.026924
+ , alpha = 0.006
+ , n = 0.94
+Iteration 6 : errW = 1.76299e-05 , errT = 0.000391137 , errMu = 0.00236398
+ , alpha = 0.006
+ , n = 0.94
+Iteration 7 : errW = 1.57269e-06 , errT = 3.50916e-05 , errMu = 0.000210105
+ , alpha = 0.006
+ , n = 0.94
+Iteration 8 : errW = 1.40504e-07 , errT = 3.14427e-06 , errMu = 1.87588e-05
+ , alpha = 0.006
+ , n = 0.94
+Iteration 9 : errW = 1.25606e-08 , errT = 2.81527e-07 , errMu = 1.67744e-06
+ , alpha = 0.006
+ , n = 0.94
+Iteration 10 : errW = 1.12318e-09 , errT = 2.5196e-08 , errMu = 1.50065e-07
+ , alpha = 0.006
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0371227 , errT = 6.16843 , errMu = 422.942
+ , alpha = 0.006
+ , n = 0.88
+Iteration 2 : errW = 0.223273 , errT = 4.50256 , errMu = 422.703
+ , alpha = 0.006
+ , n = 0.88
+Iteration 3 : errW = 0.0736784 , errT = 1.49811 , errMu = 16.0124
+ , alpha = 0.006
+ , n = 0.88
+Iteration 4 : errW = 0.0120278 , errT = 0.250644 , errMu = 1.89104
+ , alpha = 0.006
+ , n = 0.88
+Iteration 5 : errW = 0.00179917 , errT = 0.0384192 , errMu = 0.262145
+ , alpha = 0.006
+ , n = 0.88
+Iteration 6 : errW = 0.000267308 , errT = 0.00579899 , errMu = 0.0378849
+ , alpha = 0.006
+ , n = 0.88
+Iteration 7 : errW = 3.97986e-05 , errT = 0.000871686 , errMu = 0.00556746
+ , alpha = 0.006
+ , n = 0.88
+Iteration 8 : errW = 5.93724e-06 , errT = 0.000130792 , errMu = 0.000825117
+ , alpha = 0.006
+ , n = 0.88
+Iteration 9 : errW = 8.86795e-07 , errT = 1.96048e-05 , errMu = 0.00012284
+ , alpha = 0.006
+ , n = 0.88
+Iteration 10 : errW = 1.32542e-07 , errT = 2.93672e-06 , errMu = 1.83321e-05
+ , alpha = 0.006
+ , n = 0.88
+Iteration 11 : errW = 1.98175e-08 , errT = 4.39721e-07 , errMu = 2.73927e-06
+ , alpha = 0.006
+ , n = 0.88
+Iteration 12 : errW = 2.96373e-09 , errT = 6.58209e-08 , errMu = 4.09583e-07
+ , alpha = 0.006
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.012298 , errT = 6.79516 , errMu = 1427.86
+ , alpha = 0.006
+ , n = 0.82
+Iteration 2 : errW = 0.17658 , errT = 3.57254 , errMu = 1395.84
+ , alpha = 0.006
+ , n = 0.82
+Iteration 3 : errW = 0.123404 , errT = 2.50334 , errMu = 41.5269
+ , alpha = 0.006
+ , n = 0.82
+Iteration 4 : errW = 0.0326456 , errT = 0.671722 , errMu = 5.91959
+ , alpha = 0.006
+ , n = 0.82
+Iteration 5 : errW = 0.00710298 , errT = 0.149062 , errMu = 1.11116
+ , alpha = 0.006
+ , n = 0.82
+Iteration 6 : errW = 0.0014928 , errT = 0.0318203 , errMu = 0.222962
+ , alpha = 0.006
+ , n = 0.82
+Iteration 7 : errW = 0.000312335 , errT = 0.00672805 , errMu = 0.0457403
+ , alpha = 0.006
+ , n = 0.82
+Iteration 8 : errW = 6.53922e-05 , errT = 0.0014183 , errMu = 0.00947648
+ , alpha = 0.006
+ , n = 0.82
+Iteration 9 : errW = 1.37058e-05 , errT = 0.000298602 , errMu = 0.00197392
+ , alpha = 0.006
+ , n = 0.82
+Iteration 10 : errW = 2.87497e-06 , errT = 6.28226e-05 , errMu = 0.000412482
+ , alpha = 0.006
+ , n = 0.82
+Iteration 11 : errW = 6.03381e-07 , errT = 1.32112e-05 , errMu = 8.63652e-05
+ , alpha = 0.006
+ , n = 0.82
+Iteration 12 : errW = 1.26677e-07 , errT = 2.7774e-06 , errMu = 1.81055e-05
+ , alpha = 0.006
+ , n = 0.82
+Iteration 13 : errW = 2.66014e-08 , errT = 5.83768e-07 , errMu = 3.7986e-06
+ , alpha = 0.006
+ , n = 0.82
+Iteration 14 : errW = 5.58698e-09 , errT = 1.22681e-07 , errMu = 7.97357e-07
+ , alpha = 0.006
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00407426 , errT = 7.10216 , errMu = 4462.3
+ , alpha = 0.006
+ , n = 0.76
+Iteration 2 : errW = 0.116053 , errT = 2.35588 , errMu = 4362.98
+ , alpha = 0.006
+ , n = 0.76
+Iteration 3 : errW = 0.151949 , errT = 3.08665 , errMu = 96.4316
+ , alpha = 0.006
+ , n = 0.76
+Iteration 4 : errW = 0.062533 , errT = 1.27983 , errMu = 14.3072
+ , alpha = 0.006
+ , n = 0.76
+Iteration 5 : errW = 0.0186801 , errT = 0.387858 , errMu = 3.23243
+ , alpha = 0.006
+ , n = 0.76
+Iteration 6 : errW = 0.00515747 , errT = 0.10861 , errMu = 0.817784
+ , alpha = 0.006
+ , n = 0.76
+Iteration 7 : errW = 0.001398 , errT = 0.0297536 , errMu = 0.214558
+ , alpha = 0.006
+ , n = 0.76
+Iteration 8 : errW = 0.000377654 , errT = 0.00809653 , errMu = 0.0570863
+ , alpha = 0.006
+ , n = 0.76
+Iteration 9 : errW = 0.000102021 , errT = 0.00219811 , errMu = 0.0152894
+ , alpha = 0.006
+ , n = 0.76
+Iteration 10 : errW = 2.75769e-05 , errT = 0.000596185 , errMu = 0.00411015
+ , alpha = 0.006
+ , n = 0.76
+Iteration 11 : errW = 7.45841e-06 , errT = 0.000161621 , errMu = 0.00110748
+ , alpha = 0.006
+ , n = 0.76
+Iteration 12 : errW = 2.01804e-06 , errT = 4.38012e-05 , errMu = 0.000298869
+ , alpha = 0.006
+ , n = 0.76
+Iteration 13 : errW = 5.46191e-07 , errT = 1.18683e-05 , errMu = 8.074e-05
+ , alpha = 0.006
+ , n = 0.76
+Iteration 14 : errW = 1.47861e-07 , errT = 3.21541e-06 , errMu = 2.18283e-05
+ , alpha = 0.006
+ , n = 0.76
+Iteration 15 : errW = 4.00345e-08 , errT = 8.71052e-07 , errMu = 5.90448e-06
+ , alpha = 0.006
+ , n = 0.76
+Iteration 16 : errW = 1.08409e-08 , errT = 2.35953e-07 , errMu = 1.59775e-06
+ , alpha = 0.006
+ , n = 0.76
+Iteration 17 : errW = 2.93585e-09 , errT = 6.39134e-08 , errMu = 4.32469e-07
+ , alpha = 0.006
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00134985 , errT = 7.31437 , errMu = 13623.2
+ , alpha = 0.006
+ , n = 0.7
+Iteration 2 : errW = 0.0655874 , errT = 1.33594 , errMu = 13373.5
+ , alpha = 0.006
+ , n = 0.7
+Iteration 3 : errW = 0.148963 , errT = 3.03436 , errMu = 223.485
+ , alpha = 0.006
+ , n = 0.7
+Iteration 4 : errW = 0.0939393 , errT = 1.91994 , errMu = 31.195
+ , alpha = 0.006
+ , n = 0.7
+Iteration 5 : errW = 0.0378501 , errT = 0.780865 , errMu = 7.75027
+ , alpha = 0.006
+ , n = 0.7
+Iteration 6 : errW = 0.0132794 , errT = 0.277239 , errMu = 2.30259
+ , alpha = 0.006
+ , n = 0.7
+Iteration 7 : errW = 0.00446715 , errT = 0.0942219 , errMu = 0.727987
+ , alpha = 0.006
+ , n = 0.7
+Iteration 8 : errW = 0.0014845 , errT = 0.0315494 , errMu = 0.235683
+ , alpha = 0.006
+ , n = 0.7
+Iteration 9 : errW = 0.000491813 , errT = 0.0105083 , errMu = 0.0770763
+ , alpha = 0.006
+ , n = 0.7
+Iteration 10 : errW = 0.000162874 , errT = 0.00349304 , errMu = 0.0253325
+ , alpha = 0.006
+ , n = 0.7
+Iteration 11 : errW = 5.39552e-05 , errT = 0.00116016 , errMu = 0.00834963
+ , alpha = 0.006
+ , n = 0.7
+Iteration 12 : errW = 1.78808e-05 , errT = 0.000385186 , errMu = 0.00275707
+ , alpha = 0.006
+ , n = 0.7
+Iteration 13 : errW = 5.92778e-06 , errT = 0.000127861 , errMu = 0.000911543
+ , alpha = 0.006
+ , n = 0.7
+Iteration 14 : errW = 1.9657e-06 , errT = 4.24381e-05 , errMu = 0.000301652
+ , alpha = 0.006
+ , n = 0.7
+Iteration 15 : errW = 6.51985e-07 , errT = 1.40847e-05 , errMu = 9.98926e-05
+ , alpha = 0.006
+ , n = 0.7
+Iteration 16 : errW = 2.16286e-07 , errT = 4.67437e-06 , errMu = 3.30969e-05
+ , alpha = 0.006
+ , n = 0.7
+Iteration 17 : errW = 7.17587e-08 , errT = 1.55128e-06 , errMu = 1.09702e-05
+ , alpha = 0.006
+ , n = 0.7
+Iteration 18 : errW = 2.38102e-08 , errT = 5.14821e-07 , errMu = 3.63726e-06
+ , alpha = 0.006
+ , n = 0.7
+Iteration 19 : errW = 7.90105e-09 , errT = 1.70853e-07 , errMu = 1.20625e-06
+ , alpha = 0.006
+ , n = 0.7
+Iteration 20 : errW = 2.622e-09 , errT = 5.67012e-08 , errMu = 4.00114e-07
+ , alpha = 0.006
+ , n = 0.7
+alpha = 0.007
+stage = 0 , n = 1
+Iteration 1 : errW = 0.362532 , errT = 0.160806 , errMu = 28.9623
+ , alpha = 0.007
+ , n = 1
+Iteration 2 : errW = 0.000280252 , errT = 0.00547998 , errMu = 0.0324285
+ , alpha = 0.007
+ , n = 1
+Iteration 3 : errW = 9.53548e-06 , errT = 0.000203146 , errMu = 0.00107621
+ , alpha = 0.007
+ , n = 1
+Iteration 4 : errW = 3.50094e-07 , errT = 7.42878e-06 , errMu = 3.9896e-05
+ , alpha = 0.007
+ , n = 1
+Iteration 5 : errW = 1.27976e-08 , errT = 2.71789e-07 , errMu = 1.45791e-06
+ , alpha = 0.007
+ , n = 1
+Iteration 6 : errW = 4.68157e-10 , errT = 9.94244e-09 , errMu = 5.33344e-08
+ , alpha = 0.007
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.119966 , errT = 4.92607 , errMu = 84.3087
+ , alpha = 0.007
+ , n = 0.94
+Iteration 2 : errW = 0.217657 , errT = 4.42738 , errMu = 99.8044
+ , alpha = 0.007
+ , n = 0.94
+Iteration 3 : errW = 0.0285087 , errT = 0.596002 , errMu = 4.03551
+ , alpha = 0.007
+ , n = 0.94
+Iteration 4 : errW = 0.00277609 , errT = 0.0602426 , errMu = 0.332453
+ , alpha = 0.007
+ , n = 0.94
+Iteration 5 : errW = 0.000268845 , errT = 0.00595728 , errMu = 0.0309358
+ , alpha = 0.007
+ , n = 0.94
+Iteration 6 : errW = 2.62037e-05 , errT = 0.000585977 , errMu = 0.00298681
+ , alpha = 0.007
+ , n = 0.94
+Iteration 7 : errW = 2.56177e-06 , errT = 5.75212e-05 , errMu = 0.000291543
+ , alpha = 0.007
+ , n = 0.94
+Iteration 8 : errW = 2.50738e-07 , errT = 5.64069e-06 , errMu = 2.85452e-05
+ , alpha = 0.007
+ , n = 0.94
+Iteration 9 : errW = 2.45516e-08 , errT = 5.52842e-07 , errMu = 2.79681e-06
+ , alpha = 0.007
+ , n = 0.94
+Iteration 10 : errW = 2.40441e-09 , errT = 5.41676e-08 , errMu = 2.74035e-07
+ , alpha = 0.007
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0397514 , errT = 6.72058 , errMu = 399.492
+ , alpha = 0.007
+ , n = 0.88
+Iteration 2 : errW = 0.239621 , errT = 4.89014 , errMu = 402.48
+ , alpha = 0.007
+ , n = 0.88
+Iteration 3 : errW = 0.0807958 , errT = 1.66466 , errMu = 15.3179
+ , alpha = 0.007
+ , n = 0.88
+Iteration 4 : errW = 0.0138588 , errT = 0.293293 , errMu = 1.85841
+ , alpha = 0.007
+ , n = 0.88
+Iteration 5 : errW = 0.00219368 , errT = 0.0476163 , errMu = 0.269716
+ , alpha = 0.007
+ , n = 0.88
+Iteration 6 : errW = 0.00034546 , errT = 0.00761428 , errMu = 0.0412469
+ , alpha = 0.007
+ , n = 0.88
+Iteration 7 : errW = 5.45459e-05 , errT = 0.00121263 , errMu = 0.00643845
+ , alpha = 0.007
+ , n = 0.88
+Iteration 8 : errW = 8.63052e-06 , errT = 0.000192797 , errMu = 0.00101415
+ , alpha = 0.007
+ , n = 0.88
+Iteration 9 : errW = 1.36715e-06 , errT = 3.06261e-05 , errMu = 0.000160407
+ , alpha = 0.007
+ , n = 0.88
+Iteration 10 : errW = 2.16699e-07 , errT = 4.86239e-06 , errMu = 2.54184e-05
+ , alpha = 0.007
+ , n = 0.88
+Iteration 11 : errW = 3.43582e-08 , errT = 7.71719e-07 , errMu = 4.03102e-06
+ , alpha = 0.007
+ , n = 0.88
+Iteration 12 : errW = 5.44846e-09 , errT = 1.22453e-07 , errMu = 6.39454e-07
+ , alpha = 0.007
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.013173 , errT = 7.44496 , errMu = 1355.3
+ , alpha = 0.007
+ , n = 0.82
+Iteration 2 : errW = 0.190216 , errT = 3.89593 , errMu = 1328.62
+ , alpha = 0.007
+ , n = 0.82
+Iteration 3 : errW = 0.134447 , errT = 2.76237 , errMu = 39.3861
+ , alpha = 0.007
+ , n = 0.82
+Iteration 4 : errW = 0.0366988 , errT = 0.766345 , errMu = 5.68468
+ , alpha = 0.007
+ , n = 0.82
+Iteration 5 : errW = 0.00831541 , errT = 0.177487 , errMu = 1.09601
+ , alpha = 0.007
+ , n = 0.82
+Iteration 6 : errW = 0.00182445 , errT = 0.0395934 , errMu = 0.228321
+ , alpha = 0.007
+ , n = 0.82
+Iteration 7 : errW = 0.000398868 , errT = 0.00874839 , errMu = 0.048903
+ , alpha = 0.007
+ , n = 0.82
+Iteration 8 : errW = 8.7296e-05 , errT = 0.00192726 , errMu = 0.010602
+ , alpha = 0.007
+ , n = 0.82
+Iteration 9 : errW = 1.913e-05 , errT = 0.000424067 , errMu = 0.00231247
+ , alpha = 0.007
+ , n = 0.82
+Iteration 10 : errW = 4.19581e-06 , errT = 9.32527e-05 , errMu = 0.000506028
+ , alpha = 0.007
+ , n = 0.82
+Iteration 11 : errW = 9.20766e-07 , errT = 2.04985e-05 , errMu = 0.000110929
+ , alpha = 0.007
+ , n = 0.82
+Iteration 12 : errW = 2.02127e-07 , errT = 4.50478e-06 , errMu = 2.43411e-05
+ , alpha = 0.007
+ , n = 0.82
+Iteration 13 : errW = 4.43801e-08 , errT = 9.89803e-07 , errMu = 5.34398e-06
+ , alpha = 0.007
+ , n = 0.82
+Iteration 14 : errW = 9.74559e-09 , errT = 2.17456e-07 , errMu = 1.17357e-06
+ , alpha = 0.007
+ , n = 0.82
+Iteration 15 : errW = 2.14025e-09 , errT = 4.77705e-08 , errMu = 2.57762e-07
+ , alpha = 0.007
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00436574 , errT = 7.8319 , errMu = 4241.16
+ , alpha = 0.007
+ , n = 0.76
+Iteration 2 : errW = 0.125515 , errT = 2.58037 , errMu = 4151.55
+ , alpha = 0.007
+ , n = 0.76
+Iteration 3 : errW = 0.165632 , errT = 3.4079 , errMu = 90.9599
+ , alpha = 0.007
+ , n = 0.76
+Iteration 4 : errW = 0.0695872 , errT = 1.44434 , errMu = 13.5641
+ , alpha = 0.007
+ , n = 0.76
+Iteration 5 : errW = 0.0214411 , errT = 0.45248 , errMu = 3.11612
+ , alpha = 0.007
+ , n = 0.76
+Iteration 6 : errW = 0.00612808 , errT = 0.131395 , errMu = 0.80982
+ , alpha = 0.007
+ , n = 0.76
+Iteration 7 : errW = 0.00172172 , errT = 0.0373417 , errMu = 0.219648
+ , alpha = 0.007
+ , n = 0.76
+Iteration 8 : errW = 0.000482365 , errT = 0.0105416 , errMu = 0.0606066
+ , alpha = 0.007
+ , n = 0.76
+Iteration 9 : errW = 0.00013519 , errT = 0.00296915 , errMu = 0.0168568
+ , alpha = 0.007
+ , n = 0.76
+Iteration 10 : errW = 3.79191e-05 , errT = 0.000835546 , errMu = 0.00470836
+ , alpha = 0.007
+ , n = 0.76
+Iteration 11 : errW = 1.06428e-05 , errT = 0.00023503 , errMu = 0.00131833
+ , alpha = 0.007
+ , n = 0.76
+Iteration 12 : errW = 2.98854e-06 , errT = 6.60953e-05 , errMu = 0.000369678
+ , alpha = 0.007
+ , n = 0.76
+Iteration 13 : errW = 8.39459e-07 , errT = 1.85844e-05 , errMu = 0.000103758
+ , alpha = 0.007
+ , n = 0.76
+Iteration 14 : errW = 2.35849e-07 , errT = 5.22494e-06 , errMu = 2.91384e-05
+ , alpha = 0.007
+ , n = 0.76
+Iteration 15 : errW = 6.62729e-08 , errT = 1.46887e-06 , errMu = 8.1859e-06
+ , alpha = 0.007
+ , n = 0.76
+Iteration 16 : errW = 1.86244e-08 , errT = 4.12915e-07 , errMu = 2.30021e-06
+ , alpha = 0.007
+ , n = 0.76
+Iteration 17 : errW = 5.23435e-09 , errT = 1.16071e-07 , errMu = 6.46441e-07
+ , alpha = 0.007
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00144705 , errT = 8.12775 , errMu = 12951.5
+ , alpha = 0.007
+ , n = 0.7
+Iteration 2 : errW = 0.0712314 , errT = 1.46987 , errMu = 12721.6
+ , alpha = 0.007
+ , n = 0.7
+Iteration 3 : errW = 0.162943 , errT = 3.3627 , errMu = 209.827
+ , alpha = 0.007
+ , n = 0.7
+Iteration 4 : errW = 0.104204 , errT = 2.15905 , errMu = 29.3012
+ , alpha = 0.007
+ , n = 0.7
+Iteration 5 : errW = 0.0429992 , errT = 0.90084 , errMu = 7.35629
+ , alpha = 0.007
+ , n = 0.7
+Iteration 6 : errW = 0.0155282 , errT = 0.32987 , errMu = 2.23057
+ , alpha = 0.007
+ , n = 0.7
+Iteration 7 : errW = 0.00538741 , errT = 0.115786 , errMu = 0.724744
+ , alpha = 0.007
+ , n = 0.7
+Iteration 8 : errW = 0.00184805 , errT = 0.0400515 , errMu = 0.242044
+ , alpha = 0.007
+ , n = 0.7
+Iteration 9 : errW = 0.000632305 , errT = 0.0137821 , errMu = 0.0818059
+ , alpha = 0.007
+ , n = 0.7
+Iteration 10 : errW = 0.000216322 , errT = 0.00473345 , errMu = 0.0278097
+ , alpha = 0.007
+ , n = 0.7
+Iteration 11 : errW = 7.40435e-05 , errT = 0.00162451 , errMu = 0.009484
+ , alpha = 0.007
+ , n = 0.7
+Iteration 12 : errW = 2.53569e-05 , errT = 0.000557355 , errMu = 0.00324055
+ , alpha = 0.007
+ , n = 0.7
+Iteration 13 : errW = 8.6873e-06 , errT = 0.000191196 , errMu = 0.00110861
+ , alpha = 0.007
+ , n = 0.7
+Iteration 14 : errW = 2.97722e-06 , errT = 6.55831e-05 , errMu = 0.000379569
+ , alpha = 0.007
+ , n = 0.7
+Iteration 15 : errW = 1.02055e-06 , errT = 2.24949e-05 , errMu = 0.000130029
+ , alpha = 0.007
+ , n = 0.7
+Iteration 16 : errW = 3.49892e-07 , errT = 7.71553e-06 , errMu = 4.4561e-05
+ , alpha = 0.007
+ , n = 0.7
+Iteration 17 : errW = 1.19974e-07 , errT = 2.64631e-06 , errMu = 1.5275e-05
+ , alpha = 0.007
+ , n = 0.7
+Iteration 18 : errW = 4.11413e-08 , errT = 9.07634e-07 , errMu = 5.23708e-06
+ , alpha = 0.007
+ , n = 0.7
+Iteration 19 : errW = 1.41091e-08 , errT = 3.11301e-07 , errMu = 1.79578e-06
+ , alpha = 0.007
+ , n = 0.7
+Iteration 20 : errW = 4.83886e-09 , errT = 1.0677e-07 , errMu = 6.15826e-07
+ , alpha = 0.007
+ , n = 0.7
+alpha = 0.008
+stage = 0 , n = 1
+Iteration 1 : errW = 0.389363 , errT = 0.423718 , errMu = 31.9988
+ , alpha = 0.008
+ , n = 1
+Iteration 2 : errW = 0.000928481 , errT = 0.0191843 , errMu = 0.0885334
+ , alpha = 0.008
+ , n = 1
+Iteration 3 : errW = 4.12635e-05 , errT = 0.000880767 , errMu = 0.00394801
+ , alpha = 0.008
+ , n = 1
+Iteration 4 : errW = 1.88658e-06 , errT = 4.01876e-05 , errMu = 0.000181148
+ , alpha = 0.008
+ , n = 1
+Iteration 5 : errW = 8.60668e-08 , errT = 1.83404e-06 , errMu = 8.26176e-06
+ , alpha = 0.008
+ , n = 1
+Iteration 6 : errW = 3.92761e-09 , errT = 8.36955e-08 , errMu = 3.77018e-07
+ , alpha = 0.008
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.128652 , errT = 5.3447 , errMu = 78.5013
+ , alpha = 0.008
+ , n = 0.94
+Iteration 2 : errW = 0.233018 , errT = 4.79358 , errMu = 95.2297
+ , alpha = 0.008
+ , n = 0.94
+Iteration 3 : errW = 0.0324879 , errT = 0.687572 , errMu = 3.96635
+ , alpha = 0.008
+ , n = 0.94
+Iteration 4 : errW = 0.00348094 , errT = 0.0763148 , errMu = 0.352071
+ , alpha = 0.008
+ , n = 0.94
+Iteration 5 : errW = 0.00037193 , errT = 0.00829934 , errMu = 0.036128
+ , alpha = 0.008
+ , n = 0.94
+Iteration 6 : errW = 3.99725e-05 , errT = 0.000898074 , errMu = 0.00385565
+ , alpha = 0.008
+ , n = 0.94
+Iteration 7 : errW = 4.30627e-06 , errT = 9.70145e-05 , errMu = 0.000415243
+ , alpha = 0.008
+ , n = 0.94
+Iteration 8 : errW = 4.64288e-07 , errT = 1.04719e-05 , errMu = 4.48003e-05
+ , alpha = 0.008
+ , n = 0.94
+Iteration 9 : errW = 5.00702e-08 , errT = 1.12991e-06 , errMu = 4.83418e-06
+ , alpha = 0.008
+ , n = 0.94
+Iteration 10 : errW = 5.40011e-09 , errT = 1.21893e-07 , errMu = 5.21559e-07
+ , alpha = 0.008
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0426463 , errT = 7.33521 , errMu = 378.228
+ , alpha = 0.008
+ , n = 0.88
+Iteration 2 : errW = 0.257375 , errT = 5.31379 , errMu = 383.953
+ , alpha = 0.008
+ , n = 0.88
+Iteration 3 : errW = 0.08893 , errT = 1.85557 , errMu = 14.691
+ , alpha = 0.008
+ , n = 0.88
+Iteration 4 : errW = 0.0161364 , errT = 0.346305 , errMu = 1.8364
+ , alpha = 0.008
+ , n = 0.88
+Iteration 5 : errW = 0.002723 , errT = 0.0599303 , errMu = 0.281042
+ , alpha = 0.008
+ , n = 0.88
+Iteration 6 : errW = 0.000457843 , errT = 0.010219 , errMu = 0.0458594
+ , alpha = 0.008
+ , n = 0.88
+Iteration 7 : errW = 7.72006e-05 , errT = 0.00173561 , errMu = 0.00766135
+ , alpha = 0.008
+ , n = 0.88
+Iteration 8 : errW = 1.30436e-05 , errT = 0.000294343 , errMu = 0.00129125
+ , alpha = 0.008
+ , n = 0.88
+Iteration 9 : errW = 2.20606e-06 , errT = 4.98819e-05 , errMu = 0.000218347
+ , alpha = 0.008
+ , n = 0.88
+Iteration 10 : errW = 3.73289e-07 , errT = 8.44994e-06 , errMu = 3.6965e-05
+ , alpha = 0.008
+ , n = 0.88
+Iteration 11 : errW = 6.31785e-08 , errT = 1.43105e-06 , errMu = 6.26002e-06
+ , alpha = 0.008
+ , n = 0.88
+Iteration 12 : errW = 1.0694e-08 , errT = 2.42318e-07 , errMu = 1.06016e-06
+ , alpha = 0.008
+ , n = 0.88
+Iteration 13 : errW = 1.81022e-09 , errT = 4.10273e-08 , errMu = 1.7953e-07
+ , alpha = 0.008
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0141387 , errT = 8.17405 , errMu = 1289.04
+ , alpha = 0.008
+ , n = 0.82
+Iteration 2 : errW = 0.2051 , errT = 4.25141 , errMu = 1267.02
+ , alpha = 0.008
+ , n = 0.82
+Iteration 3 : errW = 0.146798 , errT = 3.05361 , errMu = 37.4475
+ , alpha = 0.008
+ , n = 0.82
+Iteration 4 : errW = 0.0415516 , errT = 0.879879 , errMu = 5.48022
+ , alpha = 0.008
+ , n = 0.82
+Iteration 5 : errW = 0.00986987 , errT = 0.213963 , errMu = 1.09072
+ , alpha = 0.008
+ , n = 0.82
+Iteration 6 : errW = 0.0022767 , errT = 0.0501931 , errMu = 0.237638
+ , alpha = 0.008
+ , n = 0.82
+Iteration 7 : errW = 0.000523753 , errT = 0.0116641 , errMu = 0.0535582
+ , alpha = 0.008
+ , n = 0.82
+Iteration 8 : errW = 0.000120655 , errT = 0.00270276 , errMu = 0.0122411
+ , alpha = 0.008
+ , n = 0.82
+Iteration 9 : errW = 2.78325e-05 , errT = 0.000625605 , errMu = 0.00281535
+ , alpha = 0.008
+ , n = 0.82
+Iteration 10 : errW = 6.42587e-06 , errT = 0.000144735 , errMu = 0.000649414
+ , alpha = 0.008
+ , n = 0.82
+Iteration 11 : errW = 1.48432e-06 , errT = 3.34749e-05 , errMu = 0.000150006
+ , alpha = 0.008
+ , n = 0.82
+Iteration 12 : errW = 3.4296e-07 , errT = 7.74073e-06 , errMu = 3.46706e-05
+ , alpha = 0.008
+ , n = 0.82
+Iteration 13 : errW = 7.92558e-08 , errT = 1.78973e-06 , errMu = 8.01539e-06
+ , alpha = 0.008
+ , n = 0.82
+Iteration 14 : errW = 1.83173e-08 , errT = 4.13767e-07 , errMu = 1.85319e-06
+ , alpha = 0.008
+ , n = 0.82
+Iteration 15 : errW = 4.23367e-09 , errT = 9.56529e-08 , errMu = 4.28466e-07
+ , alpha = 0.008
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00468832 , errT = 8.65847 , errMu = 4038.62
+ , alpha = 0.008
+ , n = 0.76
+Iteration 2 : errW = 0.135903 , errT = 2.82866 , errMu = 3957.61
+ , alpha = 0.008
+ , n = 0.76
+Iteration 3 : errW = 0.180826 , errT = 3.76695 , errMu = 86.0146
+ , alpha = 0.008
+ , n = 0.76
+Iteration 4 : errW = 0.0778225 , errT = 1.63718 , errMu = 12.9021
+ , alpha = 0.008
+ , n = 0.76
+Iteration 5 : errW = 0.0248725 , errT = 0.533061 , errMu = 3.02597
+ , alpha = 0.008
+ , n = 0.76
+Iteration 6 : errW = 0.00740743 , errT = 0.161506 , errMu = 0.812911
+ , alpha = 0.008
+ , n = 0.76
+Iteration 7 : errW = 0.00217196 , errT = 0.0479176 , errMu = 0.229537
+ , alpha = 0.008
+ , n = 0.76
+Iteration 8 : errW = 0.000635436 , errT = 0.0141234 , errMu = 0.0661463
+ , alpha = 0.008
+ , n = 0.76
+Iteration 9 : errW = 0.00018602 , errT = 0.00415367 , errMu = 0.0192375
+ , alpha = 0.008
+ , n = 0.76
+Iteration 10 : errW = 5.45056e-05 , errT = 0.00122061 , errMu = 0.00562048
+ , alpha = 0.008
+ , n = 0.76
+Iteration 11 : errW = 1.59816e-05 , errT = 0.000358569 , errMu = 0.00164605
+ , alpha = 0.008
+ , n = 0.76
+Iteration 12 : errW = 4.68813e-06 , errT = 0.000105314 , errMu = 0.000482692
+ , alpha = 0.008
+ , n = 0.76
+Iteration 13 : errW = 1.37565e-06 , errT = 3.09275e-05 , errMu = 0.000141644
+ , alpha = 0.008
+ , n = 0.76
+Iteration 14 : errW = 4.03738e-07 , errT = 9.08177e-06 , errMu = 4.15796e-05
+ , alpha = 0.008
+ , n = 0.76
+Iteration 15 : errW = 1.18508e-07 , errT = 2.66668e-06 , errMu = 1.22078e-05
+ , alpha = 0.008
+ , n = 0.76
+Iteration 16 : errW = 3.47881e-08 , errT = 7.82985e-07 , errMu = 3.58451e-06
+ , alpha = 0.008
+ , n = 0.76
+Iteration 17 : errW = 1.02127e-08 , errT = 2.29892e-07 , errMu = 1.05253e-06
+ , alpha = 0.008
+ , n = 0.76
+Iteration 18 : errW = 2.99822e-09 , errT = 6.74976e-08 , errMu = 3.09057e-07
+ , alpha = 0.008
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00155498 , errT = 9.05958 , errMu = 12335.2
+ , alpha = 0.008
+ , n = 0.7
+Iteration 2 : errW = 0.0774653 , errT = 1.619 , errMu = 12122.8
+ , alpha = 0.008
+ , n = 0.7
+Iteration 3 : errW = 0.178469 , errT = 3.73008 , errMu = 197.52
+ , alpha = 0.008
+ , n = 0.7
+Iteration 4 : errW = 0.115993 , errT = 2.43519 , errMu = 27.6073
+ , alpha = 0.008
+ , n = 0.7
+Iteration 5 : errW = 0.0492457 , errT = 1.04713 , errMu = 7.03096
+ , alpha = 0.008
+ , n = 0.7
+Iteration 6 : errW = 0.0184163 , errT = 0.397805 , errMu = 2.18885
+ , alpha = 0.008
+ , n = 0.7
+Iteration 7 : errW = 0.00663417 , errT = 0.145133 , errMu = 0.734904
+ , alpha = 0.008
+ , n = 0.7
+Iteration 8 : errW = 0.00236537 , errT = 0.0522003 , errMu = 0.254496
+ , alpha = 0.008
+ , n = 0.7
+Iteration 9 : errW = 0.000841545 , errT = 0.0186786 , errMu = 0.0893638
+ , alpha = 0.008
+ , n = 0.7
+Iteration 10 : errW = 0.000299433 , errT = 0.00667113 , errMu = 0.0315976
+ , alpha = 0.008
+ , n = 0.7
+Iteration 11 : errW = 0.000106602 , errT = 0.00238095 , errMu = 0.0112145
+ , alpha = 0.008
+ , n = 0.7
+Iteration 12 : errW = 3.79717e-05 , errT = 0.000849523 , errMu = 0.00398874
+ , alpha = 0.008
+ , n = 0.7
+Iteration 13 : errW = 1.3531e-05 , errT = 0.00030307 , errMu = 0.00142046
+ , alpha = 0.008
+ , n = 0.7
+Iteration 14 : errW = 4.82312e-06 , errT = 0.000108113 , errMu = 0.000506212
+ , alpha = 0.008
+ , n = 0.7
+Iteration 15 : errW = 1.71954e-06 , errT = 3.85649e-05 , errMu = 0.000180475
+ , alpha = 0.008
+ , n = 0.7
+Iteration 16 : errW = 6.13139e-07 , errT = 1.3756e-05 , errMu = 6.43585e-05
+ , alpha = 0.008
+ , n = 0.7
+Iteration 17 : errW = 2.18649e-07 , errT = 4.90665e-06 , errMu = 2.29537e-05
+ , alpha = 0.008
+ , n = 0.7
+Iteration 18 : errW = 7.79774e-08 , errT = 1.75013e-06 , errMu = 8.18713e-06
+ , alpha = 0.008
+ , n = 0.7
+Iteration 19 : errW = 2.78107e-08 , errT = 6.24245e-07 , errMu = 2.92031e-06
+ , alpha = 0.008
+ , n = 0.7
+Iteration 20 : errW = 9.91904e-09 , errT = 2.22658e-07 , errMu = 1.04168e-06
+ , alpha = 0.008
+ , n = 0.7
+Iteration 21 : errW = 3.53786e-09 , errT = 7.94184e-08 , errMu = 3.71573e-07
+ , alpha = 0.008
+ , n = 0.7
+alpha = 0.009
+stage = 0 , n = 1
+Iteration 1 : errW = 0.419368 , errT = 0.761646 , errMu = 34.8358
+ , alpha = 0.009
+ , n = 1
+Iteration 2 : errW = 0.00203425 , errT = 0.0426809 , errMu = 0.163311
+ , alpha = 0.009
+ , n = 1
+Iteration 3 : errW = 0.000112414 , errT = 0.00240634 , errMu = 0.00904224
+ , alpha = 0.009
+ , n = 1
+Iteration 4 : errW = 6.3205e-06 , errT = 0.000135088 , errMu = 0.000509451
+ , alpha = 0.009
+ , n = 1
+Iteration 5 : errW = 3.54787e-07 , errT = 7.58456e-06 , errMu = 2.85893e-05
+ , alpha = 0.009
+ , n = 1
+Iteration 6 : errW = 1.99189e-08 , errT = 4.25822e-07 , errMu = 1.60507e-06
+ , alpha = 0.009
+ , n = 1
+Iteration 7 : errW = 1.11831e-09 , errT = 2.39071e-08 , errMu = 9.01129e-08
+ , alpha = 0.009
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.138243 , errT = 5.80885 , errMu = 73.5914
+ , alpha = 0.009
+ , n = 0.94
+Iteration 2 : errW = 0.24965 , errT = 5.19229 , errMu = 91.0348
+ , alpha = 0.009
+ , n = 0.94
+Iteration 3 : errW = 0.0372863 , errT = 0.797689 , errMu = 3.91006
+ , alpha = 0.009
+ , n = 0.94
+Iteration 4 : errW = 0.0044252 , errT = 0.09777 , errMu = 0.376126
+ , alpha = 0.009
+ , n = 0.94
+Iteration 5 : errW = 0.00052469 , errT = 0.0117588 , errMu = 0.0427897
+ , alpha = 0.009
+ , n = 0.94
+Iteration 6 : errW = 6.25099e-05 , errT = 0.00140769 , errMu = 0.0050685
+ , alpha = 0.009
+ , n = 0.94
+Iteration 7 : errW = 7.45982e-06 , errT = 0.00016828 , errMu = 0.0006049
+ , alpha = 0.009
+ , n = 0.94
+Iteration 8 : errW = 8.9067e-07 , errT = 2.0105e-05 , errMu = 7.22636e-05
+ , alpha = 0.009
+ , n = 0.94
+Iteration 9 : errW = 1.06355e-07 , errT = 2.4014e-06 , errMu = 8.63225e-06
+ , alpha = 0.009
+ , n = 0.94
+Iteration 10 : errW = 1.27001e-08 , errT = 2.86793e-07 , errMu = 1.03101e-06
+ , alpha = 0.009
+ , n = 0.94
+Iteration 11 : errW = 1.51656e-09 , errT = 3.4249e-08 , errMu = 1.23128e-07
+ , alpha = 0.009
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0458502 , errT = 8.02242 , errMu = 358.954
+ , alpha = 0.009
+ , n = 0.88
+Iteration 2 : errW = 0.276681 , errT = 5.77724 , errMu = 366.964
+ , alpha = 0.009
+ , n = 0.88
+Iteration 3 : errW = 0.0982847 , errT = 2.07551 , errMu = 14.1245
+ , alpha = 0.009
+ , n = 0.88
+Iteration 4 : errW = 0.0190011 , errT = 0.412861 , errMu = 1.82509
+ , alpha = 0.009
+ , n = 0.88
+Iteration 5 : errW = 0.00344469 , errT = 0.0766693 , errMu = 0.296565
+ , alpha = 0.009
+ , n = 0.88
+Iteration 6 : errW = 0.000622946 , errT = 0.0140346 , errMu = 0.0519927
+ , alpha = 0.009
+ , n = 0.88
+Iteration 7 : errW = 0.000112956 , errT = 0.00255936 , errMu = 0.00935403
+ , alpha = 0.009
+ , n = 0.88
+Iteration 8 : errW = 2.05168e-05 , errT = 0.000466117 , errMu = 0.00169687
+ , alpha = 0.009
+ , n = 0.88
+Iteration 9 : errW = 3.72952e-06 , errT = 8.48418e-05 , errMu = 0.000308592
+ , alpha = 0.009
+ , n = 0.88
+Iteration 10 : errW = 6.78176e-07 , errT = 1.54381e-05 , errMu = 5.61555e-05
+ , alpha = 0.009
+ , n = 0.88
+Iteration 11 : errW = 1.23337e-07 , errT = 2.80868e-06 , errMu = 1.02192e-05
+ , alpha = 0.009
+ , n = 0.88
+Iteration 12 : errW = 2.24319e-08 , errT = 5.10934e-07 , errMu = 1.85949e-06
+ , alpha = 0.009
+ , n = 0.88
+Iteration 13 : errW = 4.07993e-09 , errT = 9.29393e-08 , errMu = 3.38312e-07
+ , alpha = 0.009
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0152107 , errT = 8.99655 , errMu = 1228.46
+ , alpha = 0.009
+ , n = 0.82
+Iteration 2 : errW = 0.221377 , errT = 4.64265 , errMu = 1210.5
+ , alpha = 0.009
+ , n = 0.82
+Iteration 3 : errW = 0.160674 , errT = 3.38219 , errMu = 35.6894
+ , alpha = 0.009
+ , n = 0.82
+Iteration 4 : errW = 0.0474242 , errT = 1.01738 , errMu = 5.3041
+ , alpha = 0.009
+ , n = 0.82
+Iteration 5 : errW = 0.0118957 , errT = 0.261467 , errMu = 1.09501
+ , alpha = 0.009
+ , n = 0.82
+Iteration 6 : errW = 0.00290686 , errT = 0.0649407 , errMu = 0.250866
+ , alpha = 0.009
+ , n = 0.82
+Iteration 7 : errW = 0.000708846 , errT = 0.0159798 , errMu = 0.059827
+ , alpha = 0.009
+ , n = 0.82
+Iteration 8 : errW = 0.000173091 , errT = 0.00392101 , errMu = 0.0144986
+ , alpha = 0.009
+ , n = 0.82
+Iteration 9 : errW = 4.23182e-05 , errT = 0.000961161 , errMu = 0.00353684
+ , alpha = 0.009
+ , n = 0.82
+Iteration 10 : errW = 1.03537e-05 , errT = 0.00023551 , errMu = 0.000865134
+ , alpha = 0.009
+ , n = 0.82
+Iteration 11 : errW = 2.53416e-06 , errT = 5.76932e-05 , errMu = 0.000211842
+ , alpha = 0.009
+ , n = 0.82
+Iteration 12 : errW = 6.20388e-07 , errT = 1.41312e-05 , errMu = 5.18913e-05
+ , alpha = 0.009
+ , n = 0.82
+Iteration 13 : errW = 1.51894e-07 , errT = 3.46093e-06 , errMu = 1.27118e-05
+ , alpha = 0.009
+ , n = 0.82
+Iteration 14 : errW = 3.71918e-08 , errT = 8.47579e-07 , errMu = 3.11387e-06
+ , alpha = 0.009
+ , n = 0.82
+Iteration 15 : errW = 9.10684e-09 , errT = 2.07563e-07 , errMu = 7.62717e-07
+ , alpha = 0.009
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00504769 , errT = 9.60099 , errMu = 3852.88
+ , alpha = 0.009
+ , n = 0.76
+Iteration 2 : errW = 0.147334 , errT = 3.10379 , errMu = 3779.47
+ , alpha = 0.009
+ , n = 0.76
+Iteration 3 : errW = 0.197754 , errT = 4.16919 , errMu = 81.5394
+ , alpha = 0.009
+ , n = 0.76
+Iteration 4 : errW = 0.0875277 , errT = 1.86509 , errMu = 12.3124
+ , alpha = 0.009
+ , n = 0.76
+Iteration 5 : errW = 0.029205 , errT = 0.634992 , errMu = 2.95644
+ , alpha = 0.009
+ , n = 0.76
+Iteration 6 : errW = 0.00913001 , errT = 0.202073 , errMu = 0.822643
+ , alpha = 0.009
+ , n = 0.76
+Iteration 7 : errW = 0.00281443 , errT = 0.0630107 , errMu = 0.242315
+ , alpha = 0.009
+ , n = 0.76
+Iteration 8 : errW = 0.000865895 , errT = 0.0195181 , errMu = 0.0731634
+ , alpha = 0.009
+ , n = 0.76
+Iteration 9 : errW = 0.000266555 , errT = 0.00603231 , errMu = 0.0223468
+ , alpha = 0.009
+ , n = 0.76
+Iteration 10 : errW = 8.21199e-05 , errT = 0.00186284 , errMu = 0.00686371
+ , alpha = 0.009
+ , n = 0.76
+Iteration 11 : errW = 2.53139e-05 , errT = 0.000575065 , errMu = 0.00211386
+ , alpha = 0.009
+ , n = 0.76
+Iteration 12 : errW = 7.80602e-06 , errT = 0.000177493 , errMu = 0.00065185
+ , alpha = 0.009
+ , n = 0.76
+Iteration 13 : errW = 2.40768e-06 , errT = 5.47775e-05 , errMu = 0.000201124
+ , alpha = 0.009
+ , n = 0.76
+Iteration 14 : errW = 7.42727e-07 , errT = 1.69041e-05 , errMu = 6.2069e-05
+ , alpha = 0.009
+ , n = 0.76
+Iteration 15 : errW = 2.29139e-07 , errT = 5.21631e-06 , errMu = 1.91564e-05
+ , alpha = 0.009
+ , n = 0.76
+Iteration 16 : errW = 7.06956e-08 , errT = 1.60961e-06 , errMu = 5.91222e-06
+ , alpha = 0.009
+ , n = 0.76
+Iteration 17 : errW = 2.18123e-08 , errT = 4.96673e-07 , errMu = 1.82463e-06
+ , alpha = 0.009
+ , n = 0.76
+Iteration 18 : errW = 6.73011e-09 , errT = 1.53255e-07 , errMu = 5.63096e-07
+ , alpha = 0.009
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00167576 , errT = 10.1363 , errMu = 11768.5
+ , alpha = 0.009
+ , n = 0.7
+Iteration 2 : errW = 0.084373 , errT = 1.78547 , errMu = 11571.9
+ , alpha = 0.009
+ , n = 0.7
+Iteration 3 : errW = 0.195763 , errT = 4.142 , errMu = 186.428
+ , alpha = 0.009
+ , n = 0.7
+Iteration 4 : errW = 0.129646 , errT = 2.75643 , errMu = 26.0833
+ , alpha = 0.009
+ , n = 0.7
+Iteration 5 : errW = 0.0569388 , errT = 1.22799 , errMu = 6.73925
+ , alpha = 0.009
+ , n = 0.7
+Iteration 6 : errW = 0.0222023 , errT = 0.487107 , errMu = 2.14683
+ , alpha = 0.009
+ , n = 0.7
+Iteration 7 : errW = 0.0083639 , errT = 0.185925 , errMu = 0.741797
+ , alpha = 0.009
+ , n = 0.7
+Iteration 8 : errW = 0.00312087 , errT = 0.0699724 , errMu = 0.265929
+ , alpha = 0.009
+ , n = 0.7
+Iteration 9 : errW = 0.00116203 , errT = 0.0261933 , errMu = 0.0971257
+ , alpha = 0.009
+ , n = 0.7
+Iteration 10 : errW = 0.000432646 , errT = 0.0097849 , errMu = 0.035829
+ , alpha = 0.009
+ , n = 0.7
+Iteration 11 : errW = 0.000161144 , errT = 0.00365226 , errMu = 0.0132883
+ , alpha = 0.009
+ , n = 0.7
+Iteration 12 : errW = 6.00436e-05 , errT = 0.00136273 , errMu = 0.00494247
+ , alpha = 0.009
+ , n = 0.7
+Iteration 13 : errW = 2.23794e-05 , errT = 0.000508371 , errMu = 0.00184104
+ , alpha = 0.009
+ , n = 0.7
+Iteration 14 : errW = 8.34299e-06 , errT = 0.000189632 , errMu = 0.000686293
+ , alpha = 0.009
+ , n = 0.7
+Iteration 15 : errW = 3.1107e-06 , errT = 7.07321e-05 , errMu = 0.000255927
+ , alpha = 0.009
+ , n = 0.7
+Iteration 16 : errW = 1.15995e-06 , errT = 2.63819e-05 , errMu = 9.54542e-05
+ , alpha = 0.009
+ , n = 0.7
+Iteration 17 : errW = 4.32562e-07 , errT = 9.83984e-06 , errMu = 3.56045e-05
+ , alpha = 0.009
+ , n = 0.7
+Iteration 18 : errW = 1.61316e-07 , errT = 3.66998e-06 , errMu = 1.32808e-05
+ , alpha = 0.009
+ , n = 0.7
+Iteration 19 : errW = 6.01622e-08 , errT = 1.36879e-06 , errMu = 4.95384e-06
+ , alpha = 0.009
+ , n = 0.7
+Iteration 20 : errW = 2.24378e-08 , errT = 5.10516e-07 , errMu = 1.84781e-06
+ , alpha = 0.009
+ , n = 0.7
+Iteration 21 : errW = 8.3684e-09 , errT = 1.90406e-07 , errMu = 6.89233e-07
+ , alpha = 0.009
+ , n = 0.7
+alpha = 0.01
+stage = 0 , n = 1
+Iteration 1 : errW = 0.453256 , errT = 1.18996 , errMu = 37.4952
+ , alpha = 0.01
+ , n = 1
+Iteration 2 : errW = 0.00384755 , errT = 0.081418 , errMu = 0.258133
+ , alpha = 0.01
+ , n = 1
+Iteration 3 : errW = 0.000260183 , errT = 0.0055855 , errMu = 0.0174996
+ , alpha = 0.01
+ , n = 1
+Iteration 4 : errW = 1.78104e-05 , errT = 0.000381831 , errMu = 0.00119987
+ , alpha = 0.01
+ , n = 1
+Iteration 5 : errW = 1.21745e-06 , errT = 2.61048e-05 , errMu = 8.20004e-05
+ , alpha = 0.01
+ , n = 1
+Iteration 6 : errW = 8.32319e-08 , errT = 1.78466e-06 , errMu = 5.60588e-06
+ , alpha = 0.01
+ , n = 1
+Iteration 7 : errW = 5.69016e-09 , errT = 1.22009e-07 , errMu = 3.83244e-07
+ , alpha = 0.01
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.148884 , errT = 6.32573 , errMu = 69.5237
+ , alpha = 0.01
+ , n = 0.94
+Iteration 2 : errW = 0.26768 , errT = 5.6266 , errMu = 87.1846
+ , alpha = 0.01
+ , n = 0.94
+Iteration 3 : errW = 0.0431044 , errT = 0.930766 , errMu = 3.86527
+ , alpha = 0.01
+ , n = 0.94
+Iteration 4 : errW = 0.0057014 , errT = 0.12667 , errMu = 0.404811
+ , alpha = 0.01
+ , n = 0.94
+Iteration 5 : errW = 0.000754193 , errT = 0.0169404 , errMu = 0.0512044
+ , alpha = 0.01
+ , n = 0.94
+Iteration 6 : errW = 0.000100107 , errT = 0.00225577 , errMu = 0.00675283
+ , alpha = 0.01
+ , n = 0.94
+Iteration 7 : errW = 1.33006e-05 , errT = 0.000300014 , errMu = 0.000896826
+ , alpha = 0.01
+ , n = 0.94
+Iteration 8 : errW = 1.76758e-06 , errT = 3.9884e-05 , errMu = 0.000119208
+ , alpha = 0.01
+ , n = 0.94
+Iteration 9 : errW = 2.3491e-07 , errT = 5.30128e-06 , errMu = 1.58449e-05
+ , alpha = 0.01
+ , n = 0.94
+Iteration 10 : errW = 3.12194e-08 , errT = 7.04579e-07 , errMu = 2.10592e-06
+ , alpha = 0.01
+ , n = 0.94
+Iteration 11 : errW = 4.14902e-09 , errT = 9.36403e-08 , errMu = 2.79882e-07
+ , alpha = 0.01
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0494165 , errT = 8.79485 , errMu = 341.488
+ , alpha = 0.01
+ , n = 0.88
+Iteration 2 : errW = 0.297706 , errT = 6.28467 , errMu = 351.367
+ , alpha = 0.01
+ , n = 0.88
+Iteration 3 : errW = 0.109115 , errT = 2.33026 , errMu = 13.6125
+ , alpha = 0.01
+ , n = 0.88
+Iteration 4 : errW = 0.0226446 , errT = 0.497279 , errMu = 1.82349
+ , alpha = 0.01
+ , n = 0.88
+Iteration 5 : errW = 0.00444447 , errT = 0.0997698 , errMu = 0.315865
+ , alpha = 0.01
+ , n = 0.88
+Iteration 6 : errW = 0.000870659 , errT = 0.0197397 , errMu = 0.0597186
+ , alpha = 0.01
+ , n = 0.88
+Iteration 7 : errW = 0.000170905 , errT = 0.00389104 , errMu = 0.0116207
+ , alpha = 0.01
+ , n = 0.88
+Iteration 8 : errW = 3.3588e-05 , errT = 0.000766066 , errMu = 0.00228054
+ , alpha = 0.01
+ , n = 0.88
+Iteration 9 : errW = 6.60442e-06 , errT = 0.000150751 , errMu = 0.000448557
+ , alpha = 0.01
+ , n = 0.88
+Iteration 10 : errW = 1.29888e-06 , errT = 2.96592e-05 , errMu = 8.82651e-05
+ , alpha = 0.01
+ , n = 0.88
+Iteration 11 : errW = 2.55466e-07 , errT = 5.83452e-06 , errMu = 1.73679e-05
+ , alpha = 0.01
+ , n = 0.88
+Iteration 12 : errW = 5.02466e-08 , errT = 1.14768e-06 , errMu = 3.41706e-06
+ , alpha = 0.01
+ , n = 0.88
+Iteration 13 : errW = 9.88291e-09 , errT = 2.25748e-07 , errMu = 6.72224e-07
+ , alpha = 0.01
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0164086 , errT = 9.93046 , errMu = 1173.02
+ , alpha = 0.01
+ , n = 0.82
+Iteration 2 : errW = 0.239212 , errT = 5.07388 , errMu = 1158.56
+ , alpha = 0.01
+ , n = 0.82
+Iteration 3 : errW = 0.176344 , errT = 3.75442 , errMu = 34.0951
+ , alpha = 0.01
+ , n = 0.82
+Iteration 4 : errW = 0.0546114 , errT = 1.18558 , errMu = 5.15052
+ , alpha = 0.01
+ , n = 0.82
+Iteration 5 : errW = 0.0145787 , errT = 0.324226 , errMu = 1.10368
+ , alpha = 0.01
+ , n = 0.82
+Iteration 6 : errW = 0.00380311 , errT = 0.0858488 , errMu = 0.266105
+ , alpha = 0.01
+ , n = 0.82
+Iteration 7 : errW = 0.000990112 , errT = 0.0225203 , errMu = 0.0673351
+ , alpha = 0.01
+ , n = 0.82
+Iteration 8 : errW = 0.000258009 , errT = 0.00589043 , errMu = 0.0173766
+ , alpha = 0.01
+ , n = 0.82
+Iteration 9 : errW = 6.72912e-05 , errT = 0.00153916 , errMu = 0.00451917
+ , alpha = 0.01
+ , n = 0.82
+Iteration 10 : errW = 1.75588e-05 , errT = 0.000402021 , errMu = 0.00117874
+ , alpha = 0.01
+ , n = 0.82
+Iteration 11 : errW = 4.58292e-06 , errT = 0.000104985 , errMu = 0.000307759
+ , alpha = 0.01
+ , n = 0.82
+Iteration 12 : errW = 1.19631e-06 , errT = 2.74132e-05 , errMu = 8.03739e-05
+ , alpha = 0.01
+ , n = 0.82
+Iteration 13 : errW = 3.123e-07 , errT = 7.15753e-06 , errMu = 2.09905e-05
+ , alpha = 0.01
+ , n = 0.82
+Iteration 14 : errW = 8.15297e-08 , errT = 1.86875e-06 , errMu = 5.48153e-06
+ , alpha = 0.01
+ , n = 0.82
+Iteration 15 : errW = 2.12847e-08 , errT = 4.87895e-07 , errMu = 1.43137e-06
+ , alpha = 0.01
+ , n = 0.82
+Iteration 16 : errW = 5.55679e-09 , errT = 1.27379e-07 , errMu = 3.73744e-07
+ , alpha = 0.01
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00545124 , errT = 10.6845 , errMu = 3682.25
+ , alpha = 0.01
+ , n = 0.76
+Iteration 2 : errW = 0.159949 , errT = 3.40932 , errMu = 3615.56
+ , alpha = 0.01
+ , n = 0.76
+Iteration 3 : errW = 0.216686 , errT = 4.62128 , errMu = 77.4921
+ , alpha = 0.01
+ , n = 0.76
+Iteration 4 : errW = 0.0990862 , errT = 2.13702 , errMu = 11.7754
+ , alpha = 0.01
+ , n = 0.76
+Iteration 5 : errW = 0.034763 , errT = 0.765663 , errMu = 2.88471
+ , alpha = 0.01
+ , n = 0.76
+Iteration 6 : errW = 0.0114956 , errT = 0.257659 , errMu = 0.828444
+ , alpha = 0.01
+ , n = 0.76
+Iteration 7 : errW = 0.00375288 , errT = 0.0850049 , errMu = 0.254553
+ , alpha = 0.01
+ , n = 0.76
+Iteration 8 : errW = 0.00122258 , errT = 0.0278527 , errMu = 0.0807741
+ , alpha = 0.01
+ , n = 0.76
+Iteration 9 : errW = 0.000398352 , errT = 0.00910392 , errMu = 0.0260314
+ , alpha = 0.01
+ , n = 0.76
+Iteration 10 : errW = 0.000129856 , errT = 0.00297298 , errMu = 0.00845037
+ , alpha = 0.01
+ , n = 0.76
+Iteration 11 : errW = 4.23465e-05 , errT = 0.000970488 , errMu = 0.00275209
+ , alpha = 0.01
+ , n = 0.76
+Iteration 12 : errW = 1.38126e-05 , errT = 0.000316746 , errMu = 0.000897527
+ , alpha = 0.01
+ , n = 0.76
+Iteration 13 : errW = 4.50605e-06 , errT = 0.000103369 , errMu = 0.000292863
+ , alpha = 0.01
+ , n = 0.76
+Iteration 14 : errW = 1.47013e-06 , errT = 3.37323e-05 , errMu = 9.55782e-05
+ , alpha = 0.01
+ , n = 0.76
+Iteration 15 : errW = 4.79665e-07 , errT = 1.10075e-05 , errMu = 3.11937e-05
+ , alpha = 0.01
+ , n = 0.76
+Iteration 16 : errW = 1.56508e-07 , errT = 3.59187e-06 , errMu = 1.01804e-05
+ , alpha = 0.01
+ , n = 0.76
+Iteration 17 : errW = 5.10671e-08 , errT = 1.17205e-06 , errMu = 3.32238e-06
+ , alpha = 0.01
+ , n = 0.76
+Iteration 18 : errW = 1.6663e-08 , errT = 3.82448e-07 , errMu = 1.08422e-06
+ , alpha = 0.01
+ , n = 0.76
+Iteration 19 : errW = 5.43713e-09 , errT = 1.24794e-07 , errMu = 3.53814e-07
+ , alpha = 0.01
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00181225 , errT = 11.3934 , errMu = 11246.5
+ , alpha = 0.01
+ , n = 0.7
+Iteration 2 : errW = 0.092056 , errT = 1.9719 , errMu = 11063.9
+ , alpha = 0.01
+ , n = 0.7
+Iteration 3 : errW = 0.215093 , errT = 4.60536 , errMu = 176.423
+ , alpha = 0.01
+ , n = 0.7
+Iteration 4 : errW = 0.145604 , errT = 3.13349 , errMu = 24.6822
+ , alpha = 0.01
+ , n = 0.7
+Iteration 5 : errW = 0.0665618 , errT = 1.45448 , errMu = 6.42286
+ , alpha = 0.01
+ , n = 0.7
+Iteration 6 : errW = 0.0272643 , errT = 0.606398 , errMu = 2.07936
+ , alpha = 0.01
+ , n = 0.7
+Iteration 7 : errW = 0.0108217 , errT = 0.243783 , errMu = 0.738397
+ , alpha = 0.01
+ , n = 0.7
+Iteration 8 : errW = 0.00425657 , errT = 0.096643 , errMu = 0.274818
+ , alpha = 0.01
+ , n = 0.7
+Iteration 9 : errW = 0.00167028 , errT = 0.0380976 , errMu = 0.104934
+ , alpha = 0.01
+ , n = 0.7
+Iteration 10 : errW = 0.000655142 , errT = 0.0149839 , errMu = 0.0406266
+ , alpha = 0.01
+ , n = 0.7
+Iteration 11 : errW = 0.000256999 , errT = 0.00588753 , errMu = 0.0158432
+ , alpha = 0.01
+ , n = 0.7
+Iteration 12 : errW = 0.000100836 , errT = 0.00231236 , errMu = 0.00620075
+ , alpha = 0.01
+ , n = 0.7
+Iteration 13 : errW = 3.95712e-05 , errT = 0.00090801 , errMu = 0.00243111
+ , alpha = 0.01
+ , n = 0.7
+Iteration 14 : errW = 1.5531e-05 , errT = 0.000356519 , errMu = 0.000953943
+ , alpha = 0.01
+ , n = 0.7
+Iteration 15 : errW = 6.09621e-06 , errT = 0.000139976 , errMu = 0.000374455
+ , alpha = 0.01
+ , n = 0.7
+Iteration 16 : errW = 2.39303e-06 , errT = 5.49554e-05 , errMu = 0.000147009
+ , alpha = 0.01
+ , n = 0.7
+Iteration 17 : errW = 9.39411e-07 , errT = 2.15755e-05 , errMu = 5.77186e-05
+ , alpha = 0.01
+ , n = 0.7
+Iteration 18 : errW = 3.68787e-07 , errT = 8.47047e-06 , errMu = 2.26617e-05
+ , alpha = 0.01
+ , n = 0.7
+Iteration 19 : errW = 1.44779e-07 , errT = 3.32546e-06 , errMu = 8.89751e-06
+ , alpha = 0.01
+ , n = 0.7
+Iteration 20 : errW = 5.68381e-08 , errT = 1.30556e-06 , errMu = 3.49333e-06
+ , alpha = 0.01
+ , n = 0.7
+Iteration 21 : errW = 2.23141e-08 , errT = 5.12556e-07 , errMu = 1.37154e-06
+ , alpha = 0.01
+ , n = 0.7
+Iteration 22 : errW = 8.76034e-09 , errT = 2.01227e-07 , errMu = 5.38482e-07
+ , alpha = 0.01
+ , n = 0.7
+alpha = 0.011
+stage = 0 , n = 1
+Iteration 1 : errW = 0.492019 , errT = 1.73653 , errMu = 39.9986
+ , alpha = 0.011
+ , n = 1
+Iteration 2 : errW = 0.00676687 , errT = 0.144054 , errMu = 0.375935
+ , alpha = 0.011
+ , n = 1
+Iteration 3 : errW = 0.00055469 , errT = 0.0119406 , errMu = 0.0310163
+ , alpha = 0.011
+ , n = 1
+Iteration 4 : errW = 4.58838e-05 , errT = 0.000986492 , errMu = 0.00257061
+ , alpha = 0.011
+ , n = 1
+Iteration 5 : errW = 3.79052e-06 , errT = 8.15049e-05 , errMu = 0.000212333
+ , alpha = 0.011
+ , n = 1
+Iteration 6 : errW = 3.1317e-07 , errT = 6.73385e-06 , errMu = 1.75425e-05
+ , alpha = 0.011
+ , n = 1
+Iteration 7 : errW = 2.58737e-08 , errT = 5.56344e-07 , errMu = 1.44933e-06
+ , alpha = 0.011
+ , n = 1
+Iteration 8 : errW = 2.13766e-09 , errT = 4.59645e-08 , errMu = 1.19742e-07
+ , alpha = 0.011
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.160762 , errT = 6.90424 , errMu = 66.2395
+ , alpha = 0.011
+ , n = 0.94
+Iteration 2 : errW = 0.287243 , errT = 6.09997 , errMu = 83.6467
+ , alpha = 0.011
+ , n = 0.94
+Iteration 3 : errW = 0.0501972 , errT = 1.09241 , errMu = 3.8308
+ , alpha = 0.011
+ , n = 0.94
+Iteration 4 : errW = 0.00744154 , errT = 0.165947 , errMu = 0.437765
+ , alpha = 0.011
+ , n = 0.94
+Iteration 5 : errW = 0.00110377 , errT = 0.0248091 , errMu = 0.0616448
+ , alpha = 0.011
+ , n = 0.94
+Iteration 6 : errW = 0.000164027 , errT = 0.00369399 , errMu = 0.00907982
+ , alpha = 0.011
+ , n = 0.94
+Iteration 7 : errW = 2.43839e-05 , errT = 0.000549438 , errMu = 0.00134784
+ , alpha = 0.011
+ , n = 0.94
+Iteration 8 : errW = 3.62501e-06 , errT = 8.16954e-05 , errMu = 0.000200325
+ , alpha = 0.011
+ , n = 0.94
+Iteration 9 : errW = 5.38901e-07 , errT = 1.21457e-05 , errMu = 2.97788e-05
+ , alpha = 0.011
+ , n = 0.94
+Iteration 10 : errW = 8.01132e-08 , errT = 1.80564e-06 , errMu = 4.42681e-06
+ , alpha = 0.011
+ , n = 0.94
+Iteration 11 : errW = 1.19096e-08 , errT = 2.68428e-07 , errMu = 6.58078e-07
+ , alpha = 0.011
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0534133 , errT = 9.66853 , errMu = 325.663
+ , alpha = 0.011
+ , n = 0.88
+Iteration 2 : errW = 0.320635 , errT = 6.8408 , errMu = 337.027
+ , alpha = 0.011
+ , n = 0.88
+Iteration 3 : errW = 0.12174 , errT = 2.62717 , errMu = 13.1506
+ , alpha = 0.011
+ , n = 0.88
+Iteration 4 : errW = 0.0273301 , errT = 0.605432 , errMu = 1.82791
+ , alpha = 0.011
+ , n = 0.88
+Iteration 5 : errW = 0.00585131 , errT = 0.132125 , errMu = 0.337808
+ , alpha = 0.011
+ , n = 0.88
+Iteration 6 : errW = 0.00125026 , errT = 0.0284469 , errMu = 0.0690801
+ , alpha = 0.011
+ , n = 0.88
+Iteration 7 : errW = 0.000267419 , errT = 0.00610195 , errMu = 0.0146063
+ , alpha = 0.011
+ , n = 0.88
+Iteration 8 : errW = 5.7233e-05 , errT = 0.00130736 , errMu = 0.00311811
+ , alpha = 0.011
+ , n = 0.88
+Iteration 9 : errW = 1.22518e-05 , errT = 0.000279989 , errMu = 0.000667301
+ , alpha = 0.011
+ , n = 0.88
+Iteration 10 : errW = 2.62294e-06 , errT = 5.9953e-05 , errMu = 0.000142883
+ , alpha = 0.011
+ , n = 0.88
+Iteration 11 : errW = 5.61546e-07 , errT = 1.28365e-05 , errMu = 3.05955e-05
+ , alpha = 0.011
+ , n = 0.88
+Iteration 12 : errW = 1.20222e-07 , errT = 2.74829e-06 , errMu = 6.55105e-06
+ , alpha = 0.011
+ , n = 0.88
+Iteration 13 : errW = 2.57384e-08 , errT = 5.88396e-07 , errMu = 1.40263e-06
+ , alpha = 0.011
+ , n = 0.88
+Iteration 14 : errW = 5.51036e-09 , errT = 1.25972e-07 , errMu = 3.00304e-07
+ , alpha = 0.011
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.017758 , errT = 10.9992 , errMu = 1122.22
+ , alpha = 0.011
+ , n = 0.82
+Iteration 2 : errW = 0.258797 , errT = 5.54998 , errMu = 1110.76
+ , alpha = 0.011
+ , n = 0.82
+Iteration 3 : errW = 0.194139 , errT = 4.17819 , errMu = 32.6493
+ , alpha = 0.011
+ , n = 0.82
+Iteration 4 : errW = 0.0635079 , errT = 1.39339 , errMu = 5.00889
+ , alpha = 0.011
+ , n = 0.82
+Iteration 5 : errW = 0.0181894 , errT = 0.408312 , errMu = 1.11154
+ , alpha = 0.011
+ , n = 0.82
+Iteration 6 : errW = 0.00510531 , errT = 0.116084 , errMu = 0.282522
+ , alpha = 0.011
+ , n = 0.82
+Iteration 7 : errW = 0.00142947 , errT = 0.0326967 , errMu = 0.0762111
+ , alpha = 0.011
+ , n = 0.82
+Iteration 8 : errW = 0.000400336 , errT = 0.00918145 , errMu = 0.0210675
+ , alpha = 0.011
+ , n = 0.82
+Iteration 9 : errW = 0.000112161 , errT = 0.0025755 , errMu = 0.00587842
+ , alpha = 0.011
+ , n = 0.82
+Iteration 10 : errW = 3.14314e-05 , errT = 0.000722168 , errMu = 0.00164567
+ , alpha = 0.011
+ , n = 0.82
+Iteration 11 : errW = 8.80919e-06 , errT = 0.00020246 , errMu = 0.000461201
+ , alpha = 0.011
+ , n = 0.82
+Iteration 12 : errW = 2.46907e-06 , errT = 5.67552e-05 , errMu = 0.000129289
+ , alpha = 0.011
+ , n = 0.82
+Iteration 13 : errW = 6.92061e-07 , errT = 1.59093e-05 , errMu = 3.62453e-05
+ , alpha = 0.011
+ , n = 0.82
+Iteration 14 : errW = 1.93982e-07 , errT = 4.45952e-06 , errMu = 1.01609e-05
+ , alpha = 0.011
+ , n = 0.82
+Iteration 15 : errW = 5.43727e-08 , errT = 1.25002e-06 , errMu = 2.84835e-06
+ , alpha = 0.011
+ , n = 0.82
+Iteration 16 : errW = 1.52406e-08 , errT = 3.50385e-07 , errMu = 7.98442e-07
+ , alpha = 0.011
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00590885 , errT = 11.9427 , errMu = 3525.16
+ , alpha = 0.011
+ , n = 0.76
+Iteration 2 : errW = 0.173913 , errT = 3.74955 , errMu = 3464.4
+ , alpha = 0.011
+ , n = 0.76
+Iteration 3 : errW = 0.237949 , errT = 5.13122 , errMu = 73.8192
+ , alpha = 0.011
+ , n = 0.76
+Iteration 4 : errW = 0.112998 , errT = 2.46447 , errMu = 11.2757
+ , alpha = 0.011
+ , n = 0.76
+Iteration 5 : errW = 0.0420113 , errT = 0.935542 , errMu = 2.80786
+ , alpha = 0.011
+ , n = 0.76
+Iteration 6 : errW = 0.0148195 , errT = 0.335417 , errMu = 0.832898
+ , alpha = 0.011
+ , n = 0.76
+Iteration 7 : errW = 0.00516622 , errT = 0.117984 , errMu = 0.268268
+ , alpha = 0.011
+ , n = 0.76
+Iteration 8 : errW = 0.0017964 , errT = 0.0412125 , errMu = 0.0900741
+ , alpha = 0.011
+ , n = 0.76
+Iteration 9 : errW = 0.000624416 , errT = 0.0143582 , errMu = 0.0308541
+ , alpha = 0.011
+ , n = 0.76
+Iteration 10 : errW = 0.000217062 , errT = 0.00499723 , errMu = 0.0106643
+ , alpha = 0.011
+ , n = 0.76
+Iteration 11 : errW = 7.54665e-05 , errT = 0.00173853 , errMu = 0.00370011
+ , alpha = 0.011
+ , n = 0.76
+Iteration 12 : errW = 2.62406e-05 , errT = 0.000604722 , errMu = 0.00128578
+ , alpha = 0.011
+ , n = 0.76
+Iteration 13 : errW = 9.12479e-06 , errT = 0.000210326 , errMu = 0.000447071
+ , alpha = 0.011
+ , n = 0.76
+Iteration 14 : errW = 3.17316e-06 , errT = 7.31499e-05 , errMu = 0.00015548
+ , alpha = 0.011
+ , n = 0.76
+Iteration 15 : errW = 1.1035e-06 , errT = 2.54404e-05 , errMu = 5.40755e-05
+ , alpha = 0.011
+ , n = 0.76
+Iteration 16 : errW = 3.83761e-07 , errT = 8.84767e-06 , errMu = 1.88074e-05
+ , alpha = 0.011
+ , n = 0.76
+Iteration 17 : errW = 1.33461e-07 , errT = 3.07702e-06 , errMu = 6.54113e-06
+ , alpha = 0.011
+ , n = 0.76
+Iteration 18 : errW = 4.6414e-08 , errT = 1.07012e-06 , errMu = 2.27494e-06
+ , alpha = 0.011
+ , n = 0.76
+Iteration 19 : errW = 1.61416e-08 , errT = 3.72162e-07 , errMu = 7.91196e-07
+ , alpha = 0.011
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.0019684 , errT = 12.8804 , errMu = 10764.1
+ , alpha = 0.011
+ , n = 0.7
+Iteration 2 : errW = 0.10064 , errT = 2.18154 , errMu = 10594
+ , alpha = 0.011
+ , n = 0.7
+Iteration 3 : errW = 0.236767 , errT = 5.12777 , errMu = 167.322
+ , alpha = 0.011
+ , n = 0.7
+Iteration 4 : errW = 0.164408 , errT = 3.57898 , errMu = 23.398
+ , alpha = 0.011
+ , n = 0.7
+Iteration 5 : errW = 0.0787891 , errT = 1.74198 , errMu = 6.12433
+ , alpha = 0.011
+ , n = 0.7
+Iteration 6 : errW = 0.034203 , errT = 0.769351 , errMu = 2.01761
+ , alpha = 0.011
+ , n = 0.7
+Iteration 7 : errW = 0.0144394 , errT = 0.328582 , errMu = 0.739866
+ , alpha = 0.011
+ , n = 0.7
+Iteration 8 : errW = 0.00604413 , errT = 0.138452 , errMu = 0.287933
+ , alpha = 0.011
+ , n = 0.7
+Iteration 9 : errW = 0.00252309 , errT = 0.0580054 , errMu = 0.115895
+ , alpha = 0.011
+ , n = 0.7
+Iteration 10 : errW = 0.00105235 , errT = 0.0242418 , errMu = 0.0475033
+ , alpha = 0.011
+ , n = 0.7
+Iteration 11 : errW = 0.000438827 , errT = 0.0101203 , errMu = 0.0196508
+ , alpha = 0.011
+ , n = 0.7
+Iteration 12 : errW = 0.000182989 , errT = 0.00422288 , errMu = 0.00816522
+ , alpha = 0.011
+ , n = 0.7
+Iteration 13 : errW = 7.6309e-05 , errT = 0.00176169 , errMu = 0.00339987
+ , alpha = 0.011
+ , n = 0.7
+Iteration 14 : errW = 3.18237e-05 , errT = 0.000734864 , errMu = 0.00141702
+ , alpha = 0.011
+ , n = 0.7
+Iteration 15 : errW = 1.32723e-05 , errT = 0.000306523 , errMu = 0.000590846
+ , alpha = 0.011
+ , n = 0.7
+Iteration 16 : errW = 5.53546e-06 , errT = 0.000127852 , errMu = 0.00024641
+ , alpha = 0.011
+ , n = 0.7
+Iteration 17 : errW = 2.30872e-06 , errT = 5.33271e-05 , errMu = 0.000102773
+ , alpha = 0.011
+ , n = 0.7
+Iteration 18 : errW = 9.62934e-07 , errT = 2.22426e-05 , errMu = 4.28662e-05
+ , alpha = 0.011
+ , n = 0.7
+Iteration 19 : errW = 4.0163e-07 , errT = 9.27732e-06 , errMu = 1.78795e-05
+ , alpha = 0.011
+ , n = 0.7
+Iteration 20 : errW = 1.67517e-07 , errT = 3.86954e-06 , errMu = 7.45761e-06
+ , alpha = 0.011
+ , n = 0.7
+Iteration 21 : errW = 6.98703e-08 , errT = 1.61397e-06 , errMu = 3.11059e-06
+ , alpha = 0.011
+ , n = 0.7
+Iteration 22 : errW = 2.91426e-08 , errT = 6.73183e-07 , errMu = 1.29743e-06
+ , alpha = 0.011
+ , n = 0.7
+Iteration 23 : errW = 1.21553e-08 , errT = 2.80782e-07 , errMu = 5.41161e-07
+ , alpha = 0.011
+ , n = 0.7
+alpha = 0.012
+stage = 0 , n = 1
+Iteration 1 : errW = 0.537109 , errT = 2.44296 , errMu = 42.368
+ , alpha = 0.012
+ , n = 1
+Iteration 2 : errW = 0.0114465 , errT = 0.24481 , errMu = 0.520843
+ , alpha = 0.012
+ , n = 1
+Iteration 3 : errW = 0.00113046 , errT = 0.0243975 , errMu = 0.052195
+ , alpha = 0.012
+ , n = 1
+Iteration 4 : errW = 0.000112399 , errT = 0.00242291 , errMu = 0.00520545
+ , alpha = 0.012
+ , n = 1
+Iteration 5 : errW = 1.1161e-05 , errT = 0.000240613 , errMu = 0.000516928
+ , alpha = 0.012
+ , n = 1
+Iteration 6 : errW = 1.10835e-06 , errT = 2.38939e-05 , errMu = 5.13339e-05
+ , alpha = 0.012
+ , n = 1
+Iteration 7 : errW = 1.10064e-07 , errT = 2.37277e-06 , errMu = 5.09766e-06
+ , alpha = 0.012
+ , n = 1
+Iteration 8 : errW = 1.09298e-08 , errT = 2.35627e-07 , errMu = 5.06219e-07
+ , alpha = 0.012
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.174109 , errT = 7.55567 , errMu = 63.6754
+ , alpha = 0.012
+ , n = 0.94
+Iteration 2 : errW = 0.308493 , errT = 6.61614 , errMu = 80.3908
+ , alpha = 0.012
+ , n = 0.94
+Iteration 3 : errW = 0.0588903 , errT = 1.2898 , errMu = 3.80537
+ , alpha = 0.012
+ , n = 0.94
+Iteration 4 : errW = 0.00983608 , errT = 0.219815 , errMu = 0.474487
+ , alpha = 0.012
+ , n = 0.94
+Iteration 5 : errW = 0.00164403 , errT = 0.0369334 , errMu = 0.0745646
+ , alpha = 0.012
+ , n = 0.94
+Iteration 6 : errW = 0.000274919 , errT = 0.00618243 , errMu = 0.0123204
+ , alpha = 0.012
+ , n = 0.94
+Iteration 7 : errW = 4.59655e-05 , errT = 0.00103393 , errMu = 0.00205469
+ , alpha = 0.012
+ , n = 0.94
+Iteration 8 : errW = 7.68454e-06 , errT = 0.000172865 , errMu = 0.000343278
+ , alpha = 0.012
+ , n = 0.94
+Iteration 9 : errW = 1.28466e-06 , errT = 2.88993e-05 , errMu = 5.73751e-05
+ , alpha = 0.012
+ , n = 0.94
+Iteration 10 : errW = 2.14758e-07 , errT = 4.83119e-06 , errMu = 9.59071e-06
+ , alpha = 0.012
+ , n = 0.94
+Iteration 11 : errW = 3.59013e-08 , errT = 8.07638e-07 , errMu = 1.60323e-06
+ , alpha = 0.012
+ , n = 0.94
+Iteration 12 : errW = 6.00165e-09 , errT = 1.35014e-07 , errMu = 2.68009e-07
+ , alpha = 0.012
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0579288 , errT = 10.6643 , errMu = 311.324
+ , alpha = 0.012
+ , n = 0.88
+Iteration 2 : errW = 0.345681 , errT = 7.45096 , errMu = 323.819
+ , alpha = 0.012
+ , n = 0.88
+Iteration 3 : errW = 0.136568 , errT = 2.9754 , errMu = 12.7334
+ , alpha = 0.012
+ , n = 0.88
+Iteration 4 : errW = 0.0334229 , errT = 0.745426 , errMu = 1.83532
+ , alpha = 0.012
+ , n = 0.88
+Iteration 5 : errW = 0.00786469 , errT = 0.178196 , errMu = 0.362722
+ , alpha = 0.012
+ , n = 0.88
+Iteration 6 : errW = 0.00184616 , errT = 0.0420549 , errMu = 0.0806871
+ , alpha = 0.012
+ , n = 0.88
+Iteration 7 : errW = 0.000433336 , errT = 0.00988879 , errMu = 0.0186592
+ , alpha = 0.012
+ , n = 0.88
+Iteration 8 : errW = 0.000101718 , errT = 0.00232261 , errMu = 0.00436284
+ , alpha = 0.012
+ , n = 0.88
+Iteration 9 : errW = 2.38767e-05 , errT = 0.000545311 , errMu = 0.00102311
+ , alpha = 0.012
+ , n = 0.88
+Iteration 10 : errW = 5.60462e-06 , errT = 0.000128012 , errMu = 0.000240101
+ , alpha = 0.012
+ , n = 0.88
+Iteration 11 : errW = 1.31557e-06 , errT = 3.00493e-05 , errMu = 5.63561e-05
+ , alpha = 0.012
+ , n = 0.88
+Iteration 12 : errW = 3.08802e-07 , errT = 7.05354e-06 , errMu = 1.32283e-05
+ , alpha = 0.012
+ , n = 0.88
+Iteration 13 : errW = 7.24842e-08 , errT = 1.65567e-06 , errMu = 3.10505e-06
+ , alpha = 0.012
+ , n = 0.88
+Iteration 14 : errW = 1.7014e-08 , errT = 3.88632e-07 , errMu = 7.28842e-07
+ , alpha = 0.012
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.019293 , errT = 12.2341 , errMu = 1075.58
+ , alpha = 0.012
+ , n = 0.82
+Iteration 2 : errW = 0.28036 , errT = 6.07671 , errMu = 1066.66
+ , alpha = 0.012
+ , n = 0.82
+Iteration 3 : errW = 0.214463 , errT = 4.66292 , errMu = 31.3317
+ , alpha = 0.012
+ , n = 0.82
+Iteration 4 : errW = 0.0746488 , errT = 1.65277 , errMu = 4.8781
+ , alpha = 0.012
+ , n = 0.82
+Iteration 5 : errW = 0.0231375 , errT = 0.522923 , errMu = 1.12224
+ , alpha = 0.012
+ , n = 0.82
+Iteration 6 : errW = 0.00704789 , errT = 0.160942 , errMu = 0.302488
+ , alpha = 0.012
+ , n = 0.82
+Iteration 7 : errW = 0.00214043 , errT = 0.0490863 , errMu = 0.0876682
+ , alpha = 0.012
+ , n = 0.82
+Iteration 8 : errW = 0.000649677 , errT = 0.0149246 , errMu = 0.0261711
+ , alpha = 0.012
+ , n = 0.82
+Iteration 9 : errW = 0.000197176 , errT = 0.00453283 , errMu = 0.00789862
+ , alpha = 0.012
+ , n = 0.82
+Iteration 10 : errW = 5.98429e-05 , errT = 0.00137614 , errMu = 0.00239292
+ , alpha = 0.012
+ , n = 0.82
+Iteration 11 : errW = 1.81625e-05 , errT = 0.000417723 , errMu = 0.000725866
+ , alpha = 0.012
+ , n = 0.82
+Iteration 12 : errW = 5.51242e-06 , errT = 0.00012679 , errMu = 0.000220273
+ , alpha = 0.012
+ , n = 0.82
+Iteration 13 : errW = 1.67306e-06 , errT = 3.8483e-05 , errMu = 6.68525e-05
+ , alpha = 0.012
+ , n = 0.82
+Iteration 14 : errW = 5.07786e-07 , errT = 1.16801e-05 , errMu = 2.02904e-05
+ , alpha = 0.012
+ , n = 0.82
+Iteration 15 : errW = 1.54117e-07 , errT = 3.54502e-06 , errMu = 6.15835e-06
+ , alpha = 0.012
+ , n = 0.82
+Iteration 16 : errW = 4.67758e-08 , errT = 1.07595e-06 , errMu = 1.86913e-06
+ , alpha = 0.012
+ , n = 0.82
+Iteration 17 : errW = 1.41968e-08 , errT = 3.2656e-07 , errMu = 5.67299e-07
+ , alpha = 0.012
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00643423 , errT = 13.4221 , errMu = 3380.16
+ , alpha = 0.012
+ , n = 0.76
+Iteration 2 : errW = 0.18943 , errT = 4.12966 , errMu = 3324.6
+ , alpha = 0.012
+ , n = 0.76
+Iteration 3 : errW = 0.261922 , errT = 5.70793 , errMu = 70.4601
+ , alpha = 0.012
+ , n = 0.76
+Iteration 4 : errW = 0.129919 , errT = 2.8623 , errMu = 10.8199
+ , alpha = 0.012
+ , n = 0.76
+Iteration 5 : errW = 0.0516409 , errT = 1.16025 , errMu = 2.74275
+ , alpha = 0.012
+ , n = 0.76
+Iteration 6 : errW = 0.0196243 , errT = 0.447183 , errMu = 0.844646
+ , alpha = 0.012
+ , n = 0.76
+Iteration 7 : errW = 0.00737902 , errT = 0.169335 , errMu = 0.287476
+ , alpha = 0.012
+ , n = 0.76
+Iteration 8 : errW = 0.00276627 , errT = 0.0636861 , errMu = 0.103081
+ , alpha = 0.012
+ , n = 0.76
+Iteration 9 : errW = 0.00103603 , errT = 0.0238874 , errMu = 0.0378881
+ , alpha = 0.012
+ , n = 0.76
+Iteration 10 : errW = 0.000387893 , errT = 0.00895 , errMu = 0.0140777
+ , alpha = 0.012
+ , n = 0.76
+Iteration 11 : errW = 0.000145217 , errT = 0.00335184 , errMu = 0.00525434
+ , alpha = 0.012
+ , n = 0.76
+Iteration 12 : errW = 5.43647e-05 , errT = 0.00125506 , errMu = 0.00196472
+ , alpha = 0.012
+ , n = 0.76
+Iteration 13 : errW = 2.03526e-05 , errT = 0.000469903 , errMu = 0.000735193
+ , alpha = 0.012
+ , n = 0.76
+Iteration 14 : errW = 7.61949e-06 , errT = 0.000175929 , errMu = 0.000275189
+ , alpha = 0.012
+ , n = 0.76
+Iteration 15 : errW = 2.85257e-06 , errT = 6.58658e-05 , errMu = 0.000103018
+ , alpha = 0.012
+ , n = 0.76
+Iteration 16 : errW = 1.06795e-06 , errT = 2.46592e-05 , errMu = 3.85671e-05
+ , alpha = 0.012
+ , n = 0.76
+Iteration 17 : errW = 3.99819e-07 , errT = 9.23202e-06 , errMu = 1.44387e-05
+ , alpha = 0.012
+ , n = 0.76
+Iteration 18 : errW = 1.49685e-07 , errT = 3.45632e-06 , errMu = 5.40561e-06
+ , alpha = 0.012
+ , n = 0.76
+Iteration 19 : errW = 5.60395e-08 , errT = 1.29399e-06 , errMu = 2.02377e-06
+ , alpha = 0.012
+ , n = 0.76
+Iteration 20 : errW = 2.09802e-08 , errT = 4.84447e-07 , errMu = 7.57667e-07
+ , alpha = 0.012
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00214996 , errT = 14.6694 , errMu = 10316.7
+ , alpha = 0.012
+ , n = 0.7
+Iteration 2 : errW = 0.110287 , errT = 2.41855 , errMu = 10157.9
+ , alpha = 0.012
+ , n = 0.7
+Iteration 3 : errW = 0.261146 , errT = 5.71785 , errMu = 158.984
+ , alpha = 0.012
+ , n = 0.7
+Iteration 4 : errW = 0.186758 , errT = 4.10884 , errMu = 22.2382
+ , alpha = 0.012
+ , n = 0.7
+Iteration 5 : errW = 0.0945978 , errT = 2.1127 , errMu = 5.86879
+ , alpha = 0.012
+ , n = 0.7
+Iteration 6 : errW = 0.0439842 , errT = 0.997923 , errMu = 1.97577
+ , alpha = 0.012
+ , n = 0.7
+Iteration 7 : errW = 0.0199808 , errT = 0.457733 , errMu = 0.753391
+ , alpha = 0.012
+ , n = 0.7
+Iteration 8 : errW = 0.00900805 , errT = 0.207395 , errMu = 0.309458
+ , alpha = 0.012
+ , n = 0.7
+Iteration 9 : errW = 0.00404903 , errT = 0.093456 , errMu = 0.132713
+ , alpha = 0.012
+ , n = 0.7
+Iteration 10 : errW = 0.00181766 , errT = 0.0420074 , errMu = 0.0582388
+ , alpha = 0.012
+ , n = 0.7
+Iteration 11 : errW = 0.000815513 , errT = 0.0188599 , errMu = 0.0258514
+ , alpha = 0.012
+ , n = 0.7
+Iteration 12 : errW = 0.000365806 , errT = 0.00846293 , errMu = 0.0115381
+ , alpha = 0.012
+ , n = 0.7
+Iteration 13 : errW = 0.000164071 , errT = 0.00379658 , errMu = 0.00516304
+ , alpha = 0.012
+ , n = 0.7
+Iteration 14 : errW = 7.35874e-05 , errT = 0.001703 , errMu = 0.00231313
+ , alpha = 0.012
+ , n = 0.7
+Iteration 15 : errW = 3.30045e-05 , errT = 0.000763859 , errMu = 0.00103691
+ , alpha = 0.012
+ , n = 0.7
+Iteration 16 : errW = 1.48028e-05 , errT = 0.000342611 , errMu = 0.000464946
+ , alpha = 0.012
+ , n = 0.7
+Iteration 17 : errW = 6.63924e-06 , errT = 0.000153668 , errMu = 0.000208508
+ , alpha = 0.012
+ , n = 0.7
+Iteration 18 : errW = 2.97779e-06 , errT = 6.89231e-05 , errMu = 9.35129e-05
+ , alpha = 0.012
+ , n = 0.7
+Iteration 19 : errW = 1.33558e-06 , errT = 3.09133e-05 , errMu = 4.19407e-05
+ , alpha = 0.012
+ , n = 0.7
+Iteration 20 : errW = 5.99031e-07 , errT = 1.38652e-05 , errMu = 1.88108e-05
+ , alpha = 0.012
+ , n = 0.7
+Iteration 21 : errW = 2.68676e-07 , errT = 6.21877e-06 , errMu = 8.4369e-06
+ , alpha = 0.012
+ , n = 0.7
+Iteration 22 : errW = 1.20506e-07 , errT = 2.78923e-06 , errMu = 3.78408e-06
+ , alpha = 0.012
+ , n = 0.7
+Iteration 23 : errW = 5.4049e-08 , errT = 1.25102e-06 , errMu = 1.69723e-06
+ , alpha = 0.012
+ , n = 0.7
+Iteration 24 : errW = 2.42419e-08 , errT = 5.61105e-07 , errMu = 7.61237e-07
+ , alpha = 0.012
+ , n = 0.7
+alpha = 0.013
+stage = 0 , n = 1
+Iteration 1 : errW = 0.590784 , errT = 3.37524 , errMu = 44.628
+ , alpha = 0.013
+ , n = 1
+Iteration 2 : errW = 0.0190213 , errT = 0.40835 , errMu = 0.699011
+ , alpha = 0.013
+ , n = 1
+Iteration 3 : errW = 0.00225533 , errT = 0.0487898 , errMu = 0.0852566
+ , alpha = 0.013
+ , n = 1
+Iteration 4 : errW = 0.000268609 , errT = 0.00580419 , errMu = 0.0102096
+ , alpha = 0.013
+ , n = 1
+Iteration 5 : errW = 3.19466e-05 , errT = 0.000690361 , errMu = 0.00121485
+ , alpha = 0.013
+ , n = 1
+Iteration 6 : errW = 3.79965e-06 , errT = 8.21093e-05 , errMu = 0.0001445
+ , alpha = 0.013
+ , n = 1
+Iteration 7 : errW = 4.51915e-07 , errT = 9.76577e-06 , errMu = 1.71864e-05
+ , alpha = 0.013
+ , n = 1
+Iteration 8 : errW = 5.37491e-08 , errT = 1.1615e-06 , errMu = 2.04409e-06
+ , alpha = 0.013
+ , n = 1
+Iteration 9 : errW = 6.39272e-09 , errT = 1.38145e-07 , errMu = 2.43116e-07
+ , alpha = 0.013
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.189229 , errT = 8.29459 , errMu = 61.7632
+ , alpha = 0.013
+ , n = 0.94
+Iteration 2 : errW = 0.331597 , errT = 7.17921 , errMu = 77.3886
+ , alpha = 0.013
+ , n = 0.94
+Iteration 3 : errW = 0.0696015 , errT = 1.5321 , errMu = 3.78729
+ , alpha = 0.013
+ , n = 0.94
+Iteration 4 : errW = 0.0131645 , errT = 0.294455 , errMu = 0.515487
+ , alpha = 0.013
+ , n = 0.94
+Iteration 5 : errW = 0.00249282 , errT = 0.0559257 , errMu = 0.0908134
+ , alpha = 0.013
+ , n = 0.94
+Iteration 6 : errW = 0.000471752 , errT = 0.0105874 , errMu = 0.016927
+ , alpha = 0.013
+ , n = 0.94
+Iteration 7 : errW = 8.92309e-05 , errT = 0.0020027 , errMu = 0.00319025
+ , alpha = 0.013
+ , n = 0.94
+Iteration 8 : errW = 1.68749e-05 , errT = 0.000378744 , errMu = 0.000602733
+ , alpha = 0.013
+ , n = 0.94
+Iteration 9 : errW = 3.19111e-06 , errT = 7.16226e-05 , errMu = 0.000113945
+ , alpha = 0.013
+ , n = 0.94
+Iteration 10 : errW = 6.03443e-07 , errT = 1.3544e-05 , errMu = 2.15448e-05
+ , alpha = 0.013
+ , n = 0.94
+Iteration 11 : errW = 1.14111e-07 , errT = 2.56118e-06 , errMu = 4.07397e-06
+ , alpha = 0.013
+ , n = 0.94
+Iteration 12 : errW = 2.15785e-08 , errT = 4.8432e-07 , errMu = 7.70376e-07
+ , alpha = 0.013
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0630808 , errT = 11.8097 , errMu = 298.327
+ , alpha = 0.013
+ , n = 0.88
+Iteration 2 : errW = 0.373085 , errT = 8.12119 , errMu = 311.625
+ , alpha = 0.013
+ , n = 0.88
+Iteration 3 : errW = 0.154105 , errT = 3.38632 , errMu = 12.3543
+ , alpha = 0.013
+ , n = 0.88
+Iteration 4 : errW = 0.0414416 , errT = 0.928784 , errMu = 1.84787
+ , alpha = 0.013
+ , n = 0.88
+Iteration 5 : errW = 0.0108036 , errT = 0.245105 , errMu = 0.392768
+ , alpha = 0.013
+ , n = 0.88
+Iteration 6 : errW = 0.00280869 , errT = 0.0639363 , errMu = 0.0957856
+ , alpha = 0.013
+ , n = 0.88
+Iteration 7 : errW = 0.000729455 , errT = 0.0166204 , errMu = 0.0244223
+ , alpha = 0.013
+ , n = 0.88
+Iteration 8 : errW = 0.000189369 , errT = 0.00431582 , errMu = 0.00630616
+ , alpha = 0.013
+ , n = 0.88
+Iteration 9 : errW = 4.91526e-05 , errT = 0.0011203 , errMu = 0.00163412
+ , alpha = 0.013
+ , n = 0.88
+Iteration 10 : errW = 1.27572e-05 , errT = 0.000290773 , errMu = 0.000423891
+ , alpha = 0.013
+ , n = 0.88
+Iteration 11 : errW = 3.31094e-06 , errT = 7.54666e-05 , errMu = 0.000109993
+ , alpha = 0.013
+ , n = 0.88
+Iteration 12 : errW = 8.59299e-07 , errT = 1.95861e-05 , errMu = 2.85444e-05
+ , alpha = 0.013
+ , n = 0.88
+Iteration 13 : errW = 2.23015e-07 , errT = 5.08324e-06 , errMu = 7.40792e-06
+ , alpha = 0.013
+ , n = 0.88
+Iteration 14 : errW = 5.78795e-08 , errT = 1.31926e-06 , errMu = 1.92256e-06
+ , alpha = 0.013
+ , n = 0.88
+Iteration 15 : errW = 1.50215e-08 , errT = 3.42389e-07 , errMu = 4.9896e-07
+ , alpha = 0.013
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0210611 , errT = 13.6783 , errMu = 1032.66
+ , alpha = 0.013
+ , n = 0.82
+Iteration 2 : errW = 0.304166 , errT = 6.66083 , errMu = 1025.86
+ , alpha = 0.013
+ , n = 0.82
+Iteration 3 : errW = 0.237808 , errT = 5.21978 , errMu = 30.1229
+ , alpha = 0.013
+ , n = 0.82
+Iteration 4 : errW = 0.0887718 , errT = 1.98022 , errMu = 4.76336
+ , alpha = 0.013
+ , n = 0.82
+Iteration 5 : errW = 0.0300593 , errT = 0.682327 , errMu = 1.14105
+ , alpha = 0.013
+ , n = 0.82
+Iteration 6 : errW = 0.0100359 , errT = 0.229543 , errMu = 0.328871
+ , alpha = 0.013
+ , n = 0.82
+Iteration 7 : errW = 0.00333925 , errT = 0.0765804 , errMu = 0.10339
+ , alpha = 0.013
+ , n = 0.82
+Iteration 8 : errW = 0.00110967 , errT = 0.0254721 , errMu = 0.0336575
+ , alpha = 0.013
+ , n = 0.82
+Iteration 9 : errW = 0.000368569 , errT = 0.00846325 , errMu = 0.011097
+ , alpha = 0.013
+ , n = 0.82
+Iteration 10 : errW = 0.000122393 , errT = 0.00281082 , errMu = 0.00367517
+ , alpha = 0.013
+ , n = 0.82
+Iteration 11 : errW = 4.06409e-05 , errT = 0.000933385 , errMu = 0.00121911
+ , alpha = 0.013
+ , n = 0.82
+Iteration 12 : errW = 1.34945e-05 , errT = 0.00030993 , errMu = 0.000404631
+ , alpha = 0.013
+ , n = 0.82
+Iteration 13 : errW = 4.48068e-06 , errT = 0.00010291 , errMu = 0.00013433
+ , alpha = 0.013
+ , n = 0.82
+Iteration 14 : errW = 1.48775e-06 , errT = 3.417e-05 , errMu = 4.45992e-05
+ , alpha = 0.013
+ , n = 0.82
+Iteration 15 : errW = 4.93987e-07 , errT = 1.13457e-05 , errMu = 1.4808e-05
+ , alpha = 0.013
+ , n = 0.82
+Iteration 16 : errW = 1.64022e-07 , errT = 3.76718e-06 , errMu = 4.91672e-06
+ , alpha = 0.013
+ , n = 0.82
+Iteration 17 : errW = 5.44611e-08 , errT = 1.25084e-06 , errMu = 1.63251e-06
+ , alpha = 0.013
+ , n = 0.82
+Iteration 18 : errW = 1.8083e-08 , errT = 4.15323e-07 , errMu = 5.42051e-07
+ , alpha = 0.013
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00704719 , errT = 15.1901 , errMu = 3245.84
+ , alpha = 0.013
+ , n = 0.76
+Iteration 2 : errW = 0.206753 , errT = 4.55615 , errMu = 3194.82
+ , alpha = 0.013
+ , n = 0.76
+Iteration 3 : errW = 0.289061 , errT = 6.36195 , errMu = 67.374
+ , alpha = 0.013
+ , n = 0.76
+Iteration 4 : errW = 0.150736 , errT = 3.35039 , errMu = 10.4096
+ , alpha = 0.013
+ , n = 0.76
+Iteration 5 : errW = 0.0646928 , errT = 1.46322 , errMu = 2.69486
+ , alpha = 0.013
+ , n = 0.76
+Iteration 6 : errW = 0.026787 , errT = 0.612743 , errMu = 0.867414
+ , alpha = 0.013
+ , n = 0.76
+Iteration 7 : errW = 0.0109952 , errT = 0.252736 , errMu = 0.315041
+ , alpha = 0.013
+ , n = 0.76
+Iteration 8 : errW = 0.00449865 , errT = 0.103607 , errMu = 0.12199
+ , alpha = 0.013
+ , n = 0.76
+Iteration 9 : errW = 0.00183796 , errT = 0.0423628 , errMu = 0.0486738
+ , alpha = 0.013
+ , n = 0.76
+Iteration 10 : errW = 0.000750423 , errT = 0.0173023 , errMu = 0.0196744
+ , alpha = 0.013
+ , n = 0.76
+Iteration 11 : errW = 0.000306304 , errT = 0.00706344 , errMu = 0.00799613
+ , alpha = 0.013
+ , n = 0.76
+Iteration 12 : errW = 0.00012501 , errT = 0.00288298 , errMu = 0.0032573
+ , alpha = 0.013
+ , n = 0.76
+Iteration 13 : errW = 5.10175e-05 , errT = 0.00117661 , errMu = 0.0013282
+ , alpha = 0.013
+ , n = 0.76
+Iteration 14 : errW = 2.08202e-05 , errT = 0.00048018 , errMu = 0.000541826
+ , alpha = 0.013
+ , n = 0.76
+Iteration 15 : errW = 8.49663e-06 , errT = 0.000195961 , errMu = 0.000221076
+ , alpha = 0.013
+ , n = 0.76
+Iteration 16 : errW = 3.46743e-06 , errT = 7.9971e-05 , errMu = 9.02118e-05
+ , alpha = 0.013
+ , n = 0.76
+Iteration 17 : errW = 1.41504e-06 , errT = 3.26358e-05 , errMu = 3.68133e-05
+ , alpha = 0.013
+ , n = 0.76
+Iteration 18 : errW = 5.77471e-07 , errT = 1.33185e-05 , errMu = 1.5023e-05
+ , alpha = 0.013
+ , n = 0.76
+Iteration 19 : errW = 2.35663e-07 , errT = 5.43522e-06 , errMu = 6.13072e-06
+ , alpha = 0.013
+ , n = 0.76
+Iteration 20 : errW = 9.61727e-08 , errT = 2.21808e-06 , errMu = 2.5019e-06
+ , alpha = 0.013
+ , n = 0.76
+Iteration 21 : errW = 3.92475e-08 , errT = 9.05188e-07 , errMu = 1.02101e-06
+ , alpha = 0.013
+ , n = 0.76
+Iteration 22 : errW = 1.60167e-08 , errT = 3.69402e-07 , errMu = 4.16667e-07
+ , alpha = 0.013
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00236578 , errT = 16.8721 , errMu = 9899.52
+ , alpha = 0.013
+ , n = 0.7
+Iteration 2 : errW = 0.121207 , errT = 2.68843 , errMu = 9750.71
+ , alpha = 0.013
+ , n = 0.7
+Iteration 3 : errW = 0.288668 , errT = 6.386 , errMu = 151.329
+ , alpha = 0.013
+ , n = 0.7
+Iteration 4 : errW = 0.213591 , errT = 4.74418 , errMu = 21.1915
+ , alpha = 0.013
+ , n = 0.7
+Iteration 5 : errW = 0.11543 , errT = 2.59918 , errMu = 5.65143
+ , alpha = 0.013
+ , n = 0.7
+Iteration 6 : errW = 0.0581961 , errT = 1.32796 , errMu = 1.95339
+ , alpha = 0.013
+ , n = 0.7
+Iteration 7 : errW = 0.0288475 , errT = 0.662956 , errMu = 0.780982
+ , alpha = 0.013
+ , n = 0.7
+Iteration 8 : errW = 0.0142174 , errT = 0.327767 , errMu = 0.342473
+ , alpha = 0.013
+ , n = 0.7
+Iteration 9 : errW = 0.00698792 , errT = 0.161318 , errMu = 0.158553
+ , alpha = 0.013
+ , n = 0.7
+Iteration 10 : errW = 0.00342958 , errT = 0.079222 , errMu = 0.0755436
+ , alpha = 0.013
+ , n = 0.7
+Iteration 11 : errW = 0.00168189 , errT = 0.0388627 , errMu = 0.0365119
+ , alpha = 0.013
+ , n = 0.7
+Iteration 12 : errW = 0.000824488 , errT = 0.019054 , errMu = 0.0177704
+ , alpha = 0.013
+ , n = 0.7
+Iteration 13 : errW = 0.000404096 , errT = 0.00933943 , errMu = 0.00867834
+ , alpha = 0.013
+ , n = 0.7
+Iteration 14 : errW = 0.000198036 , errT = 0.00457718 , errMu = 0.00424527
+ , alpha = 0.013
+ , n = 0.7
+Iteration 15 : errW = 9.70472e-05 , errT = 0.00224309 , errMu = 0.00207845
+ , alpha = 0.013
+ , n = 0.7
+Iteration 16 : errW = 4.75569e-05 , errT = 0.00109922 , errMu = 0.00101803
+ , alpha = 0.013
+ , n = 0.7
+Iteration 17 : errW = 2.33045e-05 , errT = 0.000538657 , errMu = 0.00049874
+ , alpha = 0.013
+ , n = 0.7
+Iteration 18 : errW = 1.14199e-05 , errT = 0.00026396 , errMu = 0.000244366
+ , alpha = 0.013
+ , n = 0.7
+Iteration 19 : errW = 5.59613e-06 , errT = 0.000129349 , errMu = 0.000119738
+ , alpha = 0.013
+ , n = 0.7
+Iteration 20 : errW = 2.74227e-06 , errT = 6.3385e-05 , errMu = 5.86732e-05
+ , alpha = 0.013
+ , n = 0.7
+Iteration 21 : errW = 1.3438e-06 , errT = 3.10606e-05 , errMu = 2.87511e-05
+ , alpha = 0.013
+ , n = 0.7
+Iteration 22 : errW = 6.58502e-07 , errT = 1.52207e-05 , errMu = 1.40888e-05
+ , alpha = 0.013
+ , n = 0.7
+Iteration 23 : errW = 3.22686e-07 , errT = 7.45859e-06 , errMu = 6.90388e-06
+ , alpha = 0.013
+ , n = 0.7
+Iteration 24 : errW = 1.58126e-07 , errT = 3.65494e-06 , errMu = 3.3831e-06
+ , alpha = 0.013
+ , n = 0.7
+Iteration 25 : errW = 7.74867e-08 , errT = 1.79103e-06 , errMu = 1.65782e-06
+ , alpha = 0.013
+ , n = 0.7
+Iteration 26 : errW = 3.79709e-08 , errT = 8.77661e-07 , errMu = 8.12383e-07
+ , alpha = 0.013
+ , n = 0.7
+alpha = 0.014
+stage = 0 , n = 1
+Iteration 1 : errW = 0.6569 , errT = 4.64776 , errMu = 46.8089
+ , alpha = 0.014
+ , n = 1
+Iteration 2 : errW = 0.0316238 , errT = 0.681039 , errMu = 0.920489
+ , alpha = 0.014
+ , n = 1
+Iteration 3 : errW = 0.0044972 , errT = 0.0974995 , errMu = 0.137637
+ , alpha = 0.014
+ , n = 1
+Iteration 4 : errW = 0.000640588 , errT = 0.0138723 , errMu = 0.0198047
+ , alpha = 0.014
+ , n = 1
+Iteration 5 : errW = 9.10906e-05 , errT = 0.00197274 , errMu = 0.00282009
+ , alpha = 0.014
+ , n = 1
+Iteration 6 : errW = 1.29525e-05 , errT = 0.00028051 , errMu = 0.000401084
+ , alpha = 0.014
+ , n = 1
+Iteration 7 : errW = 1.84174e-06 , errT = 3.98862e-05 , errMu = 5.70324e-05
+ , alpha = 0.014
+ , n = 1
+Iteration 8 : errW = 2.61879e-07 , errT = 5.67147e-06 , errMu = 8.10954e-06
+ , alpha = 0.014
+ , n = 1
+Iteration 9 : errW = 3.7237e-08 , errT = 8.06433e-07 , errMu = 1.15311e-06
+ , alpha = 0.014
+ , n = 1
+Iteration 10 : errW = 5.29477e-09 , errT = 1.14668e-07 , errMu = 1.63962e-07
+ , alpha = 0.014
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.206528 , errT = 9.1403 , errMu = 60.4318
+ , alpha = 0.014
+ , n = 0.94
+Iteration 2 : errW = 0.356734 , errT = 7.79354 , errMu = 74.6138
+ , alpha = 0.014
+ , n = 0.94
+Iteration 3 : errW = 0.0828697 , errT = 1.83111 , errMu = 3.77454
+ , alpha = 0.014
+ , n = 0.94
+Iteration 4 : errW = 0.0178438 , errT = 0.399088 , errMu = 0.562127
+ , alpha = 0.014
+ , n = 0.94
+Iteration 5 : errW = 0.00385143 , errT = 0.086242 , errMu = 0.11161
+ , alpha = 0.014
+ , n = 0.94
+Iteration 6 : errW = 0.000830314 , errT = 0.0185905 , errMu = 0.0236151
+ , alpha = 0.014
+ , n = 0.94
+Iteration 7 : errW = 0.000178881 , errT = 0.00400481 , errMu = 0.00506389
+ , alpha = 0.014
+ , n = 0.94
+Iteration 8 : errW = 3.85291e-05 , errT = 0.000862582 , errMu = 0.00108932
+ , alpha = 0.014
+ , n = 0.94
+Iteration 9 : errW = 8.2983e-06 , errT = 0.00018578 , errMu = 0.000234527
+ , alpha = 0.014
+ , n = 0.94
+Iteration 10 : errW = 1.78724e-06 , errT = 4.00121e-05 , errMu = 5.05051e-05
+ , alpha = 0.014
+ , n = 0.94
+Iteration 11 : errW = 3.84922e-07 , errT = 8.61752e-06 , errMu = 1.0877e-05
+ , alpha = 0.014
+ , n = 0.94
+Iteration 12 : errW = 8.29017e-08 , errT = 1.85598e-06 , errMu = 2.34258e-06
+ , alpha = 0.014
+ , n = 0.94
+Iteration 13 : errW = 1.78548e-08 , errT = 3.99727e-07 , errMu = 5.04524e-07
+ , alpha = 0.014
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0690316 , errT = 13.1427 , errMu = 286.539
+ , alpha = 0.014
+ , n = 0.88
+Iteration 2 : errW = 0.403119 , errT = 8.85831 , errMu = 300.334
+ , alpha = 0.014
+ , n = 0.88
+Iteration 3 : errW = 0.174998 , errT = 3.87414 , errMu = 12.0074
+ , alpha = 0.014
+ , n = 0.88
+Iteration 4 : errW = 0.0521325 , errT = 1.1721 , errMu = 1.86845
+ , alpha = 0.014
+ , n = 0.88
+Iteration 5 : errW = 0.0151891 , errT = 0.34446 , errMu = 0.4302
+ , alpha = 0.014
+ , n = 0.88
+Iteration 6 : errW = 0.00441427 , errT = 0.100271 , errMu = 0.116017
+ , alpha = 0.014
+ , n = 0.88
+Iteration 7 : errW = 0.00128082 , errT = 0.0291018 , errMu = 0.032914
+ , alpha = 0.014
+ , n = 0.88
+Iteration 8 : errW = 0.000371362 , errT = 0.00843807 , errMu = 0.00947634
+ , alpha = 0.014
+ , n = 0.88
+Iteration 9 : errW = 0.000107643 , errT = 0.00244584 , errMu = 0.00274042
+ , alpha = 0.014
+ , n = 0.88
+Iteration 10 : errW = 3.11979e-05 , errT = 0.000708874 , errMu = 0.000793606
+ , alpha = 0.014
+ , n = 0.88
+Iteration 11 : errW = 9.04174e-06 , errT = 0.000205444 , errMu = 0.000229932
+ , alpha = 0.014
+ , n = 0.88
+Iteration 12 : errW = 2.62043e-06 , errT = 5.95408e-05 , errMu = 6.66299e-05
+ , alpha = 0.014
+ , n = 0.88
+Iteration 13 : errW = 7.59435e-07 , errT = 1.72557e-05 , errMu = 1.93093e-05
+ , alpha = 0.014
+ , n = 0.88
+Iteration 14 : errW = 2.20094e-07 , errT = 5.00092e-06 , errMu = 5.59597e-06
+ , alpha = 0.014
+ , n = 0.88
+Iteration 15 : errW = 6.3786e-08 , errT = 1.44933e-06 , errMu = 1.62177e-06
+ , alpha = 0.014
+ , n = 0.88
+Iteration 16 : errW = 1.8486e-08 , errT = 4.20034e-07 , errMu = 4.70008e-07
+ , alpha = 0.014
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0231301 , errT = 15.394 , errMu = 993.04
+ , alpha = 0.014
+ , n = 0.82
+Iteration 2 : errW = 0.330537 , errT = 7.31055 , errMu = 987.979
+ , alpha = 0.014
+ , n = 0.82
+Iteration 3 : errW = 0.264791 , errT = 5.86256 , errMu = 29.0096
+ , alpha = 0.014
+ , n = 0.82
+Iteration 4 : errW = 0.106909 , errT = 2.39872 , errMu = 4.66566
+ , alpha = 0.014
+ , n = 0.82
+Iteration 5 : errW = 0.0399587 , errT = 0.90896 , errMu = 1.17027
+ , alpha = 0.014
+ , n = 0.82
+Iteration 6 : errW = 0.0147894 , errT = 0.338031 , errMu = 0.36407
+ , alpha = 0.014
+ , n = 0.82
+Iteration 7 : errW = 0.0054561 , errT = 0.124863 , errMu = 0.1255
+ , alpha = 0.014
+ , n = 0.82
+Iteration 8 : errW = 0.00200959 , errT = 0.0460031 , errMu = 0.0450633
+ , alpha = 0.014
+ , n = 0.82
+Iteration 9 : errW = 0.000739594 , errT = 0.0169319 , errMu = 0.0164257
+ , alpha = 0.014
+ , n = 0.82
+Iteration 10 : errW = 0.000272104 , errT = 0.0062295 , errMu = 0.00602045
+ , alpha = 0.014
+ , n = 0.82
+Iteration 11 : errW = 0.000100096 , errT = 0.00229159 , errMu = 0.00221131
+ , alpha = 0.014
+ , n = 0.82
+Iteration 12 : errW = 3.6819e-05 , errT = 0.000842933 , errMu = 0.000812889
+ , alpha = 0.014
+ , n = 0.82
+Iteration 13 : errW = 1.35432e-05 , errT = 0.000310056 , errMu = 0.000298924
+ , alpha = 0.014
+ , n = 0.82
+Iteration 14 : errW = 4.98153e-06 , errT = 0.000114047 , errMu = 0.000109939
+ , alpha = 0.014
+ , n = 0.82
+Iteration 15 : errW = 1.83234e-06 , errT = 4.19493e-05 , errMu = 4.04363e-05
+ , alpha = 0.014
+ , n = 0.82
+Iteration 16 : errW = 6.73979e-07 , errT = 1.543e-05 , errMu = 1.48731e-05
+ , alpha = 0.014
+ , n = 0.82
+Iteration 17 : errW = 2.47906e-07 , errT = 5.67554e-06 , errMu = 5.47064e-06
+ , alpha = 0.014
+ , n = 0.82
+Iteration 18 : errW = 9.11859e-08 , errT = 2.0876e-06 , errMu = 2.01222e-06
+ , alpha = 0.014
+ , n = 0.82
+Iteration 19 : errW = 3.35404e-08 , errT = 7.67872e-07 , errMu = 7.40144e-07
+ , alpha = 0.014
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00777813 , errT = 17.3506 , errMu = 3120.81
+ , alpha = 0.014
+ , n = 0.76
+Iteration 2 : errW = 0.226208 , errT = 5.0374 , errMu = 3073.72
+ , alpha = 0.014
+ , n = 0.76
+Iteration 3 : errW = 0.319932 , errT = 7.10621 , errMu = 64.5321
+ , alpha = 0.014
+ , n = 0.76
+Iteration 4 : errW = 0.176664 , errT = 3.95587 , errMu = 10.0403
+ , alpha = 0.014
+ , n = 0.76
+Iteration 5 : errW = 0.0827709 , errT = 1.88034 , errMu = 2.66346
+ , alpha = 0.014
+ , n = 0.76
+Iteration 6 : errW = 0.0378352 , errT = 0.866345 , errMu = 0.902899
+ , alpha = 0.014
+ , n = 0.76
+Iteration 7 : errW = 0.017199 , errT = 0.394854 , errMu = 0.353912
+ , alpha = 0.014
+ , n = 0.76
+Iteration 8 : errW = 0.00779808 , errT = 0.17916 , errMu = 0.149926
+ , alpha = 0.014
+ , n = 0.76
+Iteration 9 : errW = 0.00353053 , errT = 0.0811295 , errMu = 0.0658517
+ , alpha = 0.014
+ , n = 0.76
+Iteration 10 : errW = 0.00159719 , errT = 0.0367044 , errMu = 0.0293883
+ , alpha = 0.014
+ , n = 0.76
+Iteration 11 : errW = 0.000722279 , errT = 0.0165987 , errMu = 0.0132076
+ , alpha = 0.014
+ , n = 0.76
+Iteration 12 : errW = 0.000326568 , errT = 0.0075049 , errMu = 0.00595444
+ , alpha = 0.014
+ , n = 0.76
+Iteration 13 : errW = 0.000147641 , errT = 0.00339295 , errMu = 0.00268833
+ , alpha = 0.014
+ , n = 0.76
+Iteration 14 : errW = 6.67454e-05 , errT = 0.00153389 , errMu = 0.00121455
+ , alpha = 0.014
+ , n = 0.76
+Iteration 15 : errW = 3.01737e-05 , errT = 0.000693427 , errMu = 0.000548894
+ , alpha = 0.014
+ , n = 0.76
+Iteration 16 : errW = 1.36406e-05 , errT = 0.000313476 , errMu = 0.0002481
+ , alpha = 0.014
+ , n = 0.76
+Iteration 17 : errW = 6.16645e-06 , errT = 0.000141712 , errMu = 0.000112149
+ , alpha = 0.014
+ , n = 0.76
+Iteration 18 : errW = 2.78764e-06 , errT = 6.40632e-05 , errMu = 5.06971e-05
+ , alpha = 0.014
+ , n = 0.76
+Iteration 19 : errW = 1.2602e-06 , errT = 2.89608e-05 , errMu = 2.2918e-05
+ , alpha = 0.014
+ , n = 0.76
+Iteration 20 : errW = 5.69691e-07 , errT = 1.30922e-05 , errMu = 1.03603e-05
+ , alpha = 0.014
+ , n = 0.76
+Iteration 21 : errW = 2.57538e-07 , errT = 5.91851e-06 , errMu = 4.68353e-06
+ , alpha = 0.014
+ , n = 0.76
+Iteration 22 : errW = 1.16424e-07 , errT = 2.67555e-06 , errMu = 2.11726e-06
+ , alpha = 0.014
+ , n = 0.76
+Iteration 23 : errW = 5.26311e-08 , errT = 1.20952e-06 , errMu = 9.57137e-07
+ , alpha = 0.014
+ , n = 0.76
+Iteration 24 : errW = 2.37927e-08 , errT = 5.46784e-07 , errMu = 4.32688e-07
+ , alpha = 0.014
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00263076 , errT = 19.678 , errMu = 9507.53
+ , alpha = 0.014
+ , n = 0.7
+Iteration 2 : errW = 0.133703 , errT = 2.99904 , errMu = 9367.65
+ , alpha = 0.014
+ , n = 0.7
+Iteration 3 : errW = 0.319879 , errT = 7.14504 , errMu = 144.281
+ , alpha = 0.014
+ , n = 0.7
+Iteration 4 : errW = 0.246166 , errT = 5.51321 , errMu = 20.243
+ , alpha = 0.014
+ , n = 0.7
+Iteration 5 : errW = 0.143465 , errT = 3.25026 , errMu = 5.46532
+ , alpha = 0.014
+ , n = 0.7
+Iteration 6 : errW = 0.0795628 , errT = 1.82047 , errMu = 1.94892
+ , alpha = 0.014
+ , n = 0.7
+Iteration 7 : errW = 0.0437747 , errT = 1.0057 , errMu = 0.824878
+ , alpha = 0.014
+ , n = 0.7
+Iteration 8 : errW = 0.0240392 , errT = 0.552952 , errMu = 0.391463
+ , alpha = 0.014
+ , n = 0.7
+Iteration 9 : errW = 0.0131877 , errT = 0.303419 , errMu = 0.1988
+ , alpha = 0.014
+ , n = 0.7
+Iteration 10 : errW = 0.00722954 , errT = 0.166337 , errMu = 0.104674
+ , alpha = 0.014
+ , n = 0.7
+Iteration 11 : errW = 0.00396149 , errT = 0.0911429 , errMu = 0.0561498
+ , alpha = 0.014
+ , n = 0.7
+Iteration 12 : errW = 0.00217017 , errT = 0.049928 , errMu = 0.0304116
+ , alpha = 0.014
+ , n = 0.7
+Iteration 13 : errW = 0.00118867 , errT = 0.0273467 , errMu = 0.0165552
+ , alpha = 0.014
+ , n = 0.7
+Iteration 14 : errW = 0.000651021 , errT = 0.0149773 , errMu = 0.00903674
+ , alpha = 0.014
+ , n = 0.7
+Iteration 15 : errW = 0.00035654 , errT = 0.00820247 , errMu = 0.00494
+ , alpha = 0.014
+ , n = 0.7
+Iteration 16 : errW = 0.000195258 , errT = 0.00449206 , errMu = 0.00270266
+ , alpha = 0.014
+ , n = 0.7
+Iteration 17 : errW = 0.000106932 , errT = 0.00246003 , errMu = 0.00147927
+ , alpha = 0.014
+ , n = 0.7
+Iteration 18 : errW = 5.85597e-05 , errT = 0.0013472 , errMu = 0.000809856
+ , alpha = 0.014
+ , n = 0.7
+Iteration 19 : errW = 3.20694e-05 , errT = 0.000737776 , errMu = 0.000443431
+ , alpha = 0.014
+ , n = 0.7
+Iteration 20 : errW = 1.75623e-05 , errT = 0.000404031 , errMu = 0.000242815
+ , alpha = 0.014
+ , n = 0.7
+Iteration 21 : errW = 9.61768e-06 , errT = 0.000221261 , errMu = 0.000132967
+ , alpha = 0.014
+ , n = 0.7
+Iteration 22 : errW = 5.26695e-06 , errT = 0.00012117 , errMu = 7.2815e-05
+ , alpha = 0.014
+ , n = 0.7
+Iteration 23 : errW = 2.88436e-06 , errT = 6.63564e-05 , errMu = 3.98753e-05
+ , alpha = 0.014
+ , n = 0.7
+Iteration 24 : errW = 1.57957e-06 , errT = 3.63389e-05 , errMu = 2.18368e-05
+ , alpha = 0.014
+ , n = 0.7
+Iteration 25 : errW = 8.65022e-07 , errT = 1.99004e-05 , errMu = 1.19585e-05
+ , alpha = 0.014
+ , n = 0.7
+Iteration 26 : errW = 4.73714e-07 , errT = 1.08981e-05 , errMu = 6.54884e-06
+ , alpha = 0.014
+ , n = 0.7
+Iteration 27 : errW = 2.59421e-07 , errT = 5.96814e-06 , errMu = 3.58635e-06
+ , alpha = 0.014
+ , n = 0.7
+Iteration 28 : errW = 1.42067e-07 , errT = 3.26835e-06 , errMu = 1.964e-06
+ , alpha = 0.014
+ , n = 0.7
+Iteration 29 : errW = 7.78006e-08 , errT = 1.78985e-06 , errMu = 1.07555e-06
+ , alpha = 0.014
+ , n = 0.7
+Iteration 30 : errW = 4.26061e-08 , errT = 9.80181e-07 , errMu = 5.89005e-07
+ , alpha = 0.014
+ , n = 0.7
+alpha = 0.015
+stage = 0 , n = 1
+Iteration 1 : errW = 0.743 , errT = 6.48712 , errMu = 48.9562
+ , alpha = 0.015
+ , n = 1
+Iteration 2 : errW = 0.0538115 , errT = 1.162 , errMu = 1.20397
+ , alpha = 0.015
+ , n = 1
+Iteration 3 : errW = 0.00919951 , errT = 0.199839 , errMu = 0.224285
+ , alpha = 0.015
+ , n = 1
+Iteration 4 : errW = 0.0015681 , errT = 0.0340253 , errMu = 0.0389757
+ , alpha = 0.015
+ , n = 1
+Iteration 5 : errW = 0.000266625 , errT = 0.00578563 , errMu = 0.00664948
+ , alpha = 0.015
+ , n = 1
+Iteration 6 : errW = 4.53257e-05 , errT = 0.000983539 , errMu = 0.00113107
+ , alpha = 0.015
+ , n = 1
+Iteration 7 : errW = 7.70493e-06 , errT = 0.000167192 , errMu = 0.000192291
+ , alpha = 0.015
+ , n = 1
+Iteration 8 : errW = 1.30975e-06 , errT = 2.84208e-05 , errMu = 3.26879e-05
+ , alpha = 0.015
+ , n = 1
+Iteration 9 : errW = 2.22644e-07 , errT = 4.83123e-06 , errMu = 5.5566e-06
+ , alpha = 0.015
+ , n = 1
+Iteration 10 : errW = 3.78469e-08 , errT = 8.21255e-07 , errMu = 9.4456e-07
+ , alpha = 0.015
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.22656 , errT = 10.1192 , errMu = 59.6095
+ , alpha = 0.015
+ , n = 0.94
+Iteration 2 : errW = 0.384095 , errT = 8.46372 , errMu = 72.0416
+ , alpha = 0.015
+ , n = 0.94
+Iteration 3 : errW = 0.0993982 , errT = 2.20219 , errMu = 3.76503
+ , alpha = 0.015
+ , n = 0.94
+Iteration 4 : errW = 0.0245055 , errT = 0.547666 , errMu = 0.615597
+ , alpha = 0.015
+ , n = 0.94
+Iteration 5 : errW = 0.00607195 , errT = 0.135662 , errMu = 0.138496
+ , alpha = 0.015
+ , n = 0.94
+Iteration 6 : errW = 0.00150291 , errT = 0.0335639 , errMu = 0.0334935
+ , alpha = 0.015
+ , n = 0.94
+Iteration 7 : errW = 0.00037176 , errT = 0.00830112 , errMu = 0.00823469
+ , alpha = 0.015
+ , n = 0.94
+Iteration 8 : errW = 9.19396e-05 , errT = 0.00205286 , errMu = 0.00203311
+ , alpha = 0.015
+ , n = 0.94
+Iteration 9 : errW = 2.27362e-05 , errT = 0.000507658 , errMu = 0.00050254
+ , alpha = 0.015
+ , n = 0.94
+Iteration 10 : errW = 5.62247e-06 , errT = 0.000125539 , errMu = 0.000124257
+ , alpha = 0.015
+ , n = 0.94
+Iteration 11 : errW = 1.39038e-06 , errT = 3.10446e-05 , errMu = 3.07262e-05
+ , alpha = 0.015
+ , n = 0.94
+Iteration 12 : errW = 3.43829e-07 , errT = 7.67704e-06 , errMu = 7.59821e-06
+ , alpha = 0.015
+ , n = 0.94
+Iteration 13 : errW = 8.50255e-08 , errT = 1.89846e-06 , errMu = 1.87895e-06
+ , alpha = 0.015
+ , n = 0.94
+Iteration 14 : errW = 2.1026e-08 , errT = 4.6947e-07 , errMu = 4.64647e-07
+ , alpha = 0.015
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.076014 , errT = 14.7179 , errMu = 275.834
+ , alpha = 0.015
+ , n = 0.88
+Iteration 2 : errW = 0.436096 , errT = 9.67014 , errMu = 289.841
+ , alpha = 0.015
+ , n = 0.88
+Iteration 3 : errW = 0.200074 , errT = 4.45699 , errMu = 11.6881
+ , alpha = 0.015
+ , n = 0.88
+Iteration 4 : errW = 0.0665853 , errT = 1.49955 , errMu = 1.89803
+ , alpha = 0.015
+ , n = 0.88
+Iteration 5 : errW = 0.0218931 , errT = 0.495627 , errMu = 0.476968
+ , alpha = 0.015
+ , n = 0.88
+Iteration 6 : errW = 0.00719033 , errT = 0.162809 , errMu = 0.143546
+ , alpha = 0.015
+ , n = 0.88
+Iteration 7 : errW = 0.00235785 , errT = 0.0533768 , errMu = 0.0457826
+ , alpha = 0.015
+ , n = 0.88
+Iteration 8 : errW = 0.000772589 , errT = 0.0174876 , errMu = 0.0148633
+ , alpha = 0.015
+ , n = 0.88
+Iteration 9 : errW = 0.000253073 , errT = 0.00572799 , errMu = 0.00485313
+ , alpha = 0.015
+ , n = 0.88
+Iteration 10 : errW = 8.28881e-05 , errT = 0.00187603 , errMu = 0.00158772
+ , alpha = 0.015
+ , n = 0.88
+Iteration 11 : errW = 2.71469e-05 , errT = 0.000614422 , errMu = 0.000519785
+ , alpha = 0.015
+ , n = 0.88
+Iteration 12 : errW = 8.89086e-06 , errT = 0.000201228 , errMu = 0.000170208
+ , alpha = 0.015
+ , n = 0.88
+Iteration 13 : errW = 2.91182e-06 , errT = 6.59035e-05 , errMu = 5.57413e-05
+ , alpha = 0.015
+ , n = 0.88
+Iteration 14 : errW = 9.5364e-07 , errT = 2.15838e-05 , errMu = 1.82552e-05
+ , alpha = 0.015
+ , n = 0.88
+Iteration 15 : errW = 3.12323e-07 , errT = 7.06884e-06 , errMu = 5.97866e-06
+ , alpha = 0.015
+ , n = 0.88
+Iteration 16 : errW = 1.02288e-07 , errT = 2.31509e-06 , errMu = 1.95804e-06
+ , alpha = 0.015
+ , n = 0.88
+Iteration 17 : errW = 3.34999e-08 , errT = 7.58206e-07 , errMu = 6.4127e-07
+ , alpha = 0.015
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0256038 , errT = 17.4763 , errMu = 956.311
+ , alpha = 0.015
+ , n = 0.82
+Iteration 2 : errW = 0.359875 , errT = 8.03607 , errMu = 952.621
+ , alpha = 0.015
+ , n = 0.82
+Iteration 3 : errW = 0.296192 , errT = 6.60858 , errMu = 27.9807
+ , alpha = 0.015
+ , n = 0.82
+Iteration 4 : errW = 0.130525 , errT = 2.94076 , errMu = 4.58347
+ , alpha = 0.015
+ , n = 0.82
+Iteration 5 : errW = 0.0544662 , errT = 1.23908 , errMu = 1.21095
+ , alpha = 0.015
+ , n = 0.82
+Iteration 6 : errW = 0.0226453 , errT = 0.516236 , errMu = 0.410769
+ , alpha = 0.015
+ , n = 0.82
+Iteration 7 : errW = 0.00939896 , errT = 0.214272 , errMu = 0.157133
+ , alpha = 0.015
+ , n = 0.82
+Iteration 8 : errW = 0.00389621 , errT = 0.0888061 , errMu = 0.0630688
+ , alpha = 0.015
+ , n = 0.82
+Iteration 9 : errW = 0.00161402 , errT = 0.0367835 , errMu = 0.0257862
+ , alpha = 0.015
+ , n = 0.82
+Iteration 10 : errW = 0.000668394 , errT = 0.0152318 , errMu = 0.0106204
+ , alpha = 0.015
+ , n = 0.82
+Iteration 11 : errW = 0.000276755 , errT = 0.00630667 , errMu = 0.00438733
+ , alpha = 0.015
+ , n = 0.82
+Iteration 12 : errW = 0.000114586 , errT = 0.00261114 , errMu = 0.00181471
+ , alpha = 0.015
+ , n = 0.82
+Iteration 13 : errW = 4.74411e-05 , errT = 0.00108107 , errMu = 0.000751013
+ , alpha = 0.015
+ , n = 0.82
+Iteration 14 : errW = 1.96415e-05 , errT = 0.000447581 , errMu = 0.000310876
+ , alpha = 0.015
+ , n = 0.82
+Iteration 15 : errW = 8.1319e-06 , errT = 0.000185306 , errMu = 0.000128698
+ , alpha = 0.015
+ , n = 0.82
+Iteration 16 : errW = 3.36674e-06 , errT = 7.67194e-05 , errMu = 5.3281e-05
+ , alpha = 0.015
+ , n = 0.82
+Iteration 17 : errW = 1.39388e-06 , errT = 3.1763e-05 , errMu = 2.20588e-05
+ , alpha = 0.015
+ , n = 0.82
+Iteration 18 : errW = 5.77087e-07 , errT = 1.31504e-05 , errMu = 9.13262e-06
+ , alpha = 0.015
+ , n = 0.82
+Iteration 19 : errW = 2.38923e-07 , errT = 5.44445e-06 , errMu = 3.78103e-06
+ , alpha = 0.015
+ , n = 0.82
+Iteration 20 : errW = 9.89177e-08 , errT = 2.25408e-06 , errMu = 1.5654e-06
+ , alpha = 0.015
+ , n = 0.82
+Iteration 21 : errW = 4.09534e-08 , errT = 9.33225e-07 , errMu = 6.481e-07
+ , alpha = 0.015
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00867763 , errT = 20.0774 , errMu = 3003.57
+ , alpha = 0.015
+ , n = 0.76
+Iteration 2 : errW = 0.248239 , errT = 5.58499 , errMu = 2959.87
+ , alpha = 0.015
+ , n = 0.76
+Iteration 3 : errW = 0.355237 , errT = 7.9565 , errMu = 61.9056
+ , alpha = 0.015
+ , n = 0.76
+Iteration 4 : errW = 0.209395 , errT = 4.71619 , errMu = 9.7062
+ , alpha = 0.015
+ , n = 0.76
+Iteration 5 : errW = 0.108419 , errT = 2.46819 , errMu = 2.64713
+ , alpha = 0.015
+ , n = 0.76
+Iteration 6 : errW = 0.0555577 , errT = 1.27014 , errMu = 0.953039
+ , alpha = 0.015
+ , n = 0.76
+Iteration 7 : errW = 0.028476 , errT = 0.651304 , errMu = 0.408332
+ , alpha = 0.015
+ , n = 0.76
+Iteration 8 : errW = 0.0145952 , errT = 0.333708 , errMu = 0.192137
+ , alpha = 0.015
+ , n = 0.76
+Iteration 9 : errW = 0.00747891 , errT = 0.170946 , errMu = 0.0945144
+ , alpha = 0.015
+ , n = 0.76
+Iteration 10 : errW = 0.00383164 , errT = 0.0875632 , errMu = 0.0474645
+ , alpha = 0.015
+ , n = 0.76
+Iteration 11 : errW = 0.00196283 , errT = 0.0448513 , errMu = 0.0240736
+ , alpha = 0.015
+ , n = 0.76
+Iteration 12 : errW = 0.00100544 , errT = 0.0229733 , errMu = 0.0122696
+ , alpha = 0.015
+ , n = 0.76
+Iteration 13 : errW = 0.000515007 , errT = 0.0117671 , errMu = 0.00626878
+ , alpha = 0.015
+ , n = 0.76
+Iteration 14 : errW = 0.000263794 , errT = 0.00602721 , errMu = 0.00320679
+ , alpha = 0.015
+ , n = 0.76
+Iteration 15 : errW = 0.000135118 , errT = 0.00308718 , errMu = 0.00164146
+ , alpha = 0.015
+ , n = 0.76
+Iteration 16 : errW = 6.92086e-05 , errT = 0.00158127 , errMu = 0.000840487
+ , alpha = 0.015
+ , n = 0.76
+Iteration 17 : errW = 3.54492e-05 , errT = 0.000809939 , errMu = 0.000430429
+ , alpha = 0.015
+ , n = 0.76
+Iteration 18 : errW = 1.81573e-05 , errT = 0.000414856 , errMu = 0.000220449
+ , alpha = 0.015
+ , n = 0.76
+Iteration 19 : errW = 9.3003e-06 , errT = 0.000212492 , errMu = 0.00011291
+ , alpha = 0.015
+ , n = 0.76
+Iteration 20 : errW = 4.76367e-06 , errT = 0.00010884 , errMu = 5.78321e-05
+ , alpha = 0.015
+ , n = 0.76
+Iteration 21 : errW = 2.43998e-06 , errT = 5.57484e-05 , errMu = 2.96216e-05
+ , alpha = 0.015
+ , n = 0.76
+Iteration 22 : errW = 1.24977e-06 , errT = 2.85547e-05 , errMu = 1.51723e-05
+ , alpha = 0.015
+ , n = 0.76
+Iteration 23 : errW = 6.40143e-07 , errT = 1.46259e-05 , errMu = 7.77132e-06
+ , alpha = 0.015
+ , n = 0.76
+Iteration 24 : errW = 3.27885e-07 , errT = 7.49147e-06 , errMu = 3.98051e-06
+ , alpha = 0.015
+ , n = 0.76
+Iteration 25 : errW = 1.67945e-07 , errT = 3.83718e-06 , errMu = 2.03884e-06
+ , alpha = 0.015
+ , n = 0.76
+Iteration 26 : errW = 8.60224e-08 , errT = 1.96543e-06 , errMu = 1.04431e-06
+ , alpha = 0.015
+ , n = 0.76
+Iteration 27 : errW = 4.40612e-08 , errT = 1.0067e-06 , errMu = 5.34901e-07
+ , alpha = 0.015
+ , n = 0.76
+Iteration 28 : errW = 2.25684e-08 , errT = 5.1564e-07 , errMu = 2.7398e-07
+ , alpha = 0.015
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00297339 , errT = 23.4525 , errMu = 9134.24
+ , alpha = 0.015
+ , n = 0.7
+Iteration 2 : errW = 0.148247 , errT = 3.36285 , errMu = 9002.32
+ , alpha = 0.015
+ , n = 0.7
+Iteration 3 : errW = 0.355471 , errT = 8.01096 , errMu = 137.752
+ , alpha = 0.015
+ , n = 0.7
+Iteration 4 : errW = 0.286202 , errT = 6.454 , errMu = 19.3772
+ , alpha = 0.015
+ , n = 0.7
+Iteration 5 : errW = 0.182086 , errT = 4.1412 , errMu = 5.30475
+ , alpha = 0.015
+ , n = 0.7
+Iteration 6 : errW = 0.112986 , errT = 2.58437 , errMu = 1.96169
+ , alpha = 0.015
+ , n = 0.7
+Iteration 7 : errW = 0.0705056 , errT = 1.61402 , errMu = 0.888916
+ , alpha = 0.015
+ , n = 0.7
+Iteration 8 : errW = 0.0442771 , errT = 1.01283 , errMu = 0.463999
+ , alpha = 0.015
+ , n = 0.7
+Iteration 9 : errW = 0.0279266 , errT = 0.638277 , errMu = 0.263638
+ , alpha = 0.015
+ , n = 0.7
+Iteration 10 : errW = 0.0176643 , errT = 0.403482 , errMu = 0.157016
+ , alpha = 0.015
+ , n = 0.7
+Iteration 11 : errW = 0.0111942 , errT = 0.255594 , errMu = 0.0960121
+ , alpha = 0.015
+ , n = 0.7
+Iteration 12 : errW = 0.00710278 , errT = 0.162136 , errMu = 0.0596137
+ , alpha = 0.015
+ , n = 0.7
+Iteration 13 : errW = 0.00451039 , errT = 0.102944 , errMu = 0.0373539
+ , alpha = 0.015
+ , n = 0.7
+Iteration 14 : errW = 0.00286568 , errT = 0.0653992 , errMu = 0.0235368
+ , alpha = 0.015
+ , n = 0.7
+Iteration 15 : errW = 0.00182132 , errT = 0.041563 , errMu = 0.0148818
+ , alpha = 0.015
+ , n = 0.7
+Iteration 16 : errW = 0.00115782 , errT = 0.0264207 , errMu = 0.00942961
+ , alpha = 0.015
+ , n = 0.7
+Iteration 17 : errW = 0.000736131 , errT = 0.0167977 , errMu = 0.00598296
+ , alpha = 0.015
+ , n = 0.7
+Iteration 18 : errW = 0.000468066 , errT = 0.0106806 , errMu = 0.00379931
+ , alpha = 0.015
+ , n = 0.7
+Iteration 19 : errW = 0.000297635 , errT = 0.00679153 , errMu = 0.00241393
+ , alpha = 0.015
+ , n = 0.7
+Iteration 20 : errW = 0.000189268 , errT = 0.00431875 , errMu = 0.00153424
+ , alpha = 0.015
+ , n = 0.7
+Iteration 21 : errW = 0.000120359 , errT = 0.00274637 , errMu = 0.000975329
+ , alpha = 0.015
+ , n = 0.7
+Iteration 22 : errW = 7.65398e-05 , errT = 0.00174649 , errMu = 0.00062011
+ , alpha = 0.015
+ , n = 0.7
+Iteration 23 : errW = 4.86743e-05 , errT = 0.00111065 , errMu = 0.000394297
+ , alpha = 0.015
+ , n = 0.7
+Iteration 24 : errW = 3.09539e-05 , errT = 0.000706306 , errMu = 0.000250727
+ , alpha = 0.015
+ , n = 0.7
+Iteration 25 : errW = 1.96848e-05 , errT = 0.000449168 , errMu = 0.000159439
+ , alpha = 0.015
+ , n = 0.7
+Iteration 26 : errW = 1.25184e-05 , errT = 0.000285645 , errMu = 0.000101391
+ , alpha = 0.015
+ , n = 0.7
+Iteration 27 : errW = 7.96101e-06 , errT = 0.000181654 , errMu = 6.44774e-05
+ , alpha = 0.015
+ , n = 0.7
+Iteration 28 : errW = 5.06275e-06 , errT = 0.000115522 , errMu = 4.10034e-05
+ , alpha = 0.015
+ , n = 0.7
+Iteration 29 : errW = 3.21963e-06 , errT = 7.34654e-05 , errMu = 2.60757e-05
+ , alpha = 0.015
+ , n = 0.7
+Iteration 30 : errW = 2.04751e-06 , errT = 4.67199e-05 , errMu = 1.65826e-05
+ , alpha = 0.015
+ , n = 0.7
+Iteration 31 : errW = 1.3021e-06 , errT = 2.97113e-05 , errMu = 1.05456e-05
+ , alpha = 0.015
+ , n = 0.7
+Iteration 32 : errW = 8.28064e-07 , errT = 1.88947e-05 , errMu = 6.70639e-06
+ , alpha = 0.015
+ , n = 0.7
+Iteration 33 : errW = 5.26603e-07 , errT = 1.2016e-05 , errMu = 4.26489e-06
+ , alpha = 0.015
+ , n = 0.7
+Iteration 34 : errW = 3.34891e-07 , errT = 7.64152e-06 , errMu = 2.71223e-06
+ , alpha = 0.015
+ , n = 0.7
+Iteration 35 : errW = 2.12972e-07 , errT = 4.85959e-06 , errMu = 1.72483e-06
+ , alpha = 0.015
+ , n = 0.7
+Iteration 36 : errW = 1.35439e-07 , errT = 3.09043e-06 , errMu = 1.0969e-06
+ , alpha = 0.015
+ , n = 0.7
+Iteration 37 : errW = 8.61315e-08 , errT = 1.96534e-06 , errMu = 6.97565e-07
+ , alpha = 0.015
+ , n = 0.7
+Iteration 38 : errW = 5.47749e-08 , errT = 1.24985e-06 , errMu = 4.43613e-07
+ , alpha = 0.015
+ , n = 0.7
+Iteration 39 : errW = 3.48338e-08 , errT = 7.94837e-07 , errMu = 2.82113e-07
+ , alpha = 0.015
+ , n = 0.7
+alpha = 0.016
+stage = 0 , n = 1
+Iteration 1 : errW = 0.868026 , errT = 9.46665 , errMu = 51.164
+ , alpha = 0.016
+ , n = 1
+Iteration 2 : errW = 0.0979634 , errT = 2.12082 , errMu = 1.59362
+ , alpha = 0.016
+ , n = 1
+Iteration 3 : errW = 0.0203068 , errT = 0.441916 , errMu = 0.383612
+ , alpha = 0.016
+ , n = 1
+Iteration 4 : errW = 0.00415777 , errT = 0.0903765 , errMu = 0.0816836
+ , alpha = 0.016
+ , n = 1
+Iteration 5 : errW = 0.000847366 , errT = 0.0184198 , errMu = 0.0167879
+ , alpha = 0.016
+ , n = 1
+Iteration 6 : errW = 0.00017258 , errT = 0.00375147 , errMu = 0.00342512
+ , alpha = 0.016
+ , n = 1
+Iteration 7 : errW = 3.51434e-05 , errT = 0.000763933 , errMu = 0.000697728
+ , alpha = 0.016
+ , n = 1
+Iteration 8 : errW = 7.15624e-06 , errT = 0.000155559 , errMu = 0.000142089
+ , alpha = 0.016
+ , n = 1
+Iteration 9 : errW = 1.45721e-06 , errT = 3.16763e-05 , errMu = 2.89337e-05
+ , alpha = 0.016
+ , n = 1
+Iteration 10 : errW = 2.9673e-07 , errT = 6.45019e-06 , errMu = 5.89174e-06
+ , alpha = 0.016
+ , n = 1
+Iteration 11 : errW = 6.04225e-08 , errT = 1.31344e-06 , errMu = 1.19972e-06
+ , alpha = 0.016
+ , n = 1
+Iteration 12 : errW = 1.23037e-08 , errT = 2.67453e-07 , errMu = 2.44298e-07
+ , alpha = 0.016
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.250121 , errT = 11.2689 , errMu = 59.2273
+ , alpha = 0.016
+ , n = 0.94
+Iteration 2 : errW = 0.413875 , errT = 9.19427 , errMu = 69.6484
+ , alpha = 0.016
+ , n = 0.94
+Iteration 3 : errW = 0.120116 , errT = 2.66555 , errMu = 3.75647
+ , alpha = 0.016
+ , n = 0.94
+Iteration 4 : errW = 0.0341241 , errT = 0.761682 , errMu = 0.676656
+ , alpha = 0.016
+ , n = 0.94
+Iteration 5 : errW = 0.00978824 , errT = 0.218169 , errMu = 0.173434
+ , alpha = 0.016
+ , n = 0.94
+Iteration 6 : errW = 0.00280801 , errT = 0.0625455 , errMu = 0.0483089
+ , alpha = 0.016
+ , n = 0.94
+Iteration 7 : errW = 0.000805391 , errT = 0.0179355 , errMu = 0.0137409
+ , alpha = 0.016
+ , n = 0.94
+Iteration 8 : errW = 0.000230984 , errT = 0.00514355 , errMu = 0.00393137
+ , alpha = 0.016
+ , n = 0.94
+Iteration 9 : errW = 6.62445e-05 , errT = 0.00147511 , errMu = 0.00112669
+ , alpha = 0.016
+ , n = 0.94
+Iteration 10 : errW = 1.89983e-05 , errT = 0.000423046 , errMu = 0.000323056
+ , alpha = 0.016
+ , n = 0.94
+Iteration 11 : errW = 5.44854e-06 , errT = 0.000121325 , errMu = 9.26438e-05
+ , alpha = 0.016
+ , n = 0.94
+Iteration 12 : errW = 1.56259e-06 , errT = 3.47949e-05 , errMu = 2.65689e-05
+ , alpha = 0.016
+ , n = 0.94
+Iteration 13 : errW = 4.48135e-07 , errT = 9.97885e-06 , errMu = 7.61965e-06
+ , alpha = 0.016
+ , n = 0.94
+Iteration 14 : errW = 1.28521e-07 , errT = 2.86184e-06 , errMu = 2.18524e-06
+ , alpha = 0.016
+ , n = 0.94
+Iteration 15 : errW = 3.68586e-08 , errT = 8.20748e-07 , errMu = 6.26705e-07
+ , alpha = 0.016
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.084381 , errT = 16.6176 , errMu = 266.091
+ , alpha = 0.016
+ , n = 0.88
+Iteration 2 : errW = 0.472376 , errT = 10.5657 , errMu = 280.04
+ , alpha = 0.016
+ , n = 0.88
+Iteration 3 : errW = 0.230409 , errT = 5.15822 , errMu = 11.392
+ , alpha = 0.016
+ , n = 0.88
+Iteration 4 : errW = 0.086422 , errT = 1.94698 , errMu = 1.93649
+ , alpha = 0.016
+ , n = 0.88
+Iteration 5 : errW = 0.0324231 , errT = 0.731973 , errMu = 0.535135
+ , alpha = 0.016
+ , n = 0.88
+Iteration 6 : errW = 0.0121923 , errT = 0.274983 , errMu = 0.181461
+ , alpha = 0.016
+ , n = 0.88
+Iteration 7 : errW = 0.00458338 , errT = 0.103313 , errMu = 0.0658333
+ , alpha = 0.016
+ , n = 0.88
+Iteration 8 : errW = 0.00172253 , errT = 0.0388172 , errMu = 0.0244249
+ , alpha = 0.016
+ , n = 0.88
+Iteration 9 : errW = 0.000647274 , errT = 0.014585 , errMu = 0.0091343
+ , alpha = 0.016
+ , n = 0.88
+Iteration 10 : errW = 0.000243214 , errT = 0.00548013 , errMu = 0.00342606
+ , alpha = 0.016
+ , n = 0.88
+Iteration 11 : errW = 9.13865e-05 , errT = 0.0020591 , errMu = 0.00128645
+ , alpha = 0.016
+ , n = 0.88
+Iteration 12 : errW = 3.43377e-05 , errT = 0.000773688 , errMu = 0.000483248
+ , alpha = 0.016
+ , n = 0.88
+Iteration 13 : errW = 1.29021e-05 , errT = 0.000290706 , errMu = 0.000181558
+ , alpha = 0.016
+ , n = 0.88
+Iteration 14 : errW = 4.84785e-06 , errT = 0.00010923 , errMu = 6.82164e-05
+ , alpha = 0.016
+ , n = 0.88
+Iteration 15 : errW = 1.82153e-06 , errT = 4.10422e-05 , errMu = 2.56313e-05
+ , alpha = 0.016
+ , n = 0.88
+Iteration 16 : errW = 6.84424e-07 , errT = 1.54212e-05 , errMu = 9.63067e-06
+ , alpha = 0.016
+ , n = 0.88
+Iteration 17 : errW = 2.57166e-07 , errT = 5.79438e-06 , errMu = 3.61863e-06
+ , alpha = 0.016
+ , n = 0.88
+Iteration 18 : errW = 9.66277e-08 , errT = 2.17718e-06 , errMu = 1.35966e-06
+ , alpha = 0.016
+ , n = 0.88
+Iteration 19 : errW = 3.63069e-08 , errT = 8.18056e-07 , errMu = 5.10881e-07
+ , alpha = 0.016
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0286534 , errT = 20.082 , errMu = 922.042
+ , alpha = 0.016
+ , n = 0.82
+Iteration 2 : errW = 0.392697 , errT = 8.85077 , errMu = 919.383
+ , alpha = 0.016
+ , n = 0.82
+Iteration 3 : errW = 0.333005 , errT = 7.47952 , errMu = 27.0248
+ , alpha = 0.016
+ , n = 0.82
+Iteration 4 : errW = 0.161744 , errT = 3.65324 , errMu = 4.51473
+ , alpha = 0.016
+ , n = 0.82
+Iteration 5 : errW = 0.0763225 , errT = 1.73337 , errMu = 1.2641
+ , alpha = 0.016
+ , n = 0.82
+Iteration 6 : errW = 0.0362213 , errT = 0.822302 , errMu = 0.472584
+ , alpha = 0.016
+ , n = 0.82
+Iteration 7 : errW = 0.0172314 , errT = 0.390806 , errMu = 0.20331
+ , alpha = 0.016
+ , n = 0.82
+Iteration 8 : errW = 0.00820411 , errT = 0.185955 , errMu = 0.0926867
+ , alpha = 0.016
+ , n = 0.82
+Iteration 9 : errW = 0.00390738 , errT = 0.0885381 , errMu = 0.0432911
+ , alpha = 0.016
+ , n = 0.82
+Iteration 10 : errW = 0.00186126 , errT = 0.0421688 , errMu = 0.0204372
+ , alpha = 0.016
+ , n = 0.82
+Iteration 11 : errW = 0.000886674 , errT = 0.0200872 , errMu = 0.00969526
+ , alpha = 0.016
+ , n = 0.82
+Iteration 12 : errW = 0.000422413 , errT = 0.00956929 , errMu = 0.00460979
+ , alpha = 0.016
+ , n = 0.82
+Iteration 13 : errW = 0.000201242 , errT = 0.00455886 , errMu = 0.00219413
+ , alpha = 0.016
+ , n = 0.82
+Iteration 14 : errW = 9.5875e-05 , errT = 0.0021719 , errMu = 0.00104486
+ , alpha = 0.016
+ , n = 0.82
+Iteration 15 : errW = 4.56766e-05 , errT = 0.00103473 , errMu = 0.000497689
+ , alpha = 0.016
+ , n = 0.82
+Iteration 16 : errW = 2.17612e-05 , errT = 0.000492964 , errMu = 0.000237085
+ , alpha = 0.016
+ , n = 0.82
+Iteration 17 : errW = 1.03675e-05 , errT = 0.000234858 , errMu = 0.000112947
+ , alpha = 0.016
+ , n = 0.82
+Iteration 18 : errW = 4.93927e-06 , errT = 0.000111891 , errMu = 5.3809e-05
+ , alpha = 0.016
+ , n = 0.82
+Iteration 19 : errW = 2.35317e-06 , errT = 5.33071e-05 , errMu = 2.56354e-05
+ , alpha = 0.016
+ , n = 0.82
+Iteration 20 : errW = 1.1211e-06 , errT = 2.53966e-05 , errMu = 1.22132e-05
+ , alpha = 0.016
+ , n = 0.82
+Iteration 21 : errW = 5.34114e-07 , errT = 1.20994e-05 , errMu = 5.81859e-06
+ , alpha = 0.016
+ , n = 0.82
+Iteration 22 : errW = 2.54463e-07 , errT = 5.76442e-06 , errMu = 2.77209e-06
+ , alpha = 0.016
+ , n = 0.82
+Iteration 23 : errW = 1.21231e-07 , errT = 2.74629e-06 , errMu = 1.32068e-06
+ , alpha = 0.016
+ , n = 0.82
+Iteration 24 : errW = 5.7757e-08 , errT = 1.30839e-06 , errMu = 6.29199e-07
+ , alpha = 0.016
+ , n = 0.82
+Iteration 25 : errW = 2.75166e-08 , errT = 6.23342e-07 , errMu = 2.99763e-07
+ , alpha = 0.016
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.00984102 , errT = 23.6991 , errMu = 2892.31
+ , alpha = 0.016
+ , n = 0.76
+Iteration 2 : errW = 0.27352 , errT = 6.21659 , errMu = 2851.46
+ , alpha = 0.016
+ , n = 0.76
+Iteration 3 : errW = 0.395854 , errT = 8.93206 , errMu = 59.4604
+ , alpha = 0.016
+ , n = 0.76
+Iteration 4 : errW = 0.25132 , errT = 5.68408 , errMu = 9.40124
+ , alpha = 0.016
+ , n = 0.76
+Iteration 5 : errW = 0.145814 , errT = 3.31909 , errMu = 2.64454
+ , alpha = 0.016
+ , n = 0.76
+Iteration 6 : errW = 0.0853419 , errT = 1.9435 , errMu = 1.02061
+ , alpha = 0.016
+ , n = 0.76
+Iteration 7 : errW = 0.0504973 , errT = 1.14821 , errMu = 0.484878
+ , alpha = 0.016
+ , n = 0.76
+Iteration 8 : errW = 0.0300854 , errT = 0.683195 , errMu = 0.258025
+ , alpha = 0.016
+ , n = 0.76
+Iteration 9 : errW = 0.0180005 , errT = 0.408438 , errMu = 0.145316
+ , alpha = 0.016
+ , n = 0.76
+Iteration 10 : errW = 0.0107985 , errT = 0.244911 , errMu = 0.0842802
+ , alpha = 0.016
+ , n = 0.76
+Iteration 11 : errW = 0.0064888 , errT = 0.147128 , errMu = 0.0496721
+ , alpha = 0.016
+ , n = 0.76
+Iteration 12 : errW = 0.00390308 , errT = 0.0884863 , errMu = 0.0295429
+ , alpha = 0.016
+ , n = 0.76
+Iteration 13 : errW = 0.00234921 , errT = 0.0532543 , errMu = 0.0176637
+ , alpha = 0.016
+ , n = 0.76
+Iteration 14 : errW = 0.0014145 , errT = 0.0320637 , errMu = 0.0105937
+ , alpha = 0.016
+ , n = 0.76
+Iteration 15 : errW = 0.000851891 , errT = 0.01931 , errMu = 0.00636515
+ , alpha = 0.016
+ , n = 0.76
+Iteration 16 : errW = 0.000513128 , errT = 0.011631 , errMu = 0.0038286
+ , alpha = 0.016
+ , n = 0.76
+Iteration 17 : errW = 0.000309104 , errT = 0.00700635 , errMu = 0.00230438
+ , alpha = 0.016
+ , n = 0.76
+Iteration 18 : errW = 0.000186211 , errT = 0.00422076 , errMu = 0.00138751
+ , alpha = 0.016
+ , n = 0.76
+Iteration 19 : errW = 0.000112181 , errT = 0.00254275 , errMu = 0.000835636
+ , alpha = 0.016
+ , n = 0.76
+Iteration 20 : errW = 6.75838e-05 , errT = 0.00153188 , errMu = 0.000503339
+ , alpha = 0.016
+ , n = 0.76
+Iteration 21 : errW = 4.07165e-05 , errT = 0.000922894 , errMu = 0.000303207
+ , alpha = 0.016
+ , n = 0.76
+Iteration 22 : errW = 2.45302e-05 , errT = 0.000556009 , errMu = 0.000182659
+ , alpha = 0.016
+ , n = 0.76
+Iteration 23 : errW = 1.47786e-05 , errT = 0.000334976 , errMu = 0.000110041
+ , alpha = 0.016
+ , n = 0.76
+Iteration 24 : errW = 8.9036e-06 , errT = 0.000201812 , errMu = 6.62947e-05
+ , alpha = 0.016
+ , n = 0.76
+Iteration 25 : errW = 5.36413e-06 , errT = 0.000121585 , errMu = 3.99398e-05
+ , alpha = 0.016
+ , n = 0.76
+Iteration 26 : errW = 3.23172e-06 , errT = 7.32512e-05 , errMu = 2.40623e-05
+ , alpha = 0.016
+ , n = 0.76
+Iteration 27 : errW = 1.94701e-06 , errT = 4.41315e-05 , errMu = 1.44967e-05
+ , alpha = 0.016
+ , n = 0.76
+Iteration 28 : errW = 1.17301e-06 , errT = 2.65879e-05 , errMu = 8.73378e-06
+ , alpha = 0.016
+ , n = 0.76
+Iteration 29 : errW = 7.06704e-07 , errT = 1.60184e-05 , errMu = 5.26182e-06
+ , alpha = 0.016
+ , n = 0.76
+Iteration 30 : errW = 4.25767e-07 , errT = 9.65057e-06 , errMu = 3.17008e-06
+ , alpha = 0.016
+ , n = 0.76
+Iteration 31 : errW = 2.56512e-07 , errT = 5.81417e-06 , errMu = 1.90987e-06
+ , alpha = 0.016
+ , n = 0.76
+Iteration 32 : errW = 1.5454e-07 , errT = 3.50286e-06 , errMu = 1.15064e-06
+ , alpha = 0.016
+ , n = 0.76
+Iteration 33 : errW = 9.31057e-08 , errT = 2.11036e-06 , errMu = 6.93224e-07
+ , alpha = 0.016
+ , n = 0.76
+Iteration 34 : errW = 5.60933e-08 , errT = 1.27143e-06 , errMu = 4.17646e-07
+ , alpha = 0.016
+ , n = 0.76
+Iteration 35 : errW = 3.37945e-08 , errT = 7.65996e-07 , errMu = 2.51619e-07
+ , alpha = 0.016
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00346242 , errT = 29.0828 , errMu = 8768.65
+ , alpha = 0.016
+ , n = 0.7
+Iteration 2 : errW = 0.165753 , errT = 3.80457 , errMu = 8643.83
+ , alpha = 0.016
+ , n = 0.7
+Iteration 3 : errW = 0.396364 , errT = 9.00435 , errMu = 131.61
+ , alpha = 0.016
+ , n = 0.7
+Iteration 4 : errW = 0.336077 , errT = 7.61836 , errMu = 18.575
+ , alpha = 0.016
+ , n = 0.7
+Iteration 5 : errW = 0.236722 , errT = 5.39181 , errMu = 5.1634
+ , alpha = 0.016
+ , n = 0.7
+Iteration 6 : errW = 0.167815 , errT = 3.82592 , errMu = 1.99167
+ , alpha = 0.016
+ , n = 0.7
+Iteration 7 : errW = 0.122269 , errT = 2.78071 , errMu = 0.979189
+ , alpha = 0.016
+ , n = 0.7
+Iteration 8 : errW = 0.0912412 , errT = 2.06958 , errMu = 0.573119
+ , alpha = 0.016
+ , n = 0.7
+Iteration 9 : errW = 0.0694094 , errT = 1.5713 , errMu = 0.373586
+ , alpha = 0.016
+ , n = 0.7
+Iteration 10 : errW = 0.0536222 , errT = 1.2123 , errMu = 0.259956
+ , alpha = 0.016
+ , n = 0.7
+Iteration 11 : errW = 0.0419418 , errT = 0.947375 , errMu = 0.188707
+ , alpha = 0.016
+ , n = 0.7
+Iteration 12 : errW = 0.0331333 , errT = 0.747946 , errMu = 0.141058
+ , alpha = 0.016
+ , n = 0.7
+Iteration 13 : errW = 0.0263845 , errT = 0.595338 , errMu = 0.107705
+ , alpha = 0.016
+ , n = 0.7
+Iteration 14 : errW = 0.0211459 , errT = 0.476981 , errMu = 0.0835557
+ , alpha = 0.016
+ , n = 0.7
+Iteration 15 : errW = 0.0170356 , errT = 0.384174 , errMu = 0.0656153
+ , alpha = 0.016
+ , n = 0.7
+Iteration 16 : errW = 0.013782 , errT = 0.310746 , errMu = 0.0520178
+ , alpha = 0.016
+ , n = 0.7
+Iteration 17 : errW = 0.0111879 , errT = 0.252221 , errMu = 0.0415475
+ , alpha = 0.016
+ , n = 0.7
+Iteration 18 : errW = 0.00910736 , errT = 0.205294 , errMu = 0.0333826
+ , alpha = 0.016
+ , n = 0.7
+Iteration 19 : errW = 0.00743048 , errT = 0.16748 , errMu = 0.0269503
+ , alpha = 0.016
+ , n = 0.7
+Iteration 20 : errW = 0.00607357 , errT = 0.136887 , errMu = 0.0218411
+ , alpha = 0.016
+ , n = 0.7
+Iteration 21 : errW = 0.00497195 , errT = 0.112052 , errMu = 0.0177556
+ , alpha = 0.016
+ , n = 0.7
+Iteration 22 : errW = 0.00407519 , errT = 0.0918381 , errMu = 0.0144707
+ , alpha = 0.016
+ , n = 0.7
+Iteration 23 : errW = 0.00334356 , errT = 0.0753476 , errMu = 0.0118178
+ , alpha = 0.016
+ , n = 0.7
+Iteration 24 : errW = 0.00274557 , errT = 0.06187 , errMu = 0.00966743
+ , alpha = 0.016
+ , n = 0.7
+Iteration 25 : errW = 0.00225607 , errT = 0.0508382 , errMu = 0.00791917
+ , alpha = 0.016
+ , n = 0.7
+Iteration 26 : errW = 0.00185488 , errT = 0.0417971 , errMu = 0.00649435
+ , alpha = 0.016
+ , n = 0.7
+Iteration 27 : errW = 0.00152574 , errT = 0.0343799 , errMu = 0.00533078
+ , alpha = 0.016
+ , n = 0.7
+Iteration 28 : errW = 0.00125549 , errT = 0.0282898 , errMu = 0.00437898
+ , alpha = 0.016
+ , n = 0.7
+Iteration 29 : errW = 0.00103342 , errT = 0.0232858 , errMu = 0.00359935
+ , alpha = 0.016
+ , n = 0.7
+Iteration 30 : errW = 0.000850856 , errT = 0.0191719 , errMu = 0.00296004
+ , alpha = 0.016
+ , n = 0.7
+Iteration 31 : errW = 0.00070069 , errT = 0.0157882 , errMu = 0.00243529
+ , alpha = 0.016
+ , n = 0.7
+Iteration 32 : errW = 0.000577128 , errT = 0.013004 , errMu = 0.00200426
+ , alpha = 0.016
+ , n = 0.7
+Iteration 33 : errW = 0.000475423 , errT = 0.0107123 , errMu = 0.00164999
+ , alpha = 0.016
+ , n = 0.7
+Iteration 34 : errW = 0.000391688 , errT = 0.00882553 , errMu = 0.00135865
+ , alpha = 0.016
+ , n = 0.7
+Iteration 35 : errW = 0.000322732 , errT = 0.0072718 , errMu = 0.00111897
+ , alpha = 0.016
+ , n = 0.7
+Iteration 36 : errW = 0.000265937 , errT = 0.00599208 , errMu = 0.00092172
+ , alpha = 0.016
+ , n = 0.7
+Iteration 37 : errW = 0.000219152 , errT = 0.00493791 , errMu = 0.000759339
+ , alpha = 0.016
+ , n = 0.7
+Iteration 38 : errW = 0.000180607 , errT = 0.00406941 , errMu = 0.000625631
+ , alpha = 0.016
+ , n = 0.7
+Iteration 39 : errW = 0.000148848 , errT = 0.00335383 , errMu = 0.000515513
+ , alpha = 0.016
+ , n = 0.7
+Iteration 40 : errW = 0.000122679 , errT = 0.00276417 , errMu = 0.000424807
+ , alpha = 0.016
+ , n = 0.7
+Iteration 41 : errW = 0.000101113 , errT = 0.00227826 , errMu = 0.000350083
+ , alpha = 0.016
+ , n = 0.7
+Iteration 42 : errW = 8.33409e-05 , errT = 0.00187781 , errMu = 0.000288517
+ , alpha = 0.016
+ , n = 0.7
+Iteration 43 : errW = 6.86937e-05 , errT = 0.00154779 , errMu = 0.000237788
+ , alpha = 0.016
+ , n = 0.7
+Iteration 44 : errW = 5.66217e-05 , errT = 0.00127578 , errMu = 0.000195984
+ , alpha = 0.016
+ , n = 0.7
+Iteration 45 : errW = 4.66718e-05 , errT = 0.0010516 , errMu = 0.000161535
+ , alpha = 0.016
+ , n = 0.7
+Iteration 46 : errW = 3.84709e-05 , errT = 0.000866814 , errMu = 0.000133144
+ , alpha = 0.016
+ , n = 0.7
+Iteration 47 : errW = 3.17113e-05 , errT = 0.000714508 , errMu = 0.000109745
+ , alpha = 0.016
+ , n = 0.7
+Iteration 48 : errW = 2.61396e-05 , errT = 0.000588968 , errMu = 9.04592e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 49 : errW = 2.1547e-05 , errT = 0.000485489 , errMu = 7.45637e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 50 : errW = 1.77613e-05 , errT = 0.000400193 , errMu = 6.1462e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 51 : errW = 1.46409e-05 , errT = 0.000329884 , errMu = 5.06629e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 52 : errW = 1.20687e-05 , errT = 0.000271928 , errMu = 4.17615e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 53 : errW = 9.94846e-06 , errT = 0.000224155 , errMu = 3.44243e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 54 : errW = 8.20072e-06 , errT = 0.000184776 , errMu = 2.83763e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 55 : errW = 6.76003e-06 , errT = 0.000152315 , errMu = 2.3391e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 56 : errW = 5.57245e-06 , errT = 0.000125557 , errMu = 1.92816e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 57 : errW = 4.59351e-06 , errT = 0.000103499 , errMu = 1.58942e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 58 : errW = 3.78654e-06 , errT = 8.53171e-05 , errMu = 1.31019e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 59 : errW = 3.12135e-06 , errT = 7.03291e-05 , errMu = 1.08002e-05
+ , alpha = 0.016
+ , n = 0.7
+Iteration 60 : errW = 2.57301e-06 , errT = 5.79741e-05 , errMu = 8.90287e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 61 : errW = 2.121e-06 , errT = 4.77897e-05 , errMu = 7.33886e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 62 : errW = 1.7484e-06 , errT = 3.93943e-05 , errMu = 6.04961e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 63 : errW = 1.44125e-06 , errT = 3.24738e-05 , errMu = 4.98685e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 64 : errW = 1.18807e-06 , errT = 2.67691e-05 , errMu = 4.1108e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 65 : errW = 9.79357e-07 , errT = 2.20665e-05 , errMu = 3.38864e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 66 : errW = 8.07312e-07 , errT = 1.81901e-05 , errMu = 2.79335e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 67 : errW = 6.65491e-07 , errT = 1.49946e-05 , errMu = 2.30264e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 68 : errW = 5.48583e-07 , errT = 1.23605e-05 , errMu = 1.89813e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 69 : errW = 4.52213e-07 , errT = 1.01891e-05 , errMu = 1.56468e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 70 : errW = 3.72773e-07 , errT = 8.39918e-06 , errMu = 1.28981e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 71 : errW = 3.07287e-07 , errT = 6.92369e-06 , errMu = 1.06323e-06
+ , alpha = 0.016
+ , n = 0.7
+Iteration 72 : errW = 2.53306e-07 , errT = 5.7074e-06 , errMu = 8.76452e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 73 : errW = 2.08808e-07 , errT = 4.70478e-06 , errMu = 7.22485e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 74 : errW = 1.72126e-07 , errT = 3.87829e-06 , errMu = 5.95565e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 75 : errW = 1.41889e-07 , errT = 3.19699e-06 , errMu = 4.90942e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 76 : errW = 1.16963e-07 , errT = 2.63537e-06 , errMu = 4.04698e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 77 : errW = 9.64161e-08 , errT = 2.17241e-06 , errMu = 3.33604e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 78 : errW = 7.94787e-08 , errT = 1.79079e-06 , errMu = 2.75e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 79 : errW = 6.55166e-08 , errT = 1.4762e-06 , errMu = 2.26691e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 80 : errW = 5.40073e-08 , errT = 1.21687e-06 , errMu = 1.86868e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 81 : errW = 4.45198e-08 , errT = 1.0031e-06 , errMu = 1.54041e-07
+ , alpha = 0.016
+ , n = 0.7
+Iteration 82 : errW = 3.6699e-08 , errT = 8.26889e-07 , errMu = 1.2698e-07
+ , alpha = 0.016
+ , n = 0.7
+alpha = 0.017
+stage = 0 , n = 1
+Iteration 1 : errW = 1.12891 , errT = 16.5011 , errMu = 53.8513
+ , alpha = 0.017
+ , n = 1
+Iteration 2 : errW = 0.232223 , errT = 5.04803 , errMu = 2.2935
+ , alpha = 0.017
+ , n = 1
+Iteration 3 : errW = 0.0604652 , errT = 1.31832 , errMu = 0.815883
+ , alpha = 0.017
+ , n = 1
+Iteration 4 : errW = 0.0150714 , errT = 0.328135 , errMu = 0.225637
+ , alpha = 0.017
+ , n = 1
+Iteration 5 : errW = 0.00370747 , errT = 0.0807199 , errMu = 0.0570608
+ , alpha = 0.017
+ , n = 1
+Iteration 6 : errW = 0.000909367 , errT = 0.0197987 , errMu = 0.0140931
+ , alpha = 0.017
+ , n = 1
+Iteration 7 : errW = 0.000222887 , errT = 0.00485269 , errMu = 0.00346016
+ , alpha = 0.017
+ , n = 1
+Iteration 8 : errW = 5.46204e-05 , errT = 0.00118919 , errMu = 0.000848297
+ , alpha = 0.017
+ , n = 1
+Iteration 9 : errW = 1.33846e-05 , errT = 0.000291409 , errMu = 0.000207895
+ , alpha = 0.017
+ , n = 1
+Iteration 10 : errW = 3.27984e-06 , errT = 7.14085e-05 , errMu = 5.0945e-05
+ , alpha = 0.017
+ , n = 1
+Iteration 11 : errW = 8.03706e-07 , errT = 1.74983e-05 , errMu = 1.24839e-05
+ , alpha = 0.017
+ , n = 1
+Iteration 12 : errW = 1.96944e-07 , errT = 4.28785e-06 , errMu = 3.05911e-06
+ , alpha = 0.017
+ , n = 1
+Iteration 13 : errW = 4.826e-08 , errT = 1.05071e-06 , errMu = 7.49617e-07
+ , alpha = 0.017
+ , n = 1
+Iteration 14 : errW = 1.18258e-08 , errT = 2.57472e-07 , errMu = 1.8369e-07
+ , alpha = 0.017
+ , n = 1
+stage = 1 , n = 0.94
+Iteration 1 : errW = 0.278406 , errT = 12.6458 , errMu = 59.2225
+ , alpha = 0.017
+ , n = 0.94
+Iteration 2 : errW = 0.446249 , errT = 9.98903 , errMu = 67.4109
+ , alpha = 0.017
+ , n = 0.94
+Iteration 3 : errW = 0.146266 , errT = 3.2482 , errMu = 3.74607
+ , alpha = 0.017
+ , n = 0.94
+Iteration 4 : errW = 0.0482401 , errT = 1.07505 , errMu = 0.745769
+ , alpha = 0.017
+ , n = 0.94
+Iteration 5 : errW = 0.0161838 , errT = 0.359832 , errMu = 0.219011
+ , alpha = 0.017
+ , n = 0.94
+Iteration 6 : errW = 0.00544541 , errT = 0.120974 , errMu = 0.0708807
+ , alpha = 0.017
+ , n = 0.94
+Iteration 7 : errW = 0.00183405 , errT = 0.0407343 , errMu = 0.0235808
+ , alpha = 0.017
+ , n = 0.94
+Iteration 8 : errW = 0.000617939 , errT = 0.0137233 , errMu = 0.00791317
+ , alpha = 0.017
+ , n = 0.94
+Iteration 9 : errW = 0.000208226 , errT = 0.00462422 , errMu = 0.00266297
+ , alpha = 0.017
+ , n = 0.94
+Iteration 10 : errW = 7.01688e-05 , errT = 0.00155827 , errMu = 0.000896982
+ , alpha = 0.017
+ , n = 0.94
+Iteration 11 : errW = 2.36461e-05 , errT = 0.00052512 , errMu = 0.000302229
+ , alpha = 0.017
+ , n = 0.94
+Iteration 12 : errW = 7.96852e-06 , errT = 0.00017696 , errMu = 0.000101843
+ , alpha = 0.017
+ , n = 0.94
+Iteration 13 : errW = 2.68532e-06 , errT = 5.96341e-05 , errMu = 3.43197e-05
+ , alpha = 0.017
+ , n = 0.94
+Iteration 14 : errW = 9.04931e-07 , errT = 2.00962e-05 , errMu = 1.15654e-05
+ , alpha = 0.017
+ , n = 0.94
+Iteration 15 : errW = 3.04954e-07 , errT = 6.77225e-06 , errMu = 3.89744e-06
+ , alpha = 0.017
+ , n = 0.94
+Iteration 16 : errW = 1.02767e-07 , errT = 2.28219e-06 , errMu = 1.3134e-06
+ , alpha = 0.017
+ , n = 0.94
+Iteration 17 : errW = 3.46316e-08 , errT = 7.6908e-07 , errMu = 4.42606e-07
+ , alpha = 0.017
+ , n = 0.94
+stage = 2 , n = 0.88
+Iteration 1 : errW = 0.0947092 , errT = 18.9764 , errMu = 257.193
+ , alpha = 0.017
+ , n = 0.88
+Iteration 2 : errW = 0.512369 , errT = 11.5552 , errMu = 270.821
+ , alpha = 0.017
+ , n = 0.88
+Iteration 3 : errW = 0.267407 , errT = 6.00805 , errMu = 11.1141
+ , alpha = 0.017
+ , n = 0.88
+Iteration 4 : errW = 0.114113 , errT = 2.56889 , errMu = 1.98334
+ , alpha = 0.017
+ , n = 0.88
+Iteration 5 : errW = 0.0494893 , errT = 1.11332 , errMu = 0.607167
+ , alpha = 0.017
+ , n = 0.88
+Iteration 6 : errW = 0.0216591 , errT = 0.486351 , errMu = 0.234361
+ , alpha = 0.017
+ , n = 0.88
+Iteration 7 : errW = 0.00950973 , errT = 0.213354 , errMu = 0.0980518
+ , alpha = 0.017
+ , n = 0.88
+Iteration 8 : errW = 0.0041814 , errT = 0.0937774 , errMu = 0.0422694
+ , alpha = 0.017
+ , n = 0.88
+Iteration 9 : errW = 0.00183977 , errT = 0.041255 , errMu = 0.0184437
+ , alpha = 0.017
+ , n = 0.88
+Iteration 10 : errW = 0.000809728 , errT = 0.0181562 , errMu = 0.00808862
+ , alpha = 0.017
+ , n = 0.88
+Iteration 11 : errW = 0.00035643 , errT = 0.0079919 , errMu = 0.00355501
+ , alpha = 0.017
+ , n = 0.88
+Iteration 12 : errW = 0.000156905 , errT = 0.00351809 , errMu = 0.00156391
+ , alpha = 0.017
+ , n = 0.88
+Iteration 13 : errW = 6.90733e-05 , errT = 0.00154874 , errMu = 0.000688271
+ , alpha = 0.017
+ , n = 0.88
+Iteration 14 : errW = 3.04081e-05 , errT = 0.000681802 , errMu = 0.000302959
+ , alpha = 0.017
+ , n = 0.88
+Iteration 15 : errW = 1.33866e-05 , errT = 0.000300151 , errMu = 0.000133365
+ , alpha = 0.017
+ , n = 0.88
+Iteration 16 : errW = 5.89325e-06 , errT = 0.000132136 , errMu = 5.87102e-05
+ , alpha = 0.017
+ , n = 0.88
+Iteration 17 : errW = 2.59441e-06 , errT = 5.81709e-05 , errMu = 2.58459e-05
+ , alpha = 0.017
+ , n = 0.88
+Iteration 18 : errW = 1.14215e-06 , errT = 2.56088e-05 , errMu = 1.13782e-05
+ , alpha = 0.017
+ , n = 0.88
+Iteration 19 : errW = 5.02812e-07 , errT = 1.12739e-05 , errMu = 5.00906e-06
+ , alpha = 0.017
+ , n = 0.88
+Iteration 20 : errW = 2.21355e-07 , errT = 4.96314e-06 , errMu = 2.20516e-06
+ , alpha = 0.017
+ , n = 0.88
+Iteration 21 : errW = 9.74479e-08 , errT = 2.18494e-06 , errMu = 9.70785e-07
+ , alpha = 0.017
+ , n = 0.88
+Iteration 22 : errW = 4.28999e-08 , errT = 9.61887e-07 , errMu = 4.27373e-07
+ , alpha = 0.017
+ , n = 0.88
+stage = 3 , n = 0.82
+Iteration 1 : errW = 0.0325963 , errT = 23.5027 , errMu = 889.727
+ , alpha = 0.017
+ , n = 0.82
+Iteration 2 : errW = 0.429731 , errT = 9.77366 , errMu = 887.763
+ , alpha = 0.017
+ , n = 0.82
+Iteration 3 : errW = 0.376503 , errT = 8.5025 , errMu = 26.1281
+ , alpha = 0.017
+ , n = 0.82
+Iteration 4 : errW = 0.203709 , errT = 4.60534 , errMu = 4.4569
+ , alpha = 0.017
+ , n = 0.82
+Iteration 5 : errW = 0.110329 , errT = 2.49767 , errMu = 1.33084
+ , alpha = 0.017
+ , n = 0.82
+Iteration 6 : errW = 0.0609896 , errT = 1.37726 , errMu = 0.554589
+ , alpha = 0.017
+ , n = 0.82
+Iteration 7 : errW = 0.0341072 , errT = 0.768822 , errMu = 0.27241
+ , alpha = 0.017
+ , n = 0.82
+Iteration 8 : errW = 0.0192023 , errT = 0.432429 , errMu = 0.143881
+ , alpha = 0.017
+ , n = 0.82
+Iteration 9 : errW = 0.0108538 , errT = 0.244307 , errMu = 0.0786615
+ , alpha = 0.017
+ , n = 0.82
+Iteration 10 : errW = 0.0061493 , errT = 0.13838 , errMu = 0.0437723
+ , alpha = 0.017
+ , n = 0.82
+Iteration 11 : errW = 0.00348866 , errT = 0.0784965 , errMu = 0.0245889
+ , alpha = 0.017
+ , n = 0.82
+Iteration 12 : errW = 0.00198076 , errT = 0.0445649 , errMu = 0.0138842
+ , alpha = 0.017
+ , n = 0.82
+Iteration 13 : errW = 0.00112512 , errT = 0.025313 , errMu = 0.00786225
+ , alpha = 0.017
+ , n = 0.82
+Iteration 14 : errW = 0.000639259 , errT = 0.0143818 , errMu = 0.00445933
+ , alpha = 0.017
+ , n = 0.82
+Iteration 15 : errW = 0.000363262 , errT = 0.00817243 , errMu = 0.00253154
+ , alpha = 0.017
+ , n = 0.82
+Iteration 16 : errW = 0.000206442 , errT = 0.00464437 , errMu = 0.00143787
+ , alpha = 0.017
+ , n = 0.82
+Iteration 17 : errW = 0.000117327 , errT = 0.00263951 , errMu = 0.000816925
+ , alpha = 0.017
+ , n = 0.82
+Iteration 18 : errW = 6.66818e-05 , errT = 0.00150015 , errMu = 0.00046421
+ , alpha = 0.017
+ , n = 0.82
+Iteration 19 : errW = 3.78987e-05 , errT = 0.00085261 , errMu = 0.000263808
+ , alpha = 0.017
+ , n = 0.82
+Iteration 20 : errW = 2.154e-05 , errT = 0.000484586 , errMu = 0.000149928
+ , alpha = 0.017
+ , n = 0.82
+Iteration 21 : errW = 1.22425e-05 , errT = 0.000275419 , errMu = 8.52103e-05
+ , alpha = 0.017
+ , n = 0.82
+Iteration 22 : errW = 6.95814e-06 , errT = 0.000156538 , errMu = 4.84293e-05
+ , alpha = 0.017
+ , n = 0.82
+Iteration 23 : errW = 3.95474e-06 , errT = 8.897e-05 , errMu = 2.75251e-05
+ , alpha = 0.017
+ , n = 0.82
+Iteration 24 : errW = 2.24773e-06 , errT = 5.05672e-05 , errMu = 1.56442e-05
+ , alpha = 0.017
+ , n = 0.82
+Iteration 25 : errW = 1.27753e-06 , errT = 2.87405e-05 , errMu = 8.89152e-06
+ , alpha = 0.017
+ , n = 0.82
+Iteration 26 : errW = 7.26099e-07 , errT = 1.63351e-05 , errMu = 5.0536e-06
+ , alpha = 0.017
+ , n = 0.82
+Iteration 27 : errW = 4.12688e-07 , errT = 9.28425e-06 , errMu = 2.87228e-06
+ , alpha = 0.017
+ , n = 0.82
+Iteration 28 : errW = 2.34557e-07 , errT = 5.27683e-06 , errMu = 1.6325e-06
+ , alpha = 0.017
+ , n = 0.82
+Iteration 29 : errW = 1.33313e-07 , errT = 2.99915e-06 , errMu = 9.27851e-07
+ , alpha = 0.017
+ , n = 0.82
+Iteration 30 : errW = 7.57704e-08 , errT = 1.70461e-06 , errMu = 5.27356e-07
+ , alpha = 0.017
+ , n = 0.82
+Iteration 31 : errW = 4.30651e-08 , errT = 9.68837e-07 , errMu = 2.9973e-07
+ , alpha = 0.017
+ , n = 0.82
+stage = 4 , n = 0.76
+Iteration 1 : errW = 0.0114911 , errT = 28.9872 , errMu = 2784.05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 2 : errW = 0.303259 , errT = 6.96497 , errMu = 2745.56
+ , alpha = 0.017
+ , n = 0.76
+Iteration 3 : errW = 0.442886 , errT = 10.0554 , errMu = 57.1462
+ , alpha = 0.017
+ , n = 0.76
+Iteration 4 : errW = 0.30589 , errT = 6.93488 , errMu = 9.11708
+ , alpha = 0.017
+ , n = 0.76
+Iteration 5 : errW = 0.202108 , errT = 4.5902 , errMu = 2.65385
+ , alpha = 0.017
+ , n = 0.76
+Iteration 6 : errW = 0.13836 , errT = 3.13268 , errMu = 1.10937
+ , alpha = 0.017
+ , n = 0.76
+Iteration 7 : errW = 0.0977056 , errT = 2.20501 , errMu = 0.59387
+ , alpha = 0.017
+ , n = 0.76
+Iteration 8 : errW = 0.070642 , errT = 1.59082 , errMu = 0.365272
+ , alpha = 0.017
+ , n = 0.76
+Iteration 9 : errW = 0.0519997 , errT = 1.1695 , errMu = 0.242591
+ , alpha = 0.017
+ , n = 0.76
+Iteration 10 : errW = 0.0388053 , errT = 0.872075 , errMu = 0.168822
+ , alpha = 0.017
+ , n = 0.76
+Iteration 11 : errW = 0.0292635 , errT = 0.657325 , errMu = 0.121167
+ , alpha = 0.017
+ , n = 0.76
+Iteration 12 : errW = 0.0222452 , errT = 0.499523 , errMu = 0.0888489
+ , alpha = 0.017
+ , n = 0.76
+Iteration 13 : errW = 0.0170142 , errT = 0.381978 , errMu = 0.0661628
+ , alpha = 0.017
+ , n = 0.76
+Iteration 14 : errW = 0.0130747 , errT = 0.293492 , errMu = 0.0498308
+ , alpha = 0.017
+ , n = 0.76
+Iteration 15 : errW = 0.0100839 , errT = 0.226334 , errMu = 0.0378497
+ , alpha = 0.017
+ , n = 0.76
+Iteration 16 : errW = 0.00779914 , errT = 0.175039 , errMu = 0.0289339
+ , alpha = 0.017
+ , n = 0.76
+Iteration 17 : errW = 0.00604515 , errT = 0.135666 , errMu = 0.0222264
+ , alpha = 0.017
+ , n = 0.76
+Iteration 18 : errW = 0.00469353 , errT = 0.105329 , errMu = 0.0171378
+ , alpha = 0.017
+ , n = 0.76
+Iteration 19 : errW = 0.00364889 , errT = 0.0818833 , errMu = 0.0132523
+ , alpha = 0.017
+ , n = 0.76
+Iteration 20 : errW = 0.00283964 , errT = 0.0637218 , errMu = 0.0102705
+ , alpha = 0.017
+ , n = 0.76
+Iteration 21 : errW = 0.00221162 , errT = 0.0496281 , errMu = 0.00797329
+ , alpha = 0.017
+ , n = 0.76
+Iteration 22 : errW = 0.00172355 , errT = 0.0386755 , errMu = 0.00619818
+ , alpha = 0.017
+ , n = 0.76
+Iteration 23 : errW = 0.00134384 , errT = 0.0301547 , errMu = 0.00482326
+ , alpha = 0.017
+ , n = 0.76
+Iteration 24 : errW = 0.00104818 , errT = 0.0235201 , errMu = 0.00375636
+ , alpha = 0.017
+ , n = 0.76
+Iteration 25 : errW = 0.000817801 , errT = 0.0183506 , errMu = 0.0029273
+ , alpha = 0.017
+ , n = 0.76
+Iteration 26 : errW = 0.000638205 , errT = 0.0143206 , errMu = 0.00228233
+ , alpha = 0.017
+ , n = 0.76
+Iteration 27 : errW = 0.000498139 , errT = 0.0111776 , errMu = 0.00178015
+ , alpha = 0.017
+ , n = 0.76
+Iteration 28 : errW = 0.000388866 , errT = 0.00872564 , errMu = 0.00138887
+ , alpha = 0.017
+ , n = 0.76
+Iteration 29 : errW = 0.000303597 , errT = 0.0068123 , errMu = 0.00108385
+ , alpha = 0.017
+ , n = 0.76
+Iteration 30 : errW = 0.000237046 , errT = 0.00531897 , errMu = 0.000845969
+ , alpha = 0.017
+ , n = 0.76
+Iteration 31 : errW = 0.000185095 , errT = 0.00415326 , errMu = 0.000660392
+ , alpha = 0.017
+ , n = 0.76
+Iteration 32 : errW = 0.000144537 , errT = 0.0032432 , errMu = 0.00051558
+ , alpha = 0.017
+ , n = 0.76
+Iteration 33 : errW = 0.000112871 , errT = 0.00253266 , errMu = 0.000402558
+ , alpha = 0.017
+ , n = 0.76
+Iteration 34 : errW = 8.81454e-05 , errT = 0.00197785 , errMu = 0.000314333
+ , alpha = 0.017
+ , n = 0.76
+Iteration 35 : errW = 6.88378e-05 , errT = 0.00154461 , errMu = 0.000245456
+ , alpha = 0.017
+ , n = 0.76
+Iteration 36 : errW = 5.37604e-05 , errT = 0.0012063 , errMu = 0.00019168
+ , alpha = 0.017
+ , n = 0.76
+Iteration 37 : errW = 4.1986e-05 , errT = 0.000942101 , errMu = 0.00014969
+ , alpha = 0.017
+ , n = 0.76
+Iteration 38 : errW = 3.27908e-05 , errT = 0.000735774 , errMu = 0.000116901
+ , alpha = 0.017
+ , n = 0.76
+Iteration 39 : errW = 2.56096e-05 , errT = 0.00057464 , errMu = 9.12963e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 40 : errW = 2.00012e-05 , errT = 0.000448797 , errMu = 7.13009e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 41 : errW = 1.56212e-05 , errT = 0.000350515 , errMu = 5.56855e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 42 : errW = 1.22003e-05 , errT = 0.000273757 , errMu = 4.34903e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 43 : errW = 9.52867e-06 , errT = 0.000213808 , errMu = 3.39662e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 44 : errW = 7.44206e-06 , errT = 0.000166988 , errMu = 2.65279e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 45 : errW = 5.8124e-06 , errT = 0.000130421 , errMu = 2.07187e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 46 : errW = 4.53961e-06 , errT = 0.000101862 , errMu = 1.61816e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 47 : errW = 3.54553e-06 , errT = 7.95562e-05 , errMu = 1.26381e-05
+ , alpha = 0.017
+ , n = 0.76
+Iteration 48 : errW = 2.76914e-06 , errT = 6.21352e-05 , errMu = 9.87063e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 49 : errW = 2.16277e-06 , errT = 4.85291e-05 , errMu = 7.70917e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 50 : errW = 1.68917e-06 , errT = 3.79024e-05 , errMu = 6.02103e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 51 : errW = 1.31928e-06 , errT = 2.96027e-05 , errMu = 4.70256e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 52 : errW = 1.03039e-06 , errT = 2.31204e-05 , errMu = 3.67281e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 53 : errW = 8.04763e-07 , errT = 1.80576e-05 , errMu = 2.86855e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 54 : errW = 6.2854e-07 , errT = 1.41034e-05 , errMu = 2.24041e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 55 : errW = 4.90905e-07 , errT = 1.10151e-05 , errMu = 1.74982e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 56 : errW = 3.8341e-07 , errT = 8.60311e-06 , errMu = 1.36665e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 57 : errW = 2.99453e-07 , errT = 6.71925e-06 , errMu = 1.06739e-06
+ , alpha = 0.017
+ , n = 0.76
+Iteration 58 : errW = 2.3388e-07 , errT = 5.2479e-06 , errMu = 8.33656e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 59 : errW = 1.82666e-07 , errT = 4.09875e-06 , errMu = 6.51107e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 60 : errW = 1.42667e-07 , errT = 3.20122e-06 , errMu = 5.08531e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 61 : errW = 1.11427e-07 , errT = 2.50024e-06 , errMu = 3.97175e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 62 : errW = 8.7027e-08 , errT = 1.95275e-06 , errMu = 3.10204e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 63 : errW = 6.79703e-08 , errT = 1.52515e-06 , errMu = 2.42277e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 64 : errW = 5.30866e-08 , errT = 1.19118e-06 , errMu = 1.89225e-07
+ , alpha = 0.017
+ , n = 0.76
+Iteration 65 : errW = 4.1462e-08 , errT = 9.30342e-07 , errMu = 1.47789e-07
+ , alpha = 0.017
+ , n = 0.76
+stage = 5 , n = 0.7
+Iteration 1 : errW = 0.00440125 , errT = 40.5013 , errMu = 8372.12
+ , alpha = 0.017
+ , n = 0.7
+Iteration 2 : errW = 0.189181 , errT = 4.41079 , errMu = 8253.73
+ , alpha = 0.017
+ , n = 0.7
+Iteration 3 : errW = 0.443879 , errT = 10.149 , errMu = 125.522
+ , alpha = 0.017
+ , n = 0.7
+Iteration 4 : errW = 0.399055 , errT = 9.07081 , errMu = 17.7918
+ , alpha = 0.017
+ , n = 0.7
+Iteration 5 : errW = 0.316435 , errT = 7.19948 , errMu = 5.027
+ , alpha = 0.017
+ , n = 0.7
+Iteration 6 : errW = 0.263336 , errT = 5.96764 , errMu = 2.03677
+ , alpha = 0.017
+ , n = 0.7
+Iteration 7 : errW = 0.233721 , errT = 5.26766 , errMu = 1.10391
+ , alpha = 0.017
+ , n = 0.7
+Iteration 8 : errW = 0.220894 , errT = 4.95637 , errMu = 0.741506
+ , alpha = 0.017
+ , n = 0.7
+Iteration 9 : errW = 0.222084 , errT = 4.96642 , errMu = 0.573192
+ , alpha = 0.017
+ , n = 0.7
+Iteration 10 : errW = 0.237762 , errT = 5.30261 , errMu = 0.489223
+ , alpha = 0.017
+ , n = 0.7
+Iteration 11 : errW = 0.272477 , errT = 6.06031 , errMu = 0.453171
+ , alpha = 0.017
+ , n = 0.7
+Iteration 12 : errW = 0.342916 , errT = 7.58418 , errMu = 0.462032
+ , alpha = 0.017
+ , n = 0.7
+Iteration 13 : errW = 0.498302 , errT = 10.9868 , errMu = 0.559863
+ , alpha = 0.017
+ , n = 0.7
+Iteration 14 : errW = 0.867431 , errT = 19.2376 , errMu = 0.647791
+ , alpha = 0.017
+ , n = 0.7
+Iteration 15 : errW = 2.00554 , errT = 44.8928 , errMu = 0.825378
+ , alpha = 0.017
+ , n = 0.7
+Iteration 16 : errW = 9.02757 , errT = 204.409 , errMu = 1.27715
+ , alpha = 0.017
+ , n = 0.7
+Iteration 17 : errW = 1400.42 , errT = 29516.2 , errMu = 2.7852
+ , alpha = 0.017
+ , n = 0.7
+ MATERROR 3 : LU SkyLine pivot 
+  current line = 63
+Exec error : MATERROR
+   -- number :1
+Exec error : MATERROR
+   -- number :1
+ err code 8 ,  mpirank 0
