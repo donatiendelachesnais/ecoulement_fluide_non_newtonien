@@ -1,4 +1,4 @@
-faire apparaître l'IPP pour arriver à la formulation faible
+~faire apparaître l'IPP pour arriver à la formulation faible~
 ~normaliser les erreurs~
 ~on diverge puis on converge dans le point fixe~
 
