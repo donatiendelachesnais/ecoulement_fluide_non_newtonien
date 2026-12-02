@@ -14,7 +14,20 @@ $-k \Delta T = \mu |\nabla w|^2$
 
 ## Formulation faible du problème (alpha = 0)
 
-A partir du problème  <span style="color: blue;">(1)-(2)</span>, on obtient :
+A partir du problème  <span style="color: blue;">(1)-(2)</span>, on obtient la formulation du problème.
+
+On multiplie l'équation (1) par une fonction test $\varphi\in H_D^1(\Omega)$ qui s'annule sur le bord de Dirichlet et on intègre sur $\Omega$ :
+$$
+-\int_\Omega \nabla\cdot(\mu\nabla w)\,\varphi\,d\Omega
+=\int_\Omega \beta\varphi\,d\Omega.
+$$
+En appliquant la formule de Green (intégration par parties) au membre de gauche, on obtient
+$$
+\int_\Omega \mu\nabla w\cdot\nabla\varphi\,d\Omega
+-\int_{\partial\Omega}\varphi\,\mu\nabla w\cdot\mathbf n\,ds
+=\int_\Omega \beta\varphi\,d\Omega,
+$$
+où $\mathbf n$ désigne la normale extérieure. Le terme de bord est nul sur la frontière de Dirichlet car $\varphi=0$ sur cette partie. Sur une frontière de Neumann, il est nul si le flux imposé est homogène, $\mu\nabla w\cdot\mathbf n=0$. Sous ces conditions aux limites, il reste
 $$
 \int_\Omega \mu(|\nabla w|^2)
 \nabla w\cdot\nabla\varphi
@@ -22,6 +35,7 @@ $$
 \beta\int_\Omega\varphi
 \qquad \forall\varphi\in H_D^1(\Omega).
 $$
+
 
 
 ## Point fixe sans dépendance de la température
