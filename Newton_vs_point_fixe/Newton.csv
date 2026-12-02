@@ -1,0 +1,6 @@
+method,stage,n,alpha,iteration,errH,errW,errT,errMu
+Newton,0,0.9,,1,1.0,,,
+Newton,0,0.9,,2,0.823621,,,
+Newton,0,0.9,,3,0.0923539,,,
+Newton,0,0.9,,4,0.000457888,,,
+Newton,0,0.9,,5,1.05252e-08,,,

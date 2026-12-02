@@ -37,30 +37,31 @@ w = 0;
 
 for (int stage = 0; stage <= 30; stage++) {
     n = 1.0 - 0.03 * stage;
+    // n = 0.8;
     cout << "Continuation : n = " << n << endl;
 
     for (int k = 0; k < newtonMaxIterations; k++) {
-        gradWNorm = sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon);
-        muW = muT * pow(gradWNorm, n-1);
-        dMuDs = 0.5 * muT * (n-1) * pow(gradWNorm, n-3);
-
         solve Newton(h, phi, solver=LU)
-            = int2d(Th)(
-                  muW * (dx(h)*dx(phi) + dy(h)*dy(phi))
-                  + 2*dMuDs
-                    * (dx(w)*dx(h) + dy(w)*dy(h))
-                    * (dx(w)*dx(phi) + dy(w)*dy(phi))
-              )
-              - int2d(Th)(
-                  beta*phi
-                  - muW * (dx(w)*dx(phi) + dy(w)*dy(phi))
-              )
-              + on(C1, h=0)
-              + on(C2, h=0)
-              + on(D, h=0);
-        
+        = int2d(Th)(
+              muT * pow(sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1)
+                * (dx(h)*dx(phi) + dy(h)*dy(phi))
+              + muT * (n-1)
+                * pow(sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-3)
+                * (dx(w)*dx(h) + dy(w)*dy(h))
+                * (dx(w)*dx(phi) + dy(w)*dy(phi))
+          )
+          - int2d(Th)(
+              - muT
+                * pow(sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1)
+                * (dx(w)*dx(phi) + dy(w)*dy(phi))
+              + beta*phi
+          )
+          + on(C1, h=0)
+          + on(C2, h=0)
+          + on(D, h=0);
+
         // Mise à jour de la solution
-        w = w + 0.3*h;
+        w = w + h;
         // plot(h, value=true, fill=true, wait=true, cmm="Newton correction h at iteration " + k+1);
         real errH = sqrt(int2d(Th)(h*h));
         cout << "Newton iteration " << k+1

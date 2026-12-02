@@ -1,0 +1,1034 @@
+-- FreeFem++ v4.17 (Mon, Jul 13, 2026  8:25:07 PM - git v4.17)
+   file : Projet.edp
+ Load: lg_fem lg_mesh lg_mesh3 eigenvalue 
+    1 : // Define mesh boundary
+    2 : border C1(t=0, pi){x=cos(t); y=sin(t);}
+    3 : border C2(t=pi, 2*pi){x=cos(t); y=sin(t);}
+    4 : border D(t=0, 2*pi){x=0.5*cos(t)+0.3; y=0.5*sin(t);}
+    5 : 
+    6 : // Construit un maillage triangulaire entre les deux cercles :
+    7 : mesh Th = buildmesh(C1(25) + C2(25) + D(-30));
+    8 : 
+    9 : // The finite element space defined over Th is called here Vh
+   10 : fespace Vh(Th, P1);
+   11 : Vh w, wNext, T, v;
+   12 : Vh mu, muNext;
+   13 : 
+   14 : // Parameters for the fixed-point method
+   15 : func beta = 200;
+   16 : real muT = 50;
+   17 : real ntarget = 0.7;
+   18 : real epsilon = 1e-8;
+   19 : real tolerance = 1e-6;
+   20 : real toleranceMu = 1e-1;
+   21 : int maxIterations = 1000;
+   22 : 
+   23 : // Initialisation
+   24 : w = 0;
+   25 : mu = muT;
+   26 : 
+   27 : real cpu = clock();
+   28 : // ofstream errorFile("iteration_errors.csv");
+   29 : // errorFile << "iteration,errW,errMu" << endl;
+   30 : 
+   31 : for (int stage = 0; stage <= 5; stage++) {
+   32 :     real pas = (1.0 - ntarget) / 5.0;
+   33 :     real n = 1.0 - 0.18 * stage;
+   34 :     cout << "Continuation : n = " << n << endl;
+   35 : 
+   36 :     for (int k = 0; k < maxIterations; k++) {
+   37 :         // mu^(k+1) = muT |grad(w^k)|^(n-1)
+   38 :         muNext = muT * pow(
+   39 :             sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon),
+   40 :             n-1
+   41 :         );
+   42 : 
+   43 :         // Solve -div(mu^(k+1) grad(w^(k+1))) = beta
+   44 :         solve FixedPoint(wNext, v, solver=LU)
+   45 :             = int2d(Th)(
+   46 :                   muNext*(dx(wNext)*dx(v) + dy(wNext)*dy(v))
+   47 :               )
+   48 :               - int2d(Th)(beta*v)
+   49 :               + on(C1, wNext=0)
+   50 :               + on(C2, wNext=0)
+   51 :               + on(D, wNext=0);
+   52 : 
+   53 :         real errW = sqrt(int2d(Th)((wNext-w)*(wNext-w)));
+   54 :         real errMu = sqrt(int2d(Th)((muNext-mu)*(muNext-mu)));
+   55 :         // errorFile << k+1 << "," << errW << "," << errMu << endl;
+   56 : 
+   57 :         cout << "Iteration " << k+1
+   58 :              << " : errW = " << errW
+   59 :              << " , errMu = " << errMu << endl;
+   60 : 
+   61 :         mu = 0.5 *mu + 0.5*muNext; // relaxation
+   62 :         w = wNext;
+   63 : 
+   64 :         if (errW < tolerance && errMu < toleranceMu)
+   65 :             break;
+   66 :     }
+   67 :     plot(w, value=true, fill=true, wait=true, cmm="Solution for n = " + n);
+   68 : }
+   69 : // errorFile << flush;
+   70 : 
+   71 : // Parameter k
+   72 : real k = 1.0;
+   73 : 
+   74 : // Define the right hand side term /!\ inclure le k et le mu dans le terme de droite
+   75 : func f = (dx(w)*dx(w)+dy(w)*dy(w))*mu/k;
+   76 : 
+   77 : // Flux normal impose sur C2 : dT/dn = fluxC2
+   78 : func fluxC2 = 0.;
+   79 : 
+   80 : // Define the PDE
+   81 : solve Temperature(T, v, solver=LU)
+   82 :     = int2d(Th)(    // The bilinear part
+   83 :           dx(T)*dx(v)
+   84 :         + dy(T)*dy(v)
+   85 :     )
+   86 :     - int2d(Th)(    // The right hand side
+   87 :           f*v
+   88 :     )
+   89 :     - int1d(Th, C2)( // Condition de Neumann : dT/dn = fluxC2 (inutile ici, permet de montrer qu'on ne l'a pas oublier)
+   90 :         fluxC2*v
+   91 :         )
+   92 :     + on(C1, T=0)    // Dirichlet condition on C1
+   93 :     + on(D, T=100);
+   94 : 
+   95 : // Plot the result
+   96 : plot(T, value=true, fill=true, wait=true, cmm="Temperature distribution");
+   97 : plot(w, value=true, fill=true, wait=true, cmm="w distribution");
+   98 : 
+   99 : cout << "CPU time = " << (clock()-cpu) << endl;
+  100 : 
+  101 : 
+  102 : 
+  103 :  sizestack + 1024 =5328  ( 4304 )
+
+  --  mesh:  Nb of Triangles =    374, Nb of Vertices 227
+Continuation : n = 1
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.12293e-30  max 0.300033
+Iteration 1 : errW = 0.23125 , errMu = 0
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.12293e-30  max 0.300033
+Iteration 2 : errW = 0 , errMu = 0
+Continuation : n = 0.82
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13336e-30  max 0.287473
+Iteration 1 : errW = 0.00919698 , errMu = 14.7153
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13461e-30  max 0.285136
+Iteration 2 : errW = 0.00168857 , errMu = 9.16289
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13484e-30  max 0.284677
+Iteration 3 : errW = 0.000319689 , errMu = 4.87174
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13488e-30  max 0.284591
+Iteration 4 : errW = 5.9641e-05 , errMu = 2.48504
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13489e-30  max 0.284575
+Iteration 5 : errW = 1.09877e-05 , errMu = 1.25092
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13489e-30  max 0.284573
+Iteration 6 : errW = 2.01164e-06 , errMu = 0.626896
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13489e-30  max 0.284572
+Iteration 7 : errW = 3.66754e-07 , errMu = 0.313694
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13489e-30  max 0.284572
+Iteration 8 : errW = 6.66487e-08 , errMu = 0.156889
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13489e-30  max 0.284572
+Iteration 9 : errW = 1.20799e-08 , errMu = 0.0784518
+Continuation : n = 0.64
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.14697e-30  max 0.269717
+Iteration 1 : errW = 0.010523 , errMu = 23.1173
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15013e-30  max 0.26387
+Iteration 2 : errW = 0.00409126 , errMu = 18.0263
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15131e-30  max 0.26165
+Iteration 3 : errW = 0.00155737 , errMu = 11.2743
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15176e-30  max 0.260825
+Iteration 4 : errW = 0.000582603 , errMu = 6.4379
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15193e-30  max 0.260526
+Iteration 5 : errW = 0.0002153 , errMu = 3.49715
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15198e-30  max 0.260418
+Iteration 6 : errW = 7.91513e-05 , errMu = 1.84429
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.152e-30  max 0.260379
+Iteration 7 : errW = 2.89886e-05 , errMu = 0.955033
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15201e-30  max 0.260365
+Iteration 8 : errW = 1.05827e-05 , errMu = 0.488846
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15201e-30  max 0.26036
+Iteration 9 : errW = 3.8525e-06 , errMu = 0.248338
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15201e-30  max 0.260358
+Iteration 10 : errW = 1.39923e-06 , errMu = 0.125526
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15201e-30  max 0.260357
+Iteration 11 : errW = 5.07271e-07 , errMu = 0.0632347
+Continuation : n = 0.46
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16687e-30  max 0.242712
+Iteration 1 : errW = 0.0125202 , errMu = 42.8653
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.17325e-30  max 0.232021
+Iteration 2 : errW = 0.00761373 , errMu = 43.3433
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.17146e-30  max 0.226095
+Iteration 3 : errW = 0.00431984 , errMu = 34.552
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.17e-30  max 0.222834
+Iteration 4 : errW = 0.00240799 , errMu = 24.5549
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16879e-30  max 0.221058
+Iteration 5 : errW = 0.00133094 , errMu = 16.1978
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16793e-30  max 0.22009
+Iteration 6 : errW = 0.000734746 , errMu = 10.1603
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16737e-30  max 0.219561
+Iteration 7 : errW = 0.000404988 , errMu = 6.15427
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16703e-30  max 0.219273
+Iteration 8 : errW = 0.000222787 , errMu = 3.63555
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16684e-30  max 0.219116
+Iteration 9 : errW = 0.000122281 , errMu = 2.10797
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16674e-30  max 0.219031
+Iteration 10 : errW = 6.69731e-05 , errMu = 1.20485
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16668e-30  max 0.218984
+Iteration 11 : errW = 3.66132e-05 , errMu = 0.680925
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16666e-30  max 0.218959
+Iteration 12 : errW = 1.99845e-05 , errMu = 0.381362
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16664e-30  max 0.218945
+Iteration 13 : errW = 1.08935e-05 , errMu = 0.212025
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16663e-30  max 0.218938
+Iteration 14 : errW = 5.9313e-06 , errMu = 0.117171
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16663e-30  max 0.218934
+Iteration 15 : errW = 3.22626e-06 , errMu = 0.0644297
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16663e-30  max 0.218932
+Iteration 16 : errW = 1.75337e-06 , errMu = 0.0352819
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.16663e-30  max 0.21893
+Iteration 17 : errW = 9.52172e-07 , errMu = 0.0192536
+Continuation : n = 0.28
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15901e-30  max 0.198028
+Iteration 1 : errW = 0.0156771 , errMu = 119.363
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.15219e-30  max 0.181217
+Iteration 2 : errW = 0.012628 , errMu = 171.206
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.14609e-30  max 0.169129
+Iteration 3 : errW = 0.00926472 , errMu = 191.807
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13988e-30  max 0.160529
+Iteration 4 : errW = 0.00667591 , errMu = 188.794
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.13385e-30  max 0.154427
+Iteration 5 : errW = 0.00479935 , errMu = 169.806
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.12849e-30  max 0.150064
+Iteration 6 : errW = 0.00346866 , errMu = 143.067
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.12407e-30  max 0.146926
+Iteration 7 : errW = 0.0025172 , errMu = 114.846
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.12065e-30  max 0.144658
+Iteration 8 : errW = 0.00183165 , errMu = 88.9189
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.1181e-30  max 0.143014
+Iteration 9 : errW = 0.00133474 , errMu = 66.9864
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11627e-30  max 0.141821
+Iteration 10 : errW = 0.000973351 , errMu = 49.4251
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11499e-30  max 0.140954
+Iteration 11 : errW = 0.00071 , errMu = 35.8986
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11411e-30  max 0.140324
+Iteration 12 : errW = 0.00051787 , errMu = 25.7697
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11351e-30  max 0.139867
+Iteration 13 : errW = 0.000377613 , errMu = 18.3405
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11312e-30  max 0.139534
+Iteration 14 : errW = 0.000275204 , errMu = 12.9737
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11285e-30  max 0.139292
+Iteration 15 : errW = 0.000200442 , errMu = 9.13938
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11268e-30  max 0.139117
+Iteration 16 : errW = 0.000145887 , errMu = 6.42151
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11257e-30  max 0.138989
+Iteration 17 : errW = 0.000106102 , errMu = 4.50546
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11249e-30  max 0.138897
+Iteration 18 : errW = 7.71096e-05 , errMu = 3.15948
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11244e-30  max 0.13883
+Iteration 19 : errW = 5.5999e-05 , errMu = 2.21594
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11241e-30  max 0.138781
+Iteration 20 : errW = 4.064e-05 , errMu = 1.55518
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11239e-30  max 0.138746
+Iteration 21 : errW = 2.94745e-05 , errMu = 1.09252
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11238e-30  max 0.138721
+Iteration 22 : errW = 2.13638e-05 , errMu = 0.76843
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11237e-30  max 0.138702
+Iteration 23 : errW = 1.54765e-05 , errMu = 0.541198
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11236e-30  max 0.138689
+Iteration 24 : errW = 1.12058e-05 , errMu = 0.381693
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11236e-30  max 0.138679
+Iteration 25 : errW = 8.10991e-06 , errMu = 0.269577
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11236e-30  max 0.138672
+Iteration 26 : errW = 5.86687e-06 , errMu = 0.190655
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11236e-30  max 0.138667
+Iteration 27 : errW = 4.2426e-06 , errMu = 0.135018
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11235e-30  max 0.138664
+Iteration 28 : errW = 3.06696e-06 , errMu = 0.0957365
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11235e-30  max 0.138661
+Iteration 29 : errW = 2.21641e-06 , errMu = 0.0679637
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11235e-30  max 0.138659
+Iteration 30 : errW = 1.60128e-06 , errMu = 0.0483008
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11235e-30  max 0.138658
+Iteration 31 : errW = 1.15658e-06 , errMu = 0.0343616
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.11235e-30  max 0.138657
+Iteration 32 : errW = 8.35186e-07 , errMu = 0.0244681
+Continuation : n = 0.1
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.09676e-30  max 0.115196
+Iteration 1 : errW = 0.0188378 , errMu = 1206.72
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.0797e-30  max 0.0942787
+Iteration 2 : errW = 0.0169758 , errMu = 2984.75
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.06053e-30  max 0.077535
+Iteration 3 : errW = 0.0139193 , errMu = 5886.89
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.03964e-30  max 0.0644396
+Iteration 4 : errW = 0.0110557 , errMu = 10363.9
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.01827e-30  max 0.0542237
+Iteration 5 : errW = 0.00875185 , errMu = 16774.5
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.97666e-31  max 0.0461919
+Iteration 6 : errW = 0.00696613 , errMu = 25329.1
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.78673e-31  max 0.0398258
+Iteration 7 : errW = 0.00557852 , errMu = 36081
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.6172e-31  max 0.0347393
+Iteration 8 : errW = 0.00449452 , errMu = 48948
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.46911e-31  max 0.0306421
+Iteration 9 : errW = 0.00364494 , errMu = 63768.5
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.34157e-31  max 0.0273149
+Iteration 10 : errW = 0.00297638 , errMu = 80522.7
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.2327e-31  max 0.0245913
+Iteration 11 : errW = 0.00244736 , errMu = 99748.8
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.14033e-31  max 0.0223449
+Iteration 12 : errW = 0.00202606 , errMu = 123121
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 9.06225e-31  max 0.0204786
+Iteration 13 : errW = 0.00168821 , errMu = 154110
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.99643e-31  max 0.018918
+Iteration 14 : errW = 0.00141535 , errMu = 198451
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.94105e-31  max 0.0176047
+Iteration 15 : errW = 0.00119341 , errMu = 264007
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.89452e-31  max 0.0164934
+Iteration 16 : errW = 0.00101164 , errMu = 359896
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.85544e-31  max 0.0155482
+Iteration 17 : errW = 0.000861774 , errMu = 495339
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.82263e-31  max 0.0147403
+Iteration 18 : errW = 0.000737447 , errMu = 678514
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.79505e-31  max 0.0140467
+Iteration 19 : errW = 0.000633697 , errMu = 915403
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.77185e-31  max 0.013449
+Iteration 20 : errW = 0.000546645 , errMu = 1.20863e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.7523e-31  max 0.0129319
+Iteration 21 : errW = 0.000473227 , errMu = 1.55649e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.73577e-31  max 0.012483
+Iteration 22 : errW = 0.000411013 , errMu = 1.95248e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.72177e-31  max 0.0120922
+Iteration 23 : errW = 0.000358056 , errMu = 2.38536e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.70987e-31  max 0.0117509
+Iteration 24 : errW = 0.000312791 , errMu = 2.83981e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.69973e-31  max 0.011452
+Iteration 25 : errW = 0.000273949 , errMu = 3.29746e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.69105e-31  max 0.0111897
+Iteration 26 : errW = 0.000240496 , errMu = 3.73818e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.6836e-31  max 0.0109589
+Iteration 27 : errW = 0.000211586 , errMu = 4.14145e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.67719e-31  max 0.0107556
+Iteration 28 : errW = 0.00018652 , errMu = 4.48774e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.67165e-31  max 0.0105759
+Iteration 29 : errW = 0.000164723 , errMu = 4.75985e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.66685e-31  max 0.0104171
+Iteration 30 : errW = 0.000145715 , errMu = 4.94423e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.66268e-31  max 0.0102763
+Iteration 31 : errW = 0.000129096 , errMu = 5.03212e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.65904e-31  max 0.0101514
+Iteration 32 : errW = 0.000114531 , errMu = 5.02043e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.65586e-31  max 0.0100405
+Iteration 33 : errW = 0.000101736 , errMu = 4.91214e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.65308e-31  max 0.00994182
+Iteration 34 : errW = 9.04739e-05 , errMu = 4.71607e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.65064e-31  max 0.00985399
+Iteration 35 : errW = 8.05416e-05 , errMu = 4.44598e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.64849e-31  max 0.00977572
+Iteration 36 : errW = 7.1767e-05 , errMu = 4.11905e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.6466e-31  max 0.00970592
+Iteration 37 : errW = 6.40025e-05 , errMu = 3.75403e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.64493e-31  max 0.00964361
+Iteration 38 : errW = 5.71218e-05 , errMu = 3.36948e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.64346e-31  max 0.00958796
+Iteration 39 : errW = 5.10162e-05 , errMu = 2.98213e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.64215e-31  max 0.00953823
+Iteration 40 : errW = 4.55917e-05 , errMu = 2.60586e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.641e-31  max 0.00949376
+Iteration 41 : errW = 4.0767e-05 , errMu = 2.25118e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63998e-31  max 0.00945397
+Iteration 42 : errW = 3.64714e-05 , errMu = 1.92516e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63907e-31  max 0.00941835
+Iteration 43 : errW = 3.26434e-05 , errMu = 1.63179e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63827e-31  max 0.00938646
+Iteration 44 : errW = 2.92294e-05 , errMu = 1.37251e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63755e-31  max 0.00935789
+Iteration 45 : errW = 2.61822e-05 , errMu = 1.14682e+06
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63692e-31  max 0.00933229
+Iteration 46 : errW = 2.34606e-05 , errMu = 952864
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63636e-31  max 0.00930934
+Iteration 47 : errW = 2.10283e-05 , errMu = 787971
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63586e-31  max 0.00928877
+Iteration 48 : errW = 1.88534e-05 , errMu = 649048
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63541e-31  max 0.00927032
+Iteration 49 : errW = 1.69076e-05 , errMu = 532883
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63502e-31  max 0.00925376
+Iteration 50 : errW = 1.51661e-05 , errMu = 436356
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63467e-31  max 0.00923891
+Iteration 51 : errW = 1.36067e-05 , errMu = 356559
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63435e-31  max 0.00922558
+Iteration 52 : errW = 1.22099e-05 , errMu = 290874
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63407e-31  max 0.00921362
+Iteration 53 : errW = 1.09583e-05 , errMu = 236991
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63383e-31  max 0.00920288
+Iteration 54 : errW = 9.83653e-06 , errMu = 192913
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63361e-31  max 0.00919324
+Iteration 55 : errW = 8.83079e-06 , errMu = 156937
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63341e-31  max 0.00918459
+Iteration 56 : errW = 7.92888e-06 , errMu = 127626
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63324e-31  max 0.00917681
+Iteration 57 : errW = 7.11989e-06 , errMu = 103777
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63308e-31  max 0.00916983
+Iteration 58 : errW = 6.3941e-06 , errMu = 84391.9
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63294e-31  max 0.00916356
+Iteration 59 : errW = 5.74284e-06 , errMu = 68647.4
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63282e-31  max 0.00915793
+Iteration 60 : errW = 5.15836e-06 , errMu = 55865.7
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63271e-31  max 0.00915287
+Iteration 61 : errW = 4.63373e-06 , errMu = 45492.1
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63262e-31  max 0.00914832
+Iteration 62 : errW = 4.16275e-06 , errMu = 37073.4
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63253e-31  max 0.00914424
+Iteration 63 : errW = 3.7399e-06 , errMu = 30240.6
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63245e-31  max 0.00914057
+Iteration 64 : errW = 3.36019e-06 , errMu = 24693.6
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63238e-31  max 0.00913727
+Iteration 65 : errW = 3.01921e-06 , errMu = 20188.6
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63232e-31  max 0.00913431
+Iteration 66 : errW = 2.71297e-06 , errMu = 16528
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63227e-31  max 0.00913165
+Iteration 67 : errW = 2.4379e-06 , errMu = 13551.5
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63222e-31  max 0.00912925
+Iteration 68 : errW = 2.19082e-06 , errMu = 11129.3
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63218e-31  max 0.0091271
+Iteration 69 : errW = 1.96886e-06 , errMu = 9156.42
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63214e-31  max 0.00912517
+Iteration 70 : errW = 1.76945e-06 , errMu = 7547.9
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63211e-31  max 0.00912343
+Iteration 71 : errW = 1.5903e-06 , errMu = 6234.77
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63208e-31  max 0.00912187
+Iteration 72 : errW = 1.42933e-06 , errMu = 5161.47
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63205e-31  max 0.00912047
+Iteration 73 : errW = 1.28469e-06 , errMu = 4282.9
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63202e-31  max 0.0091192
+Iteration 74 : errW = 1.15472e-06 , errMu = 3562.58
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.632e-31  max 0.00911807
+Iteration 75 : errW = 1.03793e-06 , errMu = 2971.05
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63198e-31  max 0.00911705
+Iteration 76 : errW = 9.3297e-07 , errMu = 2484.36
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63197e-31  max 0.00911614
+Iteration 77 : errW = 8.38646e-07 , errMu = 2083.14
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63195e-31  max 0.00911531
+Iteration 78 : errW = 7.53874e-07 , errMu = 1751.6
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63194e-31  max 0.00911457
+Iteration 79 : errW = 6.77686e-07 , errMu = 1477.09
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63193e-31  max 0.00911391
+Iteration 80 : errW = 6.09209e-07 , errMu = 1249.22
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63192e-31  max 0.00911331
+Iteration 81 : errW = 5.47662e-07 , errMu = 1059.57
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63191e-31  max 0.00911277
+Iteration 82 : errW = 4.92342e-07 , errMu = 901.329
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.6319e-31  max 0.00911228
+Iteration 83 : errW = 4.42617e-07 , errMu = 768.948
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63189e-31  max 0.00911185
+Iteration 84 : errW = 3.97921e-07 , errMu = 657.826
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63188e-31  max 0.00911146
+Iteration 85 : errW = 3.57743e-07 , errMu = 564.373
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63188e-31  max 0.00911111
+Iteration 86 : errW = 3.21627e-07 , errMu = 485.449
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63187e-31  max 0.00911079
+Iteration 87 : errW = 2.89162e-07 , errMu = 418.679
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63187e-31  max 0.00911051
+Iteration 88 : errW = 2.59977e-07 , errMu = 361.944
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63186e-31  max 0.00911025
+Iteration 89 : errW = 2.33741e-07 , errMu = 313.645
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63186e-31  max 0.00911002
+Iteration 90 : errW = 2.10155e-07 , errMu = 272.383
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63186e-31  max 0.00910982
+Iteration 91 : errW = 1.88952e-07 , errMu = 237.061
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63185e-31  max 0.00910963
+Iteration 92 : errW = 1.69889e-07 , errMu = 206.732
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63185e-31  max 0.00910946
+Iteration 93 : errW = 1.52752e-07 , errMu = 180.616
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63185e-31  max 0.00910931
+Iteration 94 : errW = 1.37345e-07 , errMu = 158.088
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63185e-31  max 0.00910918
+Iteration 95 : errW = 1.23494e-07 , errMu = 138.527
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63185e-31  max 0.00910906
+Iteration 96 : errW = 1.1104e-07 , errMu = 121.598
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910895
+Iteration 97 : errW = 9.98439e-08 , errMu = 106.903
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910885
+Iteration 98 : errW = 8.97774e-08 , errMu = 94.0629
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910876
+Iteration 99 : errW = 8.07265e-08 , errMu = 82.9151
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910868
+Iteration 100 : errW = 7.25888e-08 , errMu = 73.1265
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910861
+Iteration 101 : errW = 6.52722e-08 , errMu = 64.5652
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910855
+Iteration 102 : errW = 5.86936e-08 , errMu = 57.0702
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910849
+Iteration 103 : errW = 5.27785e-08 , errMu = 50.4348
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910844
+Iteration 104 : errW = 4.74599e-08 , errMu = 44.6465
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910839
+Iteration 105 : errW = 4.26778e-08 , errMu = 39.5314
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910835
+Iteration 106 : errW = 3.83778e-08 , errMu = 35.0312
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63184e-31  max 0.00910831
+Iteration 107 : errW = 3.45115e-08 , errMu = 31.0682
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910828
+Iteration 108 : errW = 3.10347e-08 , errMu = 27.5265
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910824
+Iteration 109 : errW = 2.79086e-08 , errMu = 24.4034
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910822
+Iteration 110 : errW = 2.50975e-08 , errMu = 21.6768
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910819
+Iteration 111 : errW = 2.25698e-08 , errMu = 19.2499
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910817
+Iteration 112 : errW = 2.02969e-08 , errMu = 17.1005
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910815
+Iteration 113 : errW = 1.8253e-08 , errMu = 15.1997
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910813
+Iteration 114 : errW = 1.64151e-08 , errMu = 13.504
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910812
+Iteration 115 : errW = 1.47622e-08 , errMu = 12.0258
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.0091081
+Iteration 116 : errW = 1.32761e-08 , errMu = 10.6616
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910809
+Iteration 117 : errW = 1.19396e-08 , errMu = 9.51439
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910808
+Iteration 118 : errW = 1.07378e-08 , errMu = 8.46024
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910807
+Iteration 119 : errW = 9.65684e-09 , errMu = 7.5469
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910806
+Iteration 120 : errW = 8.68497e-09 , errMu = 6.68778
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910805
+Iteration 121 : errW = 7.81075e-09 , errMu = 5.97447
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910804
+Iteration 122 : errW = 7.0247e-09 , errMu = 5.30748
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910803
+Iteration 123 : errW = 6.31777e-09 , errMu = 4.71826
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910803
+Iteration 124 : errW = 5.68208e-09 , errMu = 4.19279
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910802
+Iteration 125 : errW = 5.11031e-09 , errMu = 3.73833
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910802
+Iteration 126 : errW = 4.59614e-09 , errMu = 3.32531
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910801
+Iteration 127 : errW = 4.13382e-09 , errMu = 2.97944
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910801
+Iteration 128 : errW = 3.71795e-09 , errMu = 2.66128
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.009108
+Iteration 129 : errW = 3.34387e-09 , errMu = 2.3744
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.009108
+Iteration 130 : errW = 3.00745e-09 , errMu = 2.12981
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.009108
+Iteration 131 : errW = 2.70497e-09 , errMu = 1.871
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.009108
+Iteration 132 : errW = 2.4329e-09 , errMu = 1.65455
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910799
+Iteration 133 : errW = 2.18839e-09 , errMu = 1.47143
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910799
+Iteration 134 : errW = 1.96816e-09 , errMu = 1.34032
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910799
+Iteration 135 : errW = 1.77032e-09 , errMu = 1.18265
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910799
+Iteration 136 : errW = 1.5923e-09 , errMu = 1.06281
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910799
+Iteration 137 : errW = 1.43212e-09 , errMu = 0.934471
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 138 : errW = 1.28817e-09 , errMu = 0.820225
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 139 : errW = 1.15867e-09 , errMu = 0.748572
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 140 : errW = 1.04217e-09 , errMu = 0.668666
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 141 : errW = 9.3748e-10 , errMu = 0.595334
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 142 : errW = 8.43201e-10 , errMu = 0.546569
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 143 : errW = 7.58579e-10 , errMu = 0.48781
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 144 : errW = 6.82327e-10 , errMu = 0.434739
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 145 : errW = 6.13685e-10 , errMu = 0.379806
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 146 : errW = 5.5192e-10 , errMu = 0.344072
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 147 : errW = 4.96477e-10 , errMu = 0.310952
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 148 : errW = 4.46602e-10 , errMu = 0.262798
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 149 : errW = 4.01729e-10 , errMu = 0.242016
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 150 : errW = 3.61317e-10 , errMu = 0.229046
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910798
+Iteration 151 : errW = 3.25114e-10 , errMu = 0.209247
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910797
+Iteration 152 : errW = 2.92506e-10 , errMu = 0.172559
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910797
+Iteration 153 : errW = 2.63076e-10 , errMu = 0.164514
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910797
+Iteration 154 : errW = 2.36641e-10 , errMu = 0.151269
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910797
+Iteration 155 : errW = 2.12832e-10 , errMu = 0.126819
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910797
+Iteration 156 : errW = 1.91434e-10 , errMu = 0.112242
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 8.63183e-31  max 0.00910797
+Iteration 157 : errW = 1.72237e-10 , errMu = 0.0951044
+  SkyLineMatrix: size pL/pU: 227 2744 2744 moy=12.0881
+  -- Solve : 
+          min 1.12399e-29  max 100
+CPU time = 0.625
+times: compile 0.007s, execution 0.63s,  mpirank:0
+ ######## unfreed pointers   267129 Nb pointer,   0Bytes  ,  mpirank 0, memory leak =0
+ CodeAlloc : nb ptr  4358,  size :553864 mpirank: 0
+Ok: Normal End

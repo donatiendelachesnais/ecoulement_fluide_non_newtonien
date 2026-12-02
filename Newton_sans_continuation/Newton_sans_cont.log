@@ -1,0 +1,89 @@
+n = 1
+Newton iteration 1 : errH = 1 , n = 1
+Newton iteration 2 : errH = 3.6548e-16 , n = 1
+n = 0.9
+Newton iteration 1 : errH = 1 , n = 0.9
+Newton iteration 2 : errH = 0.823621 , n = 0.9
+Newton iteration 3 : errH = 0.0923539 , n = 0.9
+Newton iteration 4 : errH = 0.000457888 , n = 0.9
+Newton iteration 5 : errH = 1.05252e-08 , n = 0.9
+n = 0.8
+Newton iteration 1 : errH = 1 , n = 0.8
+Newton iteration 2 : errH = 0.956835 , n = 0.8
+Newton iteration 3 : errH = 0.392495 , n = 0.8
+Newton iteration 4 : errH = 0.0221345 , n = 0.8
+Newton iteration 5 : errH = 5.0015e-05 , n = 0.8
+Newton iteration 6 : errH = 2.52654e-10 , n = 0.8
+n = 0.7
+Newton iteration 1 : errH = 1 , n = 0.7
+Newton iteration 2 : errH = 0.984904 , n = 0.7
+Newton iteration 3 : errH = 0.679351 , n = 0.7
+Newton iteration 4 : errH = 0.146496 , n = 0.7
+Newton iteration 5 : errH = 0.00368247 , n = 0.7
+Newton iteration 6 : errH = 2.05641e-06 , n = 0.7
+Newton iteration 7 : errH = 6.50807e-13 , n = 0.7
+n = 0.6
+Newton iteration 1 : errH = 1 , n = 0.6
+Newton iteration 2 : errH = 0.9925 , n = 0.6
+Newton iteration 3 : errH = 0.845609 , n = 0.6
+Newton iteration 4 : errH = 0.398818 , n = 0.6
+Newton iteration 5 : errH = 0.0480339 , n = 0.6
+Newton iteration 6 : errH = 0.000485784 , n = 0.6
+Newton iteration 7 : errH = 4.81635e-08 , n = 0.6
+n = 0.5
+Newton iteration 1 : errH = 1 , n = 0.5
+Newton iteration 2 : errH = 0.99475 , n = 0.5
+Newton iteration 3 : errH = 0.922983 , n = 0.5
+Newton iteration 4 : errH = 0.653716 , n = 0.5
+Newton iteration 5 : errH = 0.224032 , n = 0.5
+Newton iteration 6 : errH = 0.0159332 , n = 0.5
+Newton iteration 7 : errH = 6.54436e-05 , n = 0.5
+Newton iteration 8 : errH = 1.11987e-09 , n = 0.5
+n = 0.4
+Newton iteration 1 : errH = 1 , n = 0.4
+Newton iteration 2 : errH = 0.99488 , n = 0.4
+Newton iteration 3 : errH = 0.955929 , n = 0.4
+Newton iteration 4 : errH = 0.817112 , n = 0.4
+Newton iteration 5 : errH = 0.508928 , n = 0.4
+Newton iteration 6 : errH = 0.139216 , n = 0.4
+Newton iteration 7 : errH = 0.00684357 , n = 0.4
+Newton iteration 8 : errH = 1.46062e-05 , n = 0.4
+Newton iteration 9 : errH = 6.97439e-11 , n = 0.4
+n = 0.3
+Newton iteration 1 : errH = 1 , n = 0.3
+Newton iteration 2 : errH = 0.993177 , n = 0.3
+Newton iteration 3 : errH = 0.96848 , n = 0.3
+Newton iteration 4 : errH = 0.898358 , n = 0.3
+Newton iteration 5 : errH = 0.738103 , n = 0.3
+Newton iteration 6 : errH = 0.440757 , n = 0.3
+Newton iteration 7 : errH = 0.115124 , n = 0.3
+Newton iteration 8 : errH = 0.00541175 , n = 0.3
+Newton iteration 9 : errH = 1.09131e-05 , n = 0.3
+Newton iteration 10 : errH = 4.78901e-11 , n = 0.3
+n = 0.2
+Newton iteration 1 : errH = 1 , n = 0.2
+Newton iteration 2 : errH = 0.98793 , n = 0.2
+Newton iteration 3 : errH = 0.969907 , n = 0.2
+Newton iteration 4 : errH = 0.932163 , n = 0.2
+Newton iteration 5 : errH = 0.857608 , n = 0.2
+Newton iteration 6 : errH = 0.713764 , n = 0.2
+Newton iteration 7 : errH = 0.458306 , n = 0.2
+Newton iteration 8 : errH = 0.148777 , n = 0.2
+Newton iteration 9 : errH = 0.0109881 , n = 0.2
+Newton iteration 10 : errH = 5.31078e-05 , n = 0.2
+Newton iteration 11 : errH = 1.37928e-09 , n = 0.2
+n = 0.1
+Newton iteration 1 : errH = 1 , n = 0.1
+Newton iteration 2 : errH = 0.965138 , n = 0.1
+Newton iteration 3 : errH = 0.96249 , n = 0.1
+Newton iteration 4 : errH = 0.941526 , n = 0.1
+Newton iteration 5 : errH = 0.907687 , n = 0.1
+Newton iteration 6 : errH = 0.851153 , n = 0.1
+Newton iteration 7 : errH = 0.752376 , n = 0.1
+Newton iteration 8 : errH = 0.576817 , n = 0.1
+Newton iteration 9 : errH = 0.303967 , n = 0.1
+Newton iteration 10 : errH = 0.0635106 , n = 0.1
+Newton iteration 11 : errH = 0.00212777 , n = 0.1
+Newton iteration 12 : errH = 2.49403e-06 , n = 0.1
+Newton iteration 13 : errH = 4.59621e-12 , n = 0.1
+CPU time = 0.44

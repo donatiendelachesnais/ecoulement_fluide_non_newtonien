@@ -347,3 +347,19 @@ $$
 Il résout la formulation faible déjà donnée plus haut, avec $T=0$ sur $C_1$, $T=100$ sur $D$ et `fluxC2` nul sur $C_2$. Le champ `mu` est initialisé à $\mu_T$ et n'est pas recalculé après la résolution de $w$; cela correspond à la loi utilisée ici puisque $n=1$. Si $n$ est modifié, il faudra recalculer `mu` à partir de $w$ pour représenter la viscosité non linéaire dans $f$.
 
 Enfin, si `fluxC2` désigne le flux normal sortant $\partial T/\partial n$, la formulation faible usuelle comporte $-\int_{C_2}\mathrm{fluxC2}\,v\,ds$. Le code assemble le terme avec un signe $+$; cela n'affecte pas le calcul présent car `fluxC2=0`.
+
+
+Dans le code, la loi de viscosité est régularisée pour éviter une singularité lorsque $\nabla w=0$. En posant $s=|\nabla w|^2$ et $q_\epsilon=\sqrt{s+\epsilon^2}$, elle devient
+$$
+\mu_\epsilon(s)=\mu_T q_\epsilon^{\,n-1}
+=\mu_T(s+\epsilon^2)^{(n-1)/2}.
+$$
+Sa dérivée par rapport à $s$ est
+$$
+\begin{aligned}
+\mu_\epsilon'(s)
+&=\frac{d}{ds}\left[\mu_T(s+\epsilon^2)^{(n-1)/2}\right]\\
+&=\frac{\mu_T(n-1)}{2}(s+\epsilon^2)^{(n-3)/2}\\
+&=\frac{\mu_T(n-1)}{2}q_\epsilon^{\,n-3}.
+\end{aligned}
+$$

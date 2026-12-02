@@ -1,0 +1,10 @@
+method,stage,n,alpha,iteration,errH,errW,errT,errMu
+FixedPoint,0,0.9,,1,,1.53416,,1.29102
+FixedPoint,0,0.9,,2,,1.23072,,5.99765
+FixedPoint,0,0.9,,3,,0.229437,,0.267612
+FixedPoint,0,0.9,,4,,0.0246551,,0.0249645
+FixedPoint,0,0.9,,5,,0.00248442,,0.00248266
+FixedPoint,0,0.9,,6,,0.000248711,,0.000248333
+FixedPoint,0,0.9,,7,,2.48797e-05,,2.48497e-05
+FixedPoint,0,0.9,,8,,2.48854e-06,,2.48646e-06
+FixedPoint,0,0.9,,9,,2.48901e-07,,2.48774e-07
