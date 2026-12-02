@@ -45,7 +45,7 @@ int movieFrame = 0;
 
 for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
     alpha = 0.001 * pasalpha;
-    for (int stage = 0; stage <= 5; stage++) {
+    for (int stage = 0; stage <= 5.0; stage++) {
         real pas = (1.0 - ntarget) / 5.0;
         real n = 1.0 - pas * stage;
         
@@ -81,7 +81,6 @@ for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
                 << " , errMu = " << errMu << endl
                 << " , alpha = " << alpha << endl
                 << " , n = " << n << endl;
-
 
             w = wNext;
             T = TNext;

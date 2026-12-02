@@ -16,13 +16,19 @@ NUMBER = r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|[+-]?(?:nan|inf(?:inity
 CONTINUATION_PATTERN = re.compile(
     rf"Continuation\s*:\s*n\s*=\s*({NUMBER})", re.IGNORECASE
 )
-NEWTON_ITERATION_PATTERN = re.compile(
-    rf"Newton iteration\s+(\d+)\s*:\s*\|\|h\|\|\s*=\s*({NUMBER})",
+ITERATION_PATTERN = re.compile(
+    r"^\s*(Newton\s+iteration|Iteration)\s+(\d+)\s*:\s*(.*)$",
     re.IGNORECASE,
 )
-FIXED_POINT_ITERATION_PATTERN = re.compile(
-    rf"Iteration\s+(\d+)\s*:\s*errW\s*=\s*({NUMBER})"
-    rf"\s*,\s*errMu\s*=\s*({NUMBER})",
+METRIC_PATTERN = re.compile(
+    rf"(?P<name>errH|errW|errT|errMu|n|alpha)\s*=\s*(?P<value>{NUMBER})",
+    re.IGNORECASE,
+)
+OLD_NEWTON_METRIC_PATTERN = re.compile(
+    rf"\|\|h\|\|\s*=\s*(?P<value>{NUMBER})", re.IGNORECASE
+)
+METADATA_LINE_PATTERN = re.compile(
+    rf"^\s*,?\s*(?P<name>n|alpha)\s*=\s*(?P<value>{NUMBER})\s*$",
     re.IGNORECASE,
 )
 
@@ -58,44 +64,74 @@ def find_freefem(executable: str | None) -> str:
 
 def parse_iteration_log(output: str) -> list[dict[str, int | float | str]]:
     rows: list[dict[str, int | float | str]] = []
-    stage: int | str = ""
+    stage = -1
     current_n: float | str = ""
+    previous_n: float | None = None
+    lines = output.splitlines()
 
-    for line in output.splitlines():
+    for line in lines:
         continuation = CONTINUATION_PATTERN.search(line)
         if continuation:
-            stage = 0 if stage == "" else int(stage) + 1
-            current_n = float(continuation.group(1))
+            n_value = float(continuation.group(1))
+            current_n = n_value
+            stage = 0 if previous_n is None or n_value >= previous_n else stage + 1
+            previous_n = n_value
             continue
 
-        newton_iteration = NEWTON_ITERATION_PATTERN.search(line)
-        if newton_iteration:
-            rows.append(
-                {
-                    "method": "Newton",
-                    "stage": stage,
-                    "n": current_n,
-                    "iteration": int(newton_iteration.group(1)),
-                    "errH": float(newton_iteration.group(2)),
-                    "errW": "",
-                    "errMu": "",
-                }
-            )
+        iteration = ITERATION_PATTERN.match(line)
+        if not iteration:
+            metadata = METADATA_LINE_PATTERN.match(line)
+            if metadata and rows:
+                name = metadata.group("name").lower()
+                value = float(metadata.group("value"))
+                if name == "n":
+                    stage = (
+                        0
+                        if previous_n is None or value >= previous_n
+                        else stage + 1
+                    )
+                    current_n = value
+                    previous_n = value
+                    rows[-1]["n"] = value
+                    rows[-1]["stage"] = stage
+                else:
+                    rows[-1]["alpha"] = value
             continue
 
-        fixed_point_iteration = FIXED_POINT_ITERATION_PATTERN.search(line)
-        if fixed_point_iteration:
-            rows.append(
-                {
-                    "method": "FixedPoint",
-                    "stage": stage,
-                    "n": current_n,
-                    "iteration": int(fixed_point_iteration.group(1)),
-                    "errH": "",
-                    "errW": float(fixed_point_iteration.group(2)),
-                    "errMu": float(fixed_point_iteration.group(3)),
-                }
-            )
+        metrics = {
+            match.group("name").lower(): float(match.group("value"))
+            for match in METRIC_PATTERN.finditer(iteration.group(3))
+        }
+        old_newton = OLD_NEWTON_METRIC_PATTERN.search(iteration.group(3))
+        if old_newton:
+            metrics["errh"] = float(old_newton.group("value"))
+
+        if "n" in metrics:
+            n_value = metrics["n"]
+            stage = 0 if previous_n is None or n_value >= previous_n else stage + 1
+            current_n = n_value
+            previous_n = n_value
+
+        method = (
+            "Newton"
+            if "errh" in metrics
+            else "CoupledFixedPoint"
+            if "errt" in metrics
+            else "FixedPoint"
+        )
+        rows.append(
+            {
+                "method": method,
+                "stage": stage,
+                "n": metrics.get("n", current_n),
+                "alpha": metrics.get("alpha", ""),
+                "iteration": int(iteration.group(2)),
+                "errH": metrics.get("errh", ""),
+                "errW": metrics.get("errw", ""),
+                "errT": metrics.get("errt", ""),
+                "errMu": metrics.get("errmu", ""),
+            }
+        )
 
     return rows
 
@@ -141,7 +177,7 @@ def main() -> int:
         if args.csv
         else edp_path.with_name("iteration_history.csv")
     )
-    command = [executable, "-nw", edp_path.name]
+    command = [executable, "-nw", "-v", "0", edp_path.name]
     result = subprocess.run(
         command,
         cwd=edp_path.parent,
@@ -166,9 +202,11 @@ def main() -> int:
                     "method",
                     "stage",
                     "n",
+                    "alpha",
                     "iteration",
                     "errH",
                     "errW",
+                    "errT",
                     "errMu",
                 ),
             )
@@ -193,7 +231,7 @@ def main() -> int:
     if not rows:
         sys.stderr.write(result.stdout)
         print(
-            "No Newton iteration records were found in the FreeFem++ output.",
+            "No recognized iteration records were found in the FreeFem++ output.",
             file=sys.stderr,
         )
         return 1

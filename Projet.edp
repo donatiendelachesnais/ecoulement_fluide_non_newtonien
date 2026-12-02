@@ -17,7 +17,8 @@ real muT = 50;
 real ntarget = 0.7;
 real epsilon = 1e-8;
 real tolerance = 1e-6;
-int maxIterations = 100;
+real toleranceMu = 1e-1;
+int maxIterations = 1000;
 
 // Initialisation
 w = 0;
@@ -30,6 +31,7 @@ real cpu = clock();
 for (int stage = 0; stage <= 5; stage++) {
     real pas = (1.0 - ntarget) / 5.0;
     real n = 1.0 - 0.18 * stage;
+    // real n = ntarget;
     cout << "Continuation : n = " << n << endl;
 
     for (int k = 0; k < maxIterations; k++) {
@@ -57,10 +59,10 @@ for (int stage = 0; stage <= 5; stage++) {
              << " : errW = " << errW
              << " , errMu = " << errMu << endl;
 
-        mu = 0.5 *mu + 0.5*muNext; // relaxation
+        mu = muNext; 
         w = wNext;
 
-        if (errW < tolerance && errMu < tolerance)
+        if (errW < tolerance && errMu < toleranceMu)
             break;
     }
 }
