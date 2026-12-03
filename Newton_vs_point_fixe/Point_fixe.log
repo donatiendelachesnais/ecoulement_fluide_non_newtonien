@@ -1,7 +1,10 @@
-0.0366506/0 : d d d
-  current line = 45
-Exec error :  Div by 0
-   -- number :1
-Exec error :  Div by 0
-   -- number :1
- err code 8 ,  mpirank 0
+Iteration 1 : errW = 1 , errMu = 5.30957 , n = 0.9
+Iteration 2 : errW = 0.806083 , errMu = 0.795211 , n = 0.9
+Iteration 3 : errW = 0.150966 , errMu = 0.148245 , n = 0.9
+Iteration 4 : errW = 0.0162122 , errMu = 0.0159861 , n = 0.9
+Iteration 5 : errW = 0.00163206 , errMu = 0.00161331 , n = 0.9
+Iteration 6 : errW = 0.000163258 , errMu = 0.000161633 , n = 0.9
+Iteration 7 : errW = 1.63222e-05 , errMu = 1.61787e-05 , n = 0.9
+Iteration 8 : errW = 1.63187e-06 , errMu = 1.61909e-06 , n = 0.9
+Iteration 9 : errW = 1.63161e-07 , errMu = 1.62012e-07 , n = 0.9
+CPU time = 0.048

@@ -9,7 +9,7 @@ mesh Th = buildmesh(C1(25) + C2(25) + D(-30));
 // The finite element space defined over Th is called here Vh
 fespace Vh(Th, P1);
 Vh w, wNext, T, v;
-Vh mu, muNext;
+Vh mu;
 
 // Parameters for the fixed-point method
 func beta = 200;
@@ -28,7 +28,7 @@ Vh h, phi ;
 
 
 for (int stage = 0; stage <= 9; stage++) {
-    n = 0.1 - 0.01 * stage;
+    n = 1 - 0.1 * stage;
     cout << "stage = " << stage
          << " , n = " << n << endl;
 
@@ -65,6 +65,9 @@ for (int stage = 0; stage <= 9; stage++) {
       cout << "Newton iteration " << k+1
            << " : errH = " << errH
            <<" , n = " << n << endl;
+
+      T = TNext;
+      
       if (errH < newtonTolerance)
           break;
   }

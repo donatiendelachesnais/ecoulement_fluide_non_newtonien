@@ -14,7 +14,7 @@ Vh mu, muNext;
 // Parameters for the fixed-point method
 func beta = 200;
 real mu0 = 50;
-real ntarget = 0.7;
+real n = 0.1;
 real epsilon = 1e-8;
 real tolerance = 1e-6;
 int maxIterations = 100;
@@ -37,16 +37,8 @@ func fluxC2 = 0.;
 T = 0;
 
 for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
-    alpha = 0.001 * pasalpha;
-
-    cout << "alpha = " << alpha << endl;
+    alpha = 0.003 * pasalpha;
     
-    for (int stage = 0; stage <= 5.0; stage++) {
-        real pas = (1.0 - ntarget) / 5.0;
-        real n = 1.0 - pas * stage;
-        cout << "stage = " << stage
-             << " , n = " << n << endl;
-
         // Initialisation
         w = 0;
         mu = mu0;
@@ -88,13 +80,13 @@ for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
                 << " , n = " << n << endl;
 
             w = wNext;
-            T = TNext;
             mu = muNext;
+            T = TNext;
 
             if (errW < tolerance && errT < tolerance && errMu < tolerance)
                 break;
-        }
-    }
+            }
+    
     // Plot the result
     plot(T, value=true, fill=true, wait=true, cmm="Temperature distribution"+
         " for alpha = " + alpha);

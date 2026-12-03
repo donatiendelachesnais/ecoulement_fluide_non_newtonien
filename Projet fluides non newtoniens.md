@@ -330,7 +330,86 @@ fonctions tests nulles sur la partie de Dirichlet.
 
 ## Problème couplé
 
-On calcule les suites $w_l$ et $T_l$.
+Le problème couple le champ de vitesse scalaire $w$ et la température $T$ :
+$$
+-\nabla\cdot(\mu(T,\nabla w)\nabla w)=\beta,
+\qquad
+-k\Delta T=\mu(T,\nabla w)|\nabla w|^2,
+$$
+avec
+$$
+\mu(T,\nabla w)=\mu_0\exp[-\alpha(T-T_0)]|\nabla w|^{n-1}.
+$$
+Pour éviter la singularité en $\nabla w=0$, les fichiers `.edp`
+remplacent $|\nabla w|$ par
+$$
+q_\epsilon=\sqrt{|\nabla w|^2+\epsilon^2},
+\qquad
+\mu(T,\nabla w)=\mu_0\exp[-\alpha(T-T_0)]q_\epsilon^{\,n-1}.
+$$
+
+### Dérivée de la viscosité et linéarisation de Newton
+
+Dans une étape de Newton, on fixe la température courante $T^k$ et on pose
+$A_k=\mu_0\exp[-\alpha(T^k-T_0)]$. En notant
+$s=|\nabla w|^2$ et $q_\epsilon=(s+\epsilon^2)^{1/2}$, la viscosité est
+$$
+\mu(s,T^k)=A_k(s+\epsilon^2)^{(n-1)/2}.
+$$
+Sa dérivée par rapport à $s$ vaut
+$$
+\begin{aligned}
+\frac{\partial\mu}{\partial s}(s,T^k)
+&=\frac{A_k(n-1)}{2}(s+\epsilon^2)^{(n-3)/2}\\
+&=\frac{\mu(s,T^k)(n-1)}{2(s+\epsilon^2)}
+=\frac{\mu(s,T^k)(n-1)}{2q_\epsilon^2}.
+\end{aligned}
+$$
+La dérivée par rapport à la température est également
+$$
+\frac{\partial\mu}{\partial T}=-\alpha\mu.
+$$
+Ainsi, pour des variations simultanées $\tau$ de la température et $h$ de
+$w$, la variation de viscosité serait
+$$
+D\mu(T,w)[\tau,h]
+=-\alpha\mu\,\tau
++\frac{\mu(n-1)}{q_\epsilon^2}\nabla w\cdot\nabla h.
+$$
+Dans les fichiers `.edp`, la température est toutefois figée pendant
+l'étape de Newton en $w$; seul le second terme intervient dans son
+Jacobien. Pour
+$F(w)=\mu(T^k,\nabla w)\nabla w$, la dérivée directionnelle dans la
+direction $h$ est donc
+$$
+DF(w^k)[h]
+=\mu_k\nabla h
++\frac{\mu_k(n-1)}{q_k^2}
+(\nabla w^k\cdot\nabla h)\nabla w^k,
+$$
+où $q_k=\sqrt{|\nabla w^k|^2+\epsilon^2}$ et
+$\mu_k=\mu(T^k,\nabla w^k)$. Le problème faible de Newton est
+$$
+\begin{aligned}
+&\int_\Omega \mu_k\nabla h\cdot\nabla\varphi
++\int_\Omega\frac{\mu_k(n-1)}{q_k^2}
+(\nabla w^k\cdot\nabla h)(\nabla w^k\cdot\nabla\varphi)\\
+&=\beta\int_\Omega\varphi
+-\int_\Omega\mu_k\nabla w^k\cdot\nabla\varphi,
+\qquad \forall\varphi\in H_0^1(\Omega).
+\end{aligned}
+$$
+Après $w^{k+1}=w^k+h$, la viscosité est réévaluée avec $w^{k+1}$ et $T^k$,
+puis la température est mise à jour en résolvant
+$$
+\int_\Omega\nabla T^{k+1}\cdot\nabla v
+-\int_\Omega\frac{\mu(T^k,\nabla w^{k+1})}{k}
+|\nabla w^{k+1}|^2v
+-\int_{C_2}\mathrm{flux}_{C_2}v=0.
+$$
+Les conditions imposées sont $T^{k+1}=0$ sur $C_1$,
+$T^{k+1}=100$ sur $D$ et $\mathrm{flux}_{C_2}=0$ sur $C_2$.
+La température mise à jour est ensuite utilisée dans l'étape de Newton suivante. La méthode est ainsi une itération par blocs : la dérivée de $\mu$ par rapport à $T$ n'intervient pas dans le Jacobien de Newton en $w$, car $T$ est maintenue fixe pendant cette étape.
 
 ## Paramètres et autres formules de `methode_newton.edp`
 

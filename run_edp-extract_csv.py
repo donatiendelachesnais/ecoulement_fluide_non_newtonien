@@ -31,6 +31,10 @@ METADATA_LINE_PATTERN = re.compile(
     rf"^\s*,?\s*(?P<name>n|alpha)\s*=\s*(?P<value>{NUMBER})\s*$",
     re.IGNORECASE,
 )
+LU_PIVOT_ERROR_PATTERN = re.compile(
+    r"MATERROR\s+3\s*:\s*LU\s+SkyLine\s+pivot", re.IGNORECASE
+)
+EDP_LINE_PATTERN = re.compile(r"current\s+line\s*=\s*(\d+)", re.IGNORECASE)
 
 
 def find_freefem(executable: str | None) -> str:
@@ -189,12 +193,22 @@ def main() -> int:
         check=False,
     )
 
-    if args.log:
-        log_path = args.log.expanduser().resolve()
-        log_path.write_text(result.stdout, encoding="utf-8")
-
     rows = parse_iteration_log(result.stdout)
-    if rows:
+    handled_pivot_failure = (
+        result.returncode != 0
+        and LU_PIVOT_ERROR_PATTERN.search(result.stdout) is not None
+    )
+    failure_notice = ""
+    if handled_pivot_failure:
+        edp_line = EDP_LINE_PATTERN.search(result.stdout)
+        line_info = f", EDP line {edp_line.group(1)}" if edp_line else ""
+        failure_notice = (
+            "INFO: FreeFem++ stopped on MATERROR 3 "
+            f"(LU SkyLine pivot{line_info}; exit code {result.returncode}). "
+            f"{len(rows)} partial iteration(s) parsed."
+        )
+
+    if rows or handled_pivot_failure:
         with csv_path.open("w", newline="", encoding="utf-8") as csv_file:
             writer = csv.DictWriter(
                 csv_file,
@@ -213,12 +227,26 @@ def main() -> int:
             writer.writeheader()
             writer.writerows(rows)
 
-        print(f"Saved {len(rows)} iteration records to {csv_path}")
+        if rows:
+            print(f"Saved {len(rows)} iteration records to {csv_path}")
+        elif handled_pivot_failure:
+            print(f"Saved an empty iteration CSV to {csv_path}")
+
+    if args.log:
+        log_path = args.log.expanduser().resolve()
+        log_contents = result.stdout
+        if failure_notice:
+            log_contents += f"\n\n{failure_notice}\n"
+        log_path.write_text(log_contents, encoding="utf-8")
 
     if args.log:
         print(f"Saved console output to {args.log.expanduser().resolve()}")
 
     if result.returncode != 0:
+        if handled_pivot_failure:
+            print(failure_notice)
+            return 0
+
         tail = "\n".join(result.stdout.splitlines()[-20:])
         if tail:
             sys.stderr.write(f"\n{tail}\n")

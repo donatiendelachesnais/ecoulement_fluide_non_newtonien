@@ -24,7 +24,7 @@ real cpu = clock();
 
 
 for (int stage = 0; stage <= 9; stage++) {
-    n = 0.1 - 0.01 * stage;
+    n = 1 - 0.1 * stage;
     cout << "stage = " << stage
          << " , n = " << n << endl;
 
@@ -49,7 +49,7 @@ for (int stage = 0; stage <= 9; stage++) {
 
         // Compute relative errors for w and mu
         real normerrW = sqrt(int2d(Th)((wNext-w)*(wNext-w)));
-        real normW = sqrt(int2d(Th)(w*w));
+        real normW = sqrt(int2d(Th)(wNext*wNext));
         real errW = normerrW / max(normW, 1e-14);
         real normerrMu = sqrt(int2d(Th)((muNext-mu)*(muNext-mu)));
         real errMu = normerrMu / sqrt(int2d(Th)(mu*mu));

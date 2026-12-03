@@ -1,0 +1,106 @@
+// Define mesh boundary
+border C1(t=0, pi){x=cos(t); y=sin(t);}
+border C2(t=pi, 2*pi){x=cos(t); y=sin(t);}
+border D(t=0, 2*pi){x=0.5*cos(t)+0.3; y=0.5*sin(t);}
+
+// Construit un maillage triangulaire entre les deux cercles :
+mesh Th = buildmesh(C1(25) + C2(25) + D(-30));
+
+// The finite element space defined over Th is called here Vh
+fespace Vh(Th, P1);
+Vh w, T, v;
+Vh muNext;
+
+// Parameters for the fixed-point method
+func beta = 200;
+real mu0 = 50;
+real n = 0.6;
+real epsilon = 1e-8;
+real newtonTolerance = 1e-6;
+int newtonMaxIterations = 100;
+real alpha;
+real T0 = 0.;
+
+Vh h, phi ;
+
+// Initialisation
+w = 0;
+
+real cpu = clock();
+
+// Alternating fixed-point sequences: (w^k, T^k) -> (w^(k+1), T^(k+1)).
+Vh TNext;
+real k = 1.0;
+func fluxC2 = 0.;
+T = 0;
+
+for (int pasalpha = 0; pasalpha <= 20; pasalpha++) {
+    alpha = 0.001 * pasalpha;
+
+
+        for (int iter = 0; iter < newtonMaxIterations; iter++) {
+            muNext = mu0 * exp(-alpha*(T-T0)) * pow(
+                    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                );
+            solve Newton(h, phi, solver=LU)
+            = int2d(Th)(
+                  muNext * (dx(h)*dx(phi) + dy(h)*dy(phi))
+                  + muNext * (n-1)
+                    / (dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon)
+                    * (dx(w)*dx(h) + dy(w)*dy(h))
+                    * (dx(w)*dx(phi) + dy(w)*dy(phi))
+              )
+              - int2d(Th)(
+                  - muNext
+                    * (dx(w)*dx(phi) + dy(w)*dy(phi))
+                  + beta*phi
+              )
+              + on(C1, h=0)
+              + on(C2, h=0)
+              + on(D, h=0);
+
+            // Mise à jour de la solution
+            w = w + h;
+
+            muNext = mu0 * exp(-alpha*(T-T0)) * pow(
+                    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                );
+
+            // Solve the linear temperature problem using the updated velocity field.
+            solve Temperature(TNext, v, solver=LU)
+                = int2d(Th)(dx(TNext)*dx(v) + dy(TNext)*dy(v))
+                - int2d(Th)(
+                    ((dx(w)*dx(w) + dy(w)*dy(w))*muNext/k)*v
+                )
+                - int1d(Th, C2)(fluxC2*v)
+                + on(C1, TNext=0)
+                + on(D, TNext=100);
+
+            // Calcul de l'erreur relative de la correction h
+            real normH = sqrt(int2d(Th)(h*h));
+            real normW = sqrt(int2d(Th)(w*w));
+            real errH = normH / max(normW, 1e-14);
+            real normTNext = sqrt(int2d(Th)(TNext*TNext));
+            real errT = sqrt(int2d(Th)((TNext-T)*(TNext-T))) / max(normTNext, 1e-14);
+            cout << "Newton iteration " << iter+1
+                 << " : errH = " << errH
+                 << " , errT = " << errT
+                 << " , alpha = " << alpha
+                 <<" , n = " << n << endl;
+
+            T = TNext;
+
+            if (errH < newtonTolerance && errT < newtonTolerance)
+                      break;
+              }
+
+    // Plot the result
+    plot(T, value=true, fill=true, wait=true, cmm="Temperature distribution"+
+        " for alpha = " + alpha);
+    plot(w, value=true, fill=true, wait=true, cmm="w distribution"+
+        " for alpha = " + alpha);
+}
+
+
+cout << "CPU time = " << (clock()-cpu) << endl;
+

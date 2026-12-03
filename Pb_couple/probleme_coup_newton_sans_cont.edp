@@ -8,16 +8,16 @@ mesh Th = buildmesh(C1(25) + C2(25) + D(-30));
 
 // The finite element space defined over Th is called here Vh
 fespace Vh(Th, P1);
-Vh w, wNext, T, v;
-Vh mu, muNext;
+Vh w, T, v;
+Vh muNext;
 
 // Parameters for the fixed-point method
 func beta = 200;
 real mu0 = 50;
-real ntarget = 0.7;
+real n = 0.6;
 real epsilon = 1e-8;
 real newtonTolerance = 1e-6;
-int newtonMaxIterations = 50;
+int newtonMaxIterations = 100;
 real alpha = 0.01;
 real T0 = 0.;
 
@@ -25,12 +25,9 @@ Vh h, phi ;
 
 // Initialisation
 w = 0;
-mu = mu0;
 alpha = 0.016;
 
 real cpu = clock();
-// ofstream errorFile("iteration_errors.csv");
-// errorFile << "iteration,errW,errMu" << endl;
 
 // Alternating fixed-point sequences: (w^k, T^k) -> (w^(k+1), T^(k+1)).
 Vh TNext;
@@ -38,20 +35,14 @@ real k = 1.0;
 func fluxC2 = 0.;
 T = 0;
 
-for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
-    alpha = 0.01 * pasalpha;
+for (int pasalpha = 0; pasalpha <= 20; pasalpha++) {
+    alpha = 0.001 * pasalpha;
 
-    cout << "alpha = " << alpha << endl;
-    
-    for (int stage = 0; stage <= 5.0; stage++) {
-        real pas = (1.0 - ntarget) / 5.0;
-        real n = 1.0 - pas * stage;
-        cout << "stage = " << stage
-             << " , n = " << n << endl;
+    // Initialisation pour éviter la continuation
+    w = 0;
+    T = 0;
+    TNext = 0;
 
-        // Initialisation
-        w = 0;
-        mu = mu0;
 
         for (int iter = 0; iter < newtonMaxIterations; iter++) {
             muNext = mu0 * exp(-alpha*(T-T0)) * pow(
@@ -59,16 +50,14 @@ for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
                 );
             solve Newton(h, phi, solver=LU)
             = int2d(Th)(
-                  muNext * pow(sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1)
-                    * (dx(h)*dx(phi) + dy(h)*dy(phi))
+                  muNext * (dx(h)*dx(phi) + dy(h)*dy(phi))
                   + muNext * (n-1)
-                    * pow(sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-3)
+                    / (dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon)
                     * (dx(w)*dx(h) + dy(w)*dy(h))
                     * (dx(w)*dx(phi) + dy(w)*dy(phi))
               )
               - int2d(Th)(
                   - muNext
-                    * pow(sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1)
                     * (dx(w)*dx(phi) + dy(w)*dy(phi))
                   + beta*phi
               )
@@ -79,11 +68,15 @@ for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
             // Mise à jour de la solution
             w = w + h;
 
-            // With w^(k+1) and its frozen viscosity, solve the linear T-problem.
+            muNext = mu0 * exp(-alpha*(T-T0)) * pow(
+                    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                );
+
+            // Solve the linear temperature problem using the updated velocity field.
             solve Temperature(TNext, v, solver=LU)
                 = int2d(Th)(dx(TNext)*dx(v) + dy(TNext)*dy(v))
                 - int2d(Th)(
-                    ((dx(wNext)*dx(wNext) + dy(wNext)*dy(wNext))*muNext/k)*v
+                    ((dx(w)*dx(w) + dy(w)*dy(w))*muNext/k)*v
                 )
                 - int1d(Th, C2)(fluxC2*v)
                 + on(C1, TNext=0)
@@ -93,15 +86,22 @@ for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
             real normH = sqrt(int2d(Th)(h*h));
             real normW = sqrt(int2d(Th)(w*w));
             real errH = normH / max(normW, 1e-14);
+            real normTNext = sqrt(int2d(Th)(TNext*TNext));
+            real errT = sqrt(int2d(Th)((TNext-T)*(TNext-T))) / max(normTNext, 1e-14);
             cout << "Newton iteration " << iter+1
                  << " : errH = " << errH
+                 << " , errT = " << errT
+                 << " , alpha = " << alpha
                  <<" , n = " << n << endl;
-            if (errH < newtonTolerance)
+
+            T = TNext;
+
+            if (errH < newtonTolerance && errT < newtonTolerance)
                       break;
               }
-    }
+
     // Plot the result
-    plot(TNext, value=true, fill=true, wait=true, cmm="Temperature distribution"+
+    plot(T, value=true, fill=true, wait=true, cmm="Temperature distribution"+
         " for alpha = " + alpha);
     plot(w, value=true, fill=true, wait=true, cmm="w distribution"+
         " for alpha = " + alpha);
