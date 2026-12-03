@@ -35,7 +35,7 @@ real k = 1.0;
 func fluxC2 = 0.;
 T = 0;
 
-real alphaMax = 0.02;
+real alphaMax = 0.2;
 real alphaStep = 0.005;
 real minAlphaStep = 0.00001;
 real alphaAccepted = 0.;

@@ -35,8 +35,8 @@ real k = 1.0;
 func fluxC2 = 0.;
 T = 0;
 
-for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
-    alpha = 0.001 * pasalpha;
+for (int pasalpha = 0; pasalpha <= 20; pasalpha++) {
+    alpha = 0.01 * pasalpha;
 
         for (int iter = 0; iter < maxIterations; iter++) {
             // Freeze viscosity at w^iter: the w-problem is linear.
