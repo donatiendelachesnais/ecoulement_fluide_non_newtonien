@@ -72,6 +72,10 @@ for (int k = 0; k < newtonMaxIterations; k++) {
 // Parameter k
 real k = 1.0;
 
+mu = muT * pow(
+    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+);
+
 // Define the right hand side term /!\ inclure le k et le mu dans le terme de droite
 func f = (dx(w)*dx(w)+dy(w)*dy(w))*mu/k;
 
