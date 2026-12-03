@@ -19,7 +19,7 @@ real epsilon = 1e-8;
 real newtonTolerance = 1e-6;
 int newtonMaxIterations = 100;
 real alpha = 0.01;
-real T0 = 0.;
+real T0 = 50.;
 
 Vh h, phi ;
 
@@ -36,7 +36,7 @@ func fluxC2 = 0.;
 T = 0;
 
 for (int pasalpha = 0; pasalpha <= 20; pasalpha++) {
-    alpha = 0.001 * pasalpha;
+    alpha = 0.01 * pasalpha;
 
     // Initialisation pour éviter la continuation
     w = 0;
@@ -101,10 +101,10 @@ for (int pasalpha = 0; pasalpha <= 20; pasalpha++) {
               }
 
     // Plot the result
-    plot(T, value=true, fill=true, wait=true, cmm="Temperature distribution"+
-        " for alpha = " + alpha);
-    plot(w, value=true, fill=true, wait=true, cmm="w distribution"+
-        " for alpha = " + alpha);
+    plot(T, value=true, fill=true, cmm="Temperature distribution"+
+        " for alpha = " + alpha); //wait=true, 
+    plot(w, value=true, fill=true, cmm="w distribution"+
+        " for alpha = " + alpha); //wait=true, 
 }
 
 

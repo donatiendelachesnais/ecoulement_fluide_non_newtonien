@@ -19,7 +19,7 @@ real epsilon = 1e-8;
 real newtonTolerance = 1e-6;
 int newtonMaxIterations = 100;
 real alpha;
-real T0 = 0.;
+real T0 = 50.;
 
 Vh h, phi ;
 
@@ -36,8 +36,8 @@ func fluxC2 = 0.;
 T = 0;
 
 real alphaMax = 0.02;
-real alphaStep = 0.001;
-real minAlphaStep = 0.0001;
+real alphaStep = 0.005;
+real minAlphaStep = 0.00001;
 real alphaAccepted = 0.;
 int initialAlphaPending = 1;
 int continuationFailed = 0;

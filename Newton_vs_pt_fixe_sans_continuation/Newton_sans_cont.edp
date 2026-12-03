@@ -36,6 +36,7 @@ for (int stage = 0; stage <= 9; stage++) {
     w = 0;
     mu = muT;
     
+    
   for (int k = 0; k < newtonMaxIterations; k++) {
       solve Newton(h, phi, solver=LU)
       = int2d(Th)(
@@ -67,7 +68,7 @@ for (int stage = 0; stage <= 9; stage++) {
            <<" , n = " << n << endl;
 
       T = TNext;
-      
+
       if (errH < newtonTolerance)
           break;
   }

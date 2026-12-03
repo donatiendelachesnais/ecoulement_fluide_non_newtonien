@@ -23,7 +23,7 @@ real epsilon = 1e-8;
 real tolerance = 1e-6;
 int maxIterations = 100;
 real alpha = 0.01;
-real T0 = 0.;
+real T0 = 50.;
 
 // Initialisation
 w = 0;
