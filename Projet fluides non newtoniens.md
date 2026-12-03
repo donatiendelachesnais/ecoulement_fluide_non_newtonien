@@ -38,7 +38,7 @@ $$
 
 
 
-## Point fixe sans dépendance de la température
+## Méthode du point fixe
 Calculer $\mu_{k+1} = \mu(|\nabla w_k|)$
 
 et avec dépendance de la température :
@@ -48,13 +48,29 @@ puis résoudre :
 <span style="color: blue;">(5)</span>
 $-\nabla.(\mu_k \nabla w_{k+1}) = \beta$
 
-La forme faible s’écrit :
+Pour obtenir la formulation faible, on part de l'équation forte à l'itération $k+1$ :
+$$
+-\nabla\cdot\bigl(\mu_{k+1}\nabla w_{k+1}\bigr)=\beta
+\qquad\text{dans }\Omega.
+$$
+On la multiplie par une fonction test $v\in H_D^1(\Omega)$, nulle sur la partie de Dirichlet $D$, puis on intègre sur $\Omega$ :
+$$
+-\int_\Omega v\,\nabla\cdot\bigl(\mu_{k+1}\nabla w_{k+1}\bigr)\,d\Omega
+=\int_\Omega \beta v\,d\Omega.
+$$
+L'intégration par parties (formule de Green) donne
+$$
+\int_\Omega \mu_{k+1}\nabla w_{k+1}\cdot\nabla v\,d\Omega
+-\int_{\partial\Omega}v\,\mu_{k+1}\nabla w_{k+1}\cdot\mathbf n\,ds
+=\int_\Omega \beta v\,d\Omega.
+$$
+Le terme de bord est nul sur $D$ puisque $v=0$. Sur la partie de Neumann, le flux imposé est homogène, $\mu_{k+1}\nabla w_{k+1}\cdot\mathbf n=0$ ; ce terme s'annule donc également. Il reste
 $$
 \int_{\Omega} \mu_{k+1} \, \nabla w_{k+1} \cdot \nabla v \, d\Omega
 = \int_{\Omega} \beta v \, d\Omega,
-
-\qquad T=100 \text{ sur } D, \quad T=0 \text{ sur } C_1,\quad \frac{\partial T}{\partial n}=0 \text{ sur } C_2.
+\qquad \forall v\in H_D^1(\Omega).
 $$
+Les conditions $T=100$ sur $D$, $T=0$ sur $C_1$ et $\partial T/\partial n=0$ sur $C_2$ concernent l'équation de température et ne font pas partie de cette formulation pour $w$.
 
 Avec la température, la forme faible s'écrit :
 
