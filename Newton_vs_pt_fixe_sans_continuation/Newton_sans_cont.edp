@@ -67,10 +67,13 @@ for (int stage = 0; stage <= 9; stage++) {
            << " : errH = " << errH
            <<" , n = " << n << endl;
 
-
       if (errH < newtonTolerance)
           break;
   }
+
+  mu = muT * pow(
+      sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+  );
 
   // Compute the Temperature distribution using the computed w and mu
 
