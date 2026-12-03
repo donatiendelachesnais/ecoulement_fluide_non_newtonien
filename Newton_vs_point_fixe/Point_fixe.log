@@ -7,4 +7,4 @@ Iteration 6 : errW = 0.000163258 , errMu = 0.000161633 , n = 0.9
 Iteration 7 : errW = 1.63222e-05 , errMu = 1.61787e-05 , n = 0.9
 Iteration 8 : errW = 1.63187e-06 , errMu = 1.61909e-06 , n = 0.9
 Iteration 9 : errW = 1.63161e-07 , errMu = 1.62012e-07 , n = 0.9
-CPU time = 0.048
+CPU time = 0.037

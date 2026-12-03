@@ -86,4 +86,4 @@ Newton iteration 10 : errH = 0.0635106 , n = 0.1
 Newton iteration 11 : errH = 0.00212777 , n = 0.1
 Newton iteration 12 : errH = 2.49403e-06 , n = 0.1
 Newton iteration 13 : errH = 4.59621e-12 , n = 0.1
-CPU time = 0.543
+CPU time = 0.389
