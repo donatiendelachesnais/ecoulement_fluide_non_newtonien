@@ -372,4 +372,4 @@ Iteration 133 : errW = 1.26625e-06 , errMu = 7.21795e-08 , n = 0.1
 Iteration 134 : errW = 1.13982e-06 , errMu = 6.49012e-08 , n = 0.1
 Iteration 135 : errW = 1.02604e-06 , errMu = 5.85012e-08 , n = 0.1
 Iteration 136 : errW = 9.23594e-07 , errMu = 5.16972e-08 , n = 0.1
-CPU time = 0.959
+CPU time = 0.965

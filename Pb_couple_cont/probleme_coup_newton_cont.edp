@@ -9,12 +9,11 @@ mesh Th = buildmesh(C1(25) + C2(25) + D(-30));
 // The finite element space defined over Th is called here Vh
 fespace Vh(Th, P1);
 Vh w, T, v;
-Vh muNext;
 
 // Parameters for the fixed-point method
 func beta = 200;
 real mu0 = 50;
-real n = 0.6;
+real n = 0.2;
 real epsilon = 1e-8;
 real newtonTolerance = 1e-6;
 int newtonMaxIterations = 100;
@@ -39,19 +38,22 @@ for (int pasalpha = 0; pasalpha <= 40; pasalpha++) {
 
 
         for (int iter = 0; iter < newtonMaxIterations; iter++) {
-            muNext = mu0 * exp(-alpha*(T-T0)) * pow(
-                    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
-                );
             solve Newton(h, phi, solver=LU)
             = int2d(Th)(
-                  muNext * (dx(h)*dx(phi) + dy(h)*dy(phi))
-                  + muNext * (n-1)
+                  mu0 * exp(-alpha*(T-T0)) * pow(
+                            sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        ) * (dx(h)*dx(phi) + dy(h)*dy(phi))
+                  + mu0 * exp(-alpha*(T-T0)) * pow(
+                            sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        ) * (n-1)
                     / (dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon)
                     * (dx(w)*dx(h) + dy(w)*dy(h))
                     * (dx(w)*dx(phi) + dy(w)*dy(phi))
               )
               - int2d(Th)(
-                  - muNext
+                  - mu0 * exp(-alpha*(T-T0)) * pow(
+                            sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        )
                     * (dx(w)*dx(phi) + dy(w)*dy(phi))
                   + beta*phi
               )
@@ -62,15 +64,13 @@ for (int pasalpha = 0; pasalpha <= 40; pasalpha++) {
             // Mise à jour de la solution
             w = w + h;
 
-            muNext = mu0 * exp(-alpha*(T-T0)) * pow(
-                    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
-                );
-
             // Solve the linear temperature problem using the updated velocity field.
             solve Temperature(TNext, v, solver=LU)
                 = int2d(Th)(dx(TNext)*dx(v) + dy(TNext)*dy(v))
                 - int2d(Th)(
-                    ((dx(w)*dx(w) + dy(w)*dy(w))*muNext/k)*v
+                    ((dx(w)*dx(w) + dy(w)*dy(w))*mu0 * exp(-alpha*(T-T0)) * pow(
+                            sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        )/k)*v
                 )
                 - int1d(Th, C2)(fluxC2*v)
                 + on(C1, TNext=0)

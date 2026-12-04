@@ -1,0 +1,163 @@
+// Define mesh boundary
+border C1(t=0, pi){x=cos(t); y=sin(t);}
+border C2(t=pi, 2*pi){x=cos(t); y=sin(t);}
+border D(t=0, 2*pi){x=0.5*cos(t)+0.3; y=0.5*sin(t);}
+
+// Construit un maillage triangulaire entre les deux cercles :
+mesh Th = buildmesh(C1(25) + C2(25) + D(-30));
+
+// The finite element space defined over Th is called here Vh
+fespace Vh(Th, P1);
+Vh w, wNext, T, v;
+Vh mu, muNext;
+
+// Parameters for the fixed-point method
+func beta = 200;
+real mu0 = 50;
+real n = 0.4;
+real epsilon = 1e-8;
+real tolerance = 1e-2;
+int maxIterations = 100;
+real newtonTolerance = 1e-6;
+int newtonMaxIterations = 100;
+real alpha;
+real T0 = 50.;
+int i = 0;
+
+Vh h, phi ;
+
+// Initialisation
+w = 0;
+mu = mu0;
+
+real cpu = clock();
+// ofstream errorFile("iteration_errors.csv");
+// errorFile << "iteration,errW,errMu" << endl;
+
+// Alternating fixed-point sequences: (w^k, T^k) -> (w^(k+1), T^(k+1)).
+Vh TNext;
+real k = 1.0;
+func fluxC2 = 0.;
+T = 0;
+
+for (int pasalpha = 0; pasalpha <= 200; pasalpha++) {
+    alpha = 0.015 + 0.001 * pasalpha;
+    i = 1;
+        for (int iter = 0; iter < maxIterations; iter++) {
+            i++;
+            // Freeze viscosity at w^iter: the w-problem is linear.
+            muNext = mu0 * exp(-alpha*(T-T0)) * pow(
+                    sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                );
+
+            solve FixedPoint(wNext, v, solver=LU)
+                = int2d(Th)(muNext*(dx(wNext)*dx(v) + dy(wNext)*dy(v)))
+                - int2d(Th)(beta*v)
+                + on(C1, wNext=0) + on(C2, wNext=0) + on(D, wNext=0);
+
+            // With w^(k+1) and its frozen viscosity, solve the linear T-problem.
+            solve Temperature(TNext, v, solver=LU)
+                = int2d(Th)(dx(TNext)*dx(v) + dy(TNext)*dy(v))
+                - int2d(Th)(
+                    ((dx(wNext)*dx(wNext) + dy(wNext)*dy(wNext))*muNext/k)*v
+                )
+                - int1d(Th, C2)(fluxC2*v)
+                + on(C1, TNext=0)
+                + on(D, TNext=100);
+
+                real normerrW = sqrt(int2d(Th)((wNext-w)*(wNext-w)));
+            real normW = sqrt(int2d(Th)(w*w));
+            real errW = normerrW / max(normW, 1e-14);
+            real normerrT = sqrt(int2d(Th)((TNext-T)*(TNext-T)));
+            real errT = normerrT / max(sqrt(int2d(Th)(T*T)), 1e-14);
+            real normerrMu = sqrt(int2d(Th)((muNext-mu)*(muNext-mu)));
+            real errMu = normerrMu / sqrt(int2d(Th)(mu*mu));
+
+            cout << "Iteration " << i
+                << " : errW = " << errW
+                << " , errT = " << errT
+                << " , errMu = " << errMu << endl
+                << " , alpha = " << alpha << endl
+                << " , n = " << n << endl;
+
+            w = wNext;
+            mu = muNext;
+            T = TNext;
+
+            if (errW < tolerance && errT < tolerance && errMu < tolerance)
+                break;
+            }
+    // Plot the result
+    plot(T, value=true, fill=true, cmm="Temperature distribution"+
+        " for alpha = " + alpha); // wait=true, 
+    plot(w, value=true, fill=true, cmm="w distribution"+
+        " for alpha = " + alpha);
+    
+    for (int iter = 0; iter < newtonMaxIterations; iter++) {
+        i++;
+            solve Newton(h, phi, solver=LU)
+            = int2d(Th)(
+                  mu0 * exp(-alpha*(T-T0)) * pow(
+                        sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        ) * (dx(h)*dx(phi) + dy(h)*dy(phi))
+                  + mu0 * exp(-alpha*(T-T0)) * pow(
+                        sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        ) * (n-1)
+                    / (dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon)
+                    * (dx(w)*dx(h) + dy(w)*dy(h))
+                    * (dx(w)*dx(phi) + dy(w)*dy(phi))
+              )
+              - int2d(Th)(
+                  - mu0 * exp(-alpha*(T-T0)) * pow(
+                        sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        )
+                    * (dx(w)*dx(phi) + dy(w)*dy(phi))
+                  + beta*phi
+              )
+              + on(C1, h=0)
+              + on(C2, h=0)
+              + on(D, h=0);
+
+            // Mise à jour de la solution
+            w = w + h;
+
+            // Solve the linear temperature problem using the updated velocity field.
+            solve Temperature(TNext, v, solver=LU)
+                = int2d(Th)(dx(TNext)*dx(v) + dy(TNext)*dy(v))
+                - int2d(Th)(
+                    ((dx(w)*dx(w) + dy(w)*dy(w))*mu0 * exp(-alpha*(T-T0)) * pow(
+                        sqrt(dx(w)*dx(w) + dy(w)*dy(w) + epsilon*epsilon), n-1
+                        )/k)*v
+                )
+                - int1d(Th, C2)(fluxC2*v)
+                + on(C1, TNext=0)
+                + on(D, TNext=100);
+
+            // Calcul de l'erreur relative de la correction h
+            real normH = sqrt(int2d(Th)(h*h));
+            real normW = sqrt(int2d(Th)(w*w));
+            real errH = normH / max(normW, 1e-14);
+            real normTNext = sqrt(int2d(Th)(TNext*TNext));
+            real errT = sqrt(int2d(Th)((TNext-T)*(TNext-T))) / max(normTNext, 1e-14);
+            cout << "Iteration " << i
+                 << " : errW = " << errH // Il s'agit en réalité de la même chose
+                 << " , errT = " << errT
+                 << " , alpha = " << alpha
+                 <<" , n = " << n << endl;
+
+            T = TNext;
+
+            if (errH < newtonTolerance && errT < newtonTolerance)
+                      break;
+              }
+
+    // Plot the result
+    plot(T, value=true, fill=true, cmm="Temperature distribution"+
+        " for alpha = " + alpha); // wait=true, 
+    plot(w, value=true, fill=true, cmm="w distribution"+
+        " for alpha = " + alpha);
+}
+
+
+cout << "CPU time = " << (clock()-cpu) << endl;
+

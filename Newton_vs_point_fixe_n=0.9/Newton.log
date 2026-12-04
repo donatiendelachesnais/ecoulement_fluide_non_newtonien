@@ -3,4 +3,4 @@ Newton iteration 2 : errH = 0.823621 , n = 0.9
 Newton iteration 3 : errH = 0.0923539 , n = 0.9
 Newton iteration 4 : errH = 0.000457888 , n = 0.9
 Newton iteration 5 : errH = 1.05252e-08 , n = 0.9
-CPU time = 0.027
+CPU time = 0.031

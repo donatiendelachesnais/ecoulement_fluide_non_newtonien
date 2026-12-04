@@ -14,7 +14,7 @@ Vh mu, muNext;
 // Parameters for the fixed-point method
 func beta = 200;
 real mu0 = 50;
-real n = 0.1;
+real n = 0.2;
 real epsilon = 1e-8;
 real tolerance = 1e-6;
 int maxIterations = 100;

@@ -1,474 +1,328 @@
-## Equations
+# Écoulement fluide non newtonien — équations et méthodes
 
-<span style="color: blue;">(1)</span>
-$-\nabla.(\mu \nabla w) = \beta$
+Ce document suit l’ordre des expériences donné dans le [README](README.md).
+Il explique les équations et les termes assemblés par les fichiers `.edp`,
+en regroupant les dérivations communes plutôt qu’en répétant le même calcul
+pour chaque variante.
 
-<span style="color: blue;">(2)</span> 
-$\mu = \mu_T |\nabla w|^{n-1} = \mu_T (|\nabla w|^2)^{\frac{n-1}{2}}$
+## 1. Modèle commun et discrétisation
 
-<span style="color: blue;">(3)</span>
-$\mu_T(T) = \mu_0 \exp(-\alpha (T - T_0))$
+### Géométrie et conditions aux limites
 
-<span style="color: blue;">(4)</span>
-$-k \Delta T = \mu |\nabla w|^2$
+Tous les scripts construisent le même domaine plan : le disque unité, dont la
+frontière extérieure est partagée entre les arcs supérieurs `C1` et inférieur
+`C2`, moins le disque intérieur `D`, centré en `(0.3, 0)` et de rayon `0.5`.
+Le maillage est triangulaire et les inconnues sont approchées par des éléments
+finis `P1`.
 
-## Formulation faible du problème (alpha = 0)
+Pour la vitesse scalaire `w`, les trois frontières sont de Dirichlet :
+`w = 0` sur `C1`, `C2` et `D`. La température vérifie `T = 0` sur `C1`,
+`T = 100` sur `D`, et une condition de flux normal prescrite sur `C2`
+(nulle dans les scripts). Il n’y a donc pas de bord de Neumann pour l’équation
+de `w` dans ces fichiers.
 
-A partir du problème  <span style="color: blue;">(1)-(2)</span>, on obtient la formulation du problème.
+### Équations
 
-On multiplie l'équation (1) par une fonction test $\varphi\in H_D^1(\Omega)$ qui s'annule sur le bord de Dirichlet et on intègre sur $\Omega$ :
+Le problème de vitesse est
 $$
--\int_\Omega \nabla\cdot(\mu\nabla w)\,\varphi\,d\Omega
-=\int_\Omega \beta\varphi\,d\Omega.
+-\nabla\cdot(\mu\nabla w)=\beta \quad\text{dans }\Omega,
+\qquad
+w=0\quad\text{sur }C_1\cup C_2\cup D.
 $$
-En appliquant la formule de Green (intégration par parties) au membre de gauche, on obtient
+La loi de viscosité codée est
 $$
-\int_\Omega \mu\nabla w\cdot\nabla\varphi\,d\Omega
--\int_{\partial\Omega}\varphi\,\mu\nabla w\cdot\mathbf n\,ds
-=\int_\Omega \beta\varphi\,d\Omega,
+\mu(T,\nabla w)
+=\mu_0\exp[-\alpha(T-T_0)]\,q_\epsilon^{\,n-1},
+\qquad
+q_\epsilon=\sqrt{|\nabla w|^2+\epsilon^2}.
 $$
-où $\mathbf n$ désigne la normale extérieure. Le terme de bord est nul sur la frontière de Dirichlet car $\varphi=0$ sur cette partie. Sur une frontière de Neumann, il est nul si le flux imposé est homogène, $\mu\nabla w\cdot\mathbf n=0$. Sous ces conditions aux limites, il reste
+La régularisation par `epsilon` évite une puissance singulière lorsque le
+gradient s’annule. Lorsque `alpha = 0`, la viscosité ne dépend plus de `T`.
+Lorsque `n = 1`, elle ne dépend plus de `grad(w)` non plus.
+
+L’équation thermique est
 $$
-\int_\Omega \mu(|\nabla w|^2)
-\nabla w\cdot\nabla\varphi
-=
-\beta\int_\Omega\varphi
-\qquad \forall\varphi\in H_D^1(\Omega).
+-\kappa\Delta T=\mu|\nabla w|^2 \quad\text{dans }\Omega,
 $$
+où `k` dans les fichiers `.edp` désigne la conductivité thermique `κ`
+(habituellement fixée à `1`), et non l’indice d’itération.
 
+### Formulations faibles
 
-
-## Méthode du point fixe
-Calculer $\mu_{k+1} = \mu(|\nabla w_k|)$
-
-et avec dépendance de la température :
-$\mu_{k+1} = \mu_T(T_k) |\nabla w_k|^{n-1}$
-
-puis résoudre :
-<span style="color: blue;">(5)</span>
-$-\nabla.(\mu_k \nabla w_{k+1}) = \beta$
-
-Pour obtenir la formulation faible, on part de l'équation forte à l'itération $k+1$ :
+Soit `v` une fonction test nulle sur les bords de Dirichlet de l’équation
+considérée. Après intégration par parties, la formulation faible de `w` est
 $$
--\nabla\cdot\bigl(\mu_{k+1}\nabla w_{k+1}\bigr)=\beta
-\qquad\text{dans }\Omega.
+\int_\Omega \mu\nabla w\cdot\nabla v\,d\Omega
+=\beta\int_\Omega v\,d\Omega.
 $$
-On la multiplie par une fonction test $v\in H_D^1(\Omega)$, nulle sur la partie de Dirichlet $D$, puis on intègre sur $\Omega$ :
+Pour une viscosité gelée, cette équation est linéaire en `w`.
+
+En posant `Q = μ|∇w|²/κ` et `g = ∂T/∂n` sur `C2`, l’équation thermique
+s’écrit
 $$
--\int_\Omega v\,\nabla\cdot\bigl(\mu_{k+1}\nabla w_{k+1}\bigr)\,d\Omega
-=\int_\Omega \beta v\,d\Omega.
+\int_\Omega\nabla T\cdot\nabla v\,d\Omega
+-\int_\Omega Qv\,d\Omega
+-\int_{C_2}gv\,ds=0.
 $$
-L'intégration par parties (formule de Green) donne
+Le signe du terme de bord correspond à la convention `g = ∂T/∂n`.
+Les scripts prennent `g = 0`, de sorte que le terme disparaît. Ils assemblent
+la source comme `μ|∇w|²/κ`.
+
+## 2. Fil conducteur de l’exploitation des résultats
+
+`Exploitation_resultats.ipynb` lit les sorties produites par les scripts et
+compare les erreurs normalisées sur `w` et `μ`. Ses champs Markdown donnent
+l’ordre des expériences développé ci-dessous : comparaison à `n = 0.9`,
+diminution de `n`, problème couplé, continuation en alpha, puis méthode point
+fixe suivie de Newton.
+
+Le notebook rapporte que Newton converge plus vite dans le cas `n = 0.9`,
+que les méthodes ralentissent lorsque `n` diminue, et que le point fixe est
+plus robuste mais lent sur les essais couplés. Il indique aussi que la
+continuation en alpha n’améliore pas toujours Newton et rappelle l’absence
+d’un cas de référence pour valider tous les résultats. Ces constats décrivent
+les calculs présentés, pas une propriété universelle des méthodes.
+
+## 3. Comparaison Newton / point fixe pour `n = 0.9`
+
+Les scripts concernés sont `Newton_vs_point_fixe_n=0.9/Point_fixe.edp`
+et `Newton_vs_point_fixe_n=0.9/Newton.edp`. Ils résolvent le problème
+non couplé (`alpha = 0`) avec `beta = 200`, `mu0 = 50`, `n = 0.9` et
+`epsilon = 10^-8`, puis calculent la température à partir de `w` et de `μ`.
+
+### Point fixe
+
+À l’itération `m`, le script calcule la viscosité à partir de la vitesse
+connue, puis résout un problème linéaire :
 $$
-\int_\Omega \mu_{k+1}\nabla w_{k+1}\cdot\nabla v\,d\Omega
--\int_{\partial\Omega}v\,\mu_{k+1}\nabla w_{k+1}\cdot\mathbf n\,ds
-=\int_\Omega \beta v\,d\Omega.
+\mu^{m+1}=\mu_0
+\left(|\nabla w^m|^2+\epsilon^2\right)^{(n-1)/2},
 $$
-Le terme de bord est nul sur $D$ puisque $v=0$. Sur la partie de Neumann, le flux imposé est homogène, $\mu_{k+1}\nabla w_{k+1}\cdot\mathbf n=0$ ; ce terme s'annule donc également. Il reste
 $$
-\int_{\Omega} \mu_{k+1} \, \nabla w_{k+1} \cdot \nabla v \, d\Omega
-= \int_{\Omega} \beta v \, d\Omega,
-\qquad \forall v\in H_D^1(\Omega).
+\int_\Omega\mu^{m+1}\nabla w^{m+1}\cdot\nabla v\,d\Omega
+=\beta\int_\Omega v\,d\Omega.
 $$
-Les conditions $T=100$ sur $D$, $T=0$ sur $C_1$ et $\partial T/\partial n=0$ sur $C_2$ concernent l'équation de température et ne font pas partie de cette formulation pour $w$.
+La nouvelle viscosité sert de coefficient dans le problème de vitesse suivant.
+Le critère d’arrêt exige que les erreurs relatives sur `w` et `μ` soient
+inférieures à `10^-6`, avec au plus `1000` itérations.
 
-Avec la température, la forme faible s'écrit :
+### Newton
 
+Écrivons `s = |∇w|²`, `q = sqrt(s + epsilon²)` et
+`F(w) = μ0 q^(n-1) ∇w`. La dérivée directionnelle dans la direction `h` est
 $$
-\int_{\Omega} \nabla T \cdot \nabla v \, d\Omega
-- \int_{\Omega} f v \, d\Omega
-+ \int_{C_2} \mathrm{q}_{C_2} \, v \, ds = 0,
-
-\qquad T=100 \text{ sur } D, \quad T=0 \text{ sur } C_1, \quad \frac{\partial T}{\partial n}=0 \text{ sur } C_2.
+DF(w)[h]
+=\mu_0q^{n-1}\nabla h
++\mu_0(n-1)q^{n-3}
+(\nabla w\cdot\nabla h)\nabla w.
 $$
-
-
-## Méthode de Newton
-
-Nous avons précédemment obtenu la formulation faible du problème initial, qui s'écrit :
-
+Le second terme vient de la dérivation de la viscosité par rapport à `s` :
 $$
-\int_\Omega
-\mu(|\nabla w|^2)\nabla w\cdot\nabla\varphi
-=
-\beta\int_\Omega\varphi,
-\qquad \forall\varphi\in H_D^1(\Omega).
+\frac{d}{ds}\left[\mu_0(s+\epsilon^2)^{(n-1)/2}\right]
+=\frac{\mu_0(n-1)}{2}(s+\epsilon^2)^{(n-3)/2}.
 $$
+Le facteur `2` de `d(|∇w|²)[h] = 2∇w·∇h` annule le dénominateur `2`.
 
-Cette formulation reste non linéaire puisque la viscosité $\mu$ dépend de la solution $w$, et plus précisément de son gradient $\nabla w$. Nous allons donc utiliser la méthode de Newton afin de linéariser le problème autour d'une approximation $w^k$ de la solution.
-
-### Principe de la méthode de Newton
-
-À l'itération $k$, on cherche une nouvelle approximation $w^{k+1}$ sous la forme :
-
-$$
-w^{k+1}=w^k+h,
-$$
-
-où $w^k$ est l'approximation actuelle, supposée connue, et $h$ est la correction que l'on cherche à déterminer.
-
-Par conséquent, on a :
-
-$$
-\nabla w^{k+1}=\nabla w^k+\nabla h.
-$$
-
-Pour appliquer la méthode de Newton, nous allons linéariser le terme non linéaire de la formulation faible, à savoir :
-
-$$
-F(w)=\mu(|\nabla w|^2)\nabla w.
-$$
-
-L'idée consiste à effectuer un développement de Taylor au premier ordre de cette fonction autour de $w^k$, dans la direction de la correction $h$. On écrit ainsi :
-
-$$
-F(w^k+h)\approx F(w^k)+DF(w^k)[h],
-$$
-
-où $DF(w^k)[h]$ désigne la dérivée de $F$ au point $w^k$, dans la direction $h$.
-
-Il nous faut donc calculer cette dérivée directionnelle.
-
-### Calcul de la dérivée directionnelle
-
-On considère la fonction :
-
-$$
-F(w)=\mu(|\nabla w|^2)\nabla w.
-$$
-
-Cette expression est le produit d'une fonction scalaire, $\mu(|\nabla w|^2)$, par le vecteur $\nabla w$. Pour calculer sa dérivée directionnelle, nous allons utiliser la règle de dérivation d'un produit.
-
-On obtient :
-
+Le code cherche la correction `h`, met à jour `w ← w + h` et résout
 $$
 \begin{aligned}
-DF(w^k)[h]
-={}&D\left(\mu(|\nabla w|^2)\right)_{w^k}[h]
-\,\nabla w^k\\
-&+\mu(|\nabla w^k|^2)\nabla h.
+&\int_\Omega \mu_0q^{n-1}\nabla h\cdot\nabla v\\
+&+\int_\Omega \mu_0(n-1)q^{n-3}
+(\nabla w\cdot\nabla h)(\nabla w\cdot\nabla v)\\
+&=\beta\int_\Omega v
+-\int_\Omega\mu_0q^{n-1}\nabla w\cdot\nabla v.
 \end{aligned}
 $$
+Les coefficients sont évalués avec la vitesse courante, donc chaque étape
+est un problème linéaire pour `h`. Le script arrête lorsque
+`||h||L2 / max(||w||L2, 10^-14) < 10^-6`, ou après `50` itérations.
 
-Il reste à calculer la dérivée de la fonction scalaire $\mu(|\nabla w|^2)$.
+Dans les deux scripts, la température est calculée ensuite avec
+`Q = μ|∇w|²/κ`, les conditions `T = 0` sur `C1` et `T = 100` sur `D`,
+et un flux nul sur `C2`.
 
-Pour cela, on rappelle que :
+## 4. Newton et point fixe sans continuation en `n`
 
+`Newton_vs_pt_fixe_sans_continuation/Point_fixe_sans_cont.edp` et
+`Newton_vs_pt_fixe_sans_continuation/Newton_sans_cont.edp` répètent les
+résolutions pour `n = 1, 0.9, …, 0.1`. À chaque valeur de `n`, les deux
+scripts réinitialisent `w` à zéro ; ils ne réutilisent donc pas la solution
+de l’étape précédente. C’est le sens de « sans continuation » ici.
+
+Le point fixe conserve la même formule que précédemment et utilise
+`epsilon = 10^-8`, `beta = 200`, `mu0 = 50`, une tolérance `10^-6` et
+au plus `1000` itérations. Newton conserve la dérivée et le système faibles
+ci-dessus, avec au plus `50` itérations et la tolérance relative `10^-6`
+sur la correction. La température est recalculée après chaque résolution
+finale de `w`.
+
+Le notebook rapporte, pour ses résultats, une convergence plus rapide de
+Newton que du point fixe à `n = 0.9`, et un ralentissement des deux méthodes
+quand `n` diminue. Ce sont des observations numériques de ces exécutions,
+pas une garantie générale de convergence.
+
+## 5. Problème couplé : point fixe et Newton
+
+Dans les versions couplées, `μ` dépend de la température et de la vitesse :
 $$
-|\nabla w|^2=\nabla w\cdot\nabla w.
+\mu(T,\nabla w)=\mu_0e^{-\alpha(T-T_0)}
+\left(|\nabla w|^2+\epsilon^2\right)^{(n-1)/2}.
 $$
+Le terme source thermique utilise cette même viscosité et la vitesse courante.
 
-En dérivant cette expression dans la direction $h$, on obtient :
+### Point fixe par blocs
 
+Les scripts
+`Pb_couple/probleme_coup_sans_cont.edp`,
+`Pb_couple_cont/probleme_coup_pf_cont.edp`,
+`Old/Pb_couple_cont_exploration/probleme_coup_pf_cont_expl.edp`
+et
+`Pb_couple_pf_puis_newton/probleme_coup_pf_puis_n_cont.edp`
+résolvent successivement les deux équations. À partir de `(w^m,T^m)`, ils
+calculent
 $$
-\begin{aligned}
-D(|\nabla w|^2)_{w^k}[h]
-&=D(\nabla w\cdot\nabla w)_{w^k}[h]\\
-&=\nabla h\cdot\nabla w^k
-+\nabla w^k\cdot\nabla h\\
-&=2\nabla w^k\cdot\nabla h.
-\end{aligned}
+\mu^m=\mu_0e^{-\alpha(T^m-T_0)}
+\left(|\nabla w^m|^2+\epsilon^2\right)^{(n-1)/2},
 $$
-
-Puisque $\mu$ est une fonction de la variable scalaire $|\nabla w|^2$, on utilise la règle de dérivation en chaîne. Ainsi :
-
+puis résolvent
 $$
-\begin{aligned}
-D\left(\mu(|\nabla w|^2)\right)_{w^k}[h]
-&=\mu'(|\nabla w^k|^2)
-D(|\nabla w|^2)_{w^k}[h]\\
-&=2\mu'(|\nabla w^k|^2)
-(\nabla w^k\cdot\nabla h).
-\end{aligned}
+\int_\Omega\mu^m\nabla w^{m+1}\cdot\nabla v
+=\beta\int_\Omega v.
 $$
-
-En remplaçant la dérivée directionnelle de $\mu$ calculée ci-dessus dans celle de $F$, on obtient :
-
+La température suivante est calculée avec la vitesse et la viscosité mises
+à jour :
 $$
-\boxed{
-\begin{aligned}
-DF(w^k)[h]
-={}&\mu(|\nabla w^k|^2)\nabla h\\
-&+2\mu'(|\nabla w^k|^2)
+\int_\Omega\nabla T^{m+1}\cdot\nabla v
+-\int_\Omega\frac{\mu^m}{\kappa}
+|\nabla w^{m+1}|^2v
+-\int_{C_2}gv\,ds=0.
+$$
+`w`, `T` et `μ` sont ensuite remplacés par leurs nouvelles valeurs.
+
+Les contrôles d’erreur du point fixe sont des normes `L2` relatives :
+$$
+\mathrm{err}_w=\frac{\|w^{m+1}-w^m\|}{\max(\|w^{m+1}\|,10^{-14})},
+\quad
+\mathrm{err}_T=\frac{\|T^{m+1}-T^m\|}{\max(\|T^m\|,10^{-14})},
+\quad
+\mathrm{err}_\mu=\frac{\|\mu^{m+1}-\mu^m\|}{\|\mu^m\|}.
+$$
+Les tolérances et le nombre maximal d’itérations varient selon le script.
+
+### Newton en vitesse avec température figée
+
+Les scripts
+`Pb_couple/probleme_coup_newton_sans_cont.edp`,
+`Pb_couple_cont/probleme_coup_newton_cont.edp`,
+`Pb_couple_pf_puis_newton/probleme_coup_pf_puis_n_cont.edp`,
+`Old/Pb_couple_cont_exploration/probleme_coup_newton_cont_expl.edp`
+et
+`Old/Pb_couple_incrément_beta/probleme_coup_newton_incr_beta.edp`
+font une étape de Newton sur `w` en maintenant `T` fixe. Posons
+$$
+A_k=\mu_0e^{-\alpha(T^k-T_0)},\quad
+q_k=\sqrt{|\nabla w^k|^2+\epsilon^2},\quad
+\mu_k=A_kq_k^{n-1}.
+$$
+La dérivée par rapport à `s = |∇w|²` est
+$$
+\frac{\partial\mu}{\partial s}
+=\frac{\mu_k(n-1)}{2q_k^2}.
+$$
+Le jacobien contient donc
+$$
+DF(w^k)[h]=\mu_k\nabla h+
+\frac{\mu_k(n-1)}{q_k^2}
 (\nabla w^k\cdot\nabla h)\nabla w^k.
-\end{aligned}
-}
 $$
-
-Nous avons donc calculé la dérivée directionnelle du terme non linéaire $F$, ce qui va nous permettre d'écrire le problème linéarisé de Newton.
-
-### Loi régularisée utilisée dans le code
-
-Dans `methode_newton.edp`, la loi (2) est régularisée afin d'éviter une singularité lorsque $\nabla w=0$. En posant $s=|\nabla w|^2$ et $q_\epsilon=\sqrt{s+\epsilon^2}$, le code utilise
-$$
-\mu_\epsilon(s)=\mu_T q_\epsilon^{\,n-1}
-=\mu_T(s+\epsilon^2)^{(n-1)/2}.
-$$
-Sa dérivée par rapport à $s$ est
+Le problème résolu par les scripts est
 $$
 \begin{aligned}
-\mu_\epsilon'(s)
-&=\frac{d}{ds}\left[\mu_T(s+\epsilon^2)^{(n-1)/2}\right]\\
-&=\frac{\mu_T(n-1)}{2}(s+\epsilon^2)^{(n-3)/2}\\
-&=\frac{\mu_T(n-1)}{2}q_\epsilon^{\,n-3}.
-\end{aligned}
-$$
-L'exposant $n-3$ provient donc de la dérivation de la puissance $(s+\epsilon^2)^{(n-1)/2}$. Dans le code, `gradWNorm` vaut $q_\epsilon$, `muW` vaut $\mu_\epsilon(s)$ et `dMuDs` vaut $\mu_\epsilon'(s)$. Le Jacobien contient $2\,\texttt{dMuDs}$, ce qui donne le facteur $2\mu'(s)$ de la formule générale.
-
-Les paramètres utilisés sont $\beta=200$, $\mu_T=50$, $n=1$ et $\epsilon=10^{-8}$. Avec $n=1$, $\mu_\epsilon(s)=\mu_T$ et $\mu_\epsilon'(s)=0$ : le terme contenant `dMuDs` s'annule et le problème en $w$ est linéaire. Pour $n\ne1$, la formule générale de Newton s'applique avec cette loi régularisée.
-
-En notant $s_k=|\nabla w^k|^2$ et $q_k=\sqrt{s_k+\epsilon^2}$, le système de Newton assemblé par le code s'écrit explicitement
-$$
-\begin{aligned}
-&\int_\Omega \mu_T q_k^{\,n-1}\nabla h\cdot\nabla\varphi\\
-&+\int_\Omega \mu_T(n-1)q_k^{\,n-3}
-(\nabla w^k\cdot\nabla h)(\nabla w^k\cdot\nabla\varphi)\\
-&=\beta\int_\Omega\varphi
--\int_\Omega \mu_T q_k^{\,n-1}\nabla w^k\cdot\nabla\varphi.
-\end{aligned}
-$$
-
-### Construction du problème linéarisé de Newton
-
-On rappelle que la formulation faible initiale est :
-
-$$
-\int_\Omega F(w)\cdot\nabla\varphi
-=
-\beta\int_\Omega\varphi,
-\qquad \forall\varphi\in H_D^1(\Omega).
-$$
-
-À l'itération $k$, on remplace $w$ par $w^{k+1}=w^k+h$, puis on utilise le développement de Taylor au premier ordre :
-
-$$
-F(w^{k+1})\approx F(w^k)+DF(w^k)[h].
-$$
-
-La formulation faible devient alors :
-
-$$
-\int_\Omega
-\left(F(w^k)+DF(w^k)[h]\right)
-\cdot\nabla\varphi
-=
-\beta\int_\Omega\varphi.
-$$
-
-En utilisant la linéarité de l'intégrale, on sépare les deux termes :
-
-$$
-\begin{aligned}
-&\int_\Omega F(w^k)\cdot\nabla\varphi\\
-&+\int_\Omega DF(w^k)[h]\cdot\nabla\varphi
-=\beta\int_\Omega\varphi.
-\end{aligned}
-$$
-
-On cherche maintenant à isoler les termes contenant la correction $h$. Pour cela, on soustrait le terme $\displaystyle\int_\Omega F(w^k)\cdot\nabla\varphi$ des deux côtés de l'égalité. On obtient :
-
-$$
-\begin{aligned}
-\int_\Omega DF(w^k)[h]\cdot\nabla\varphi
-={}&\beta\int_\Omega\varphi\\
-&-\int_\Omega F(w^k)\cdot\nabla\varphi.
-\end{aligned}
-$$
-
-Nous remplaçons maintenant $DF(w^k)[h]$ par son expression calculée précédemment, ainsi que $F(w^k)$ par sa définition.
-
-On obtient finalement le problème <span style="color: blue;">(6)</span> :
-
-$$
-\boxed{
-\begin{aligned}
-&\int_\Omega
-\mu(|\nabla w^k|^2)
-\nabla h\cdot\nabla\varphi\\
-&+2\int_\Omega
-\mu'(|\nabla w^k|^2)
-(\nabla w^k\cdot\nabla h)
-(\nabla w^k\cdot\nabla\varphi)\\
-&=\beta\int_\Omega\varphi
--\int_\Omega
-\mu(|\nabla w^k|^2)
-\nabla w^k\cdot\nabla\varphi,
-\qquad \forall\varphi\in H_D^1(\Omega).
-\end{aligned}
-}
-$$
-
-On retrouve ainsi la formulation variationnelle <span style="color: blue;">(6)</span> donnée dans l'énoncé.
-
-À chaque itération, le problème consiste donc à déterminer la correction $h$ à partir d'un problème linéaire, puisque les coefficients $\mu(|\nabla w^k|^2)$ et $\mu'(|\nabla w^k|^2)$ sont calculés à partir de l'approximation connue $w^k$.
-
-Une fois $h$ obtenue, on met à jour la solution par :
-
-$$
-\boxed{w^{k+1}=w^k+h.}
-$$
-
-On répète ensuite cette procédure jusqu'à ce que la correction soit suffisamment petite, ce qui indique que l'algorithme a convergé vers une solution du problème non linéaire.
-
-
-### Lien entre les formulations faible et forte
-
-Posons
-$$
-F_k=\mu(|\nabla w^k|^2)\nabla w^k,
-\qquad
-M_k=M(\nabla w^k)
-=\mu(|\nabla w^k|^2)I
-+2\mu'(|\nabla w^k|^2)\,\nabla w^k\otimes\nabla w^k.
-$$
-Avec la convention $(a\otimes a)b=a(a\cdot b)$, le calcul de la dérivée
-directionnelle donne bien $DF(w^k)[h]=M_k\nabla h$. La formulation (6) devient
-alors
-$$
-\int_\Omega M_k\nabla h\cdot\nabla\varphi
-=\beta\int_\Omega\varphi-\int_\Omega F_k\cdot\nabla\varphi.
-$$
-
-En intégrant par parties, le terme $-\int_\Omega F_k\cdot\nabla\varphi$
-contribue $+\int_\Omega(\nabla\cdot F_k)\varphi$ (à un terme de bord près).
-On obtient donc, dans $\Omega$,
-$$
--\nabla\cdot\left(M(\nabla w^k)\nabla h\right)
-=\nabla\cdot\left(\mu(|\nabla w^k|^2)\nabla w^k\right)+\beta.
-$$
-Le signe indiqué dans l'équation proposée est donc erroné : il faut un signe
-$+$ devant la divergence de $\mu(|\nabla w^k|^2)\nabla w^k$. Sur la partie
-de Neumann, la condition naturelle correspondante porte sur le flux total,
-$(M_k\nabla h+F_k)\cdot n=0$; les termes de bord s'annulent aussi pour les
-fonctions tests nulles sur la partie de Dirichlet.
-
-
-
-## Problème couplé
-
-Le problème couple le champ de vitesse scalaire $w$ et la température $T$ :
-$$
--\nabla\cdot(\mu(T,\nabla w)\nabla w)=\beta,
-\qquad
--k\Delta T=\mu(T,\nabla w)|\nabla w|^2,
-$$
-avec
-$$
-\mu(T,\nabla w)=\mu_0\exp[-\alpha(T-T_0)]|\nabla w|^{n-1}.
-$$
-Pour éviter la singularité en $\nabla w=0$, les fichiers `.edp`
-remplacent $|\nabla w|$ par
-$$
-q_\epsilon=\sqrt{|\nabla w|^2+\epsilon^2},
-\qquad
-\mu(T,\nabla w)=\mu_0\exp[-\alpha(T-T_0)]q_\epsilon^{\,n-1}.
-$$
-
-### Dérivée de la viscosité et linéarisation de Newton
-
-Dans une étape de Newton, on fixe la température courante $T^k$ et on pose
-$A_k=\mu_0\exp[-\alpha(T^k-T_0)]$. En notant
-$s=|\nabla w|^2$ et $q_\epsilon=(s+\epsilon^2)^{1/2}$, la viscosité est
-$$
-\mu(s,T^k)=A_k(s+\epsilon^2)^{(n-1)/2}.
-$$
-Sa dérivée par rapport à $s$ vaut
-$$
-\begin{aligned}
-\frac{\partial\mu}{\partial s}(s,T^k)
-&=\frac{A_k(n-1)}{2}(s+\epsilon^2)^{(n-3)/2}\\
-&=\frac{\mu(s,T^k)(n-1)}{2(s+\epsilon^2)}
-=\frac{\mu(s,T^k)(n-1)}{2q_\epsilon^2}.
-\end{aligned}
-$$
-La dérivée par rapport à la température est également
-$$
-\frac{\partial\mu}{\partial T}=-\alpha\mu.
-$$
-Ainsi, pour des variations simultanées $\tau$ de la température et $h$ de
-$w$, la variation de viscosité serait
-$$
-D\mu(T,w)[\tau,h]
-=-\alpha\mu\,\tau
-+\frac{\mu(n-1)}{q_\epsilon^2}\nabla w\cdot\nabla h.
-$$
-Dans les fichiers `.edp`, la température est toutefois figée pendant
-l'étape de Newton en $w$; seul le second terme intervient dans son
-Jacobien. Pour
-$F(w)=\mu(T^k,\nabla w)\nabla w$, la dérivée directionnelle dans la
-direction $h$ est donc
-$$
-DF(w^k)[h]
-=\mu_k\nabla h
-+\frac{\mu_k(n-1)}{q_k^2}
-(\nabla w^k\cdot\nabla h)\nabla w^k,
-$$
-où $q_k=\sqrt{|\nabla w^k|^2+\epsilon^2}$ et
-$\mu_k=\mu(T^k,\nabla w^k)$. Le problème faible de Newton est
-$$
-\begin{aligned}
-&\int_\Omega \mu_k\nabla h\cdot\nabla\varphi
+&\int_\Omega\mu_k\nabla h\cdot\nabla v
 +\int_\Omega\frac{\mu_k(n-1)}{q_k^2}
-(\nabla w^k\cdot\nabla h)(\nabla w^k\cdot\nabla\varphi)\\
-&=\beta\int_\Omega\varphi
--\int_\Omega\mu_k\nabla w^k\cdot\nabla\varphi,
-\qquad \forall\varphi\in H_0^1(\Omega).
+(\nabla w^k\cdot\nabla h)(\nabla w^k\cdot\nabla v)\\
+&=\beta\int_\Omega v
+-\int_\Omega\mu_k\nabla w^k\cdot\nabla v,
+\qquad w^{k+1}=w^k+h.
 \end{aligned}
 $$
-Après $w^{k+1}=w^k+h$, la viscosité est réévaluée avec $w^{k+1}$ et $T^k$,
-puis la température est mise à jour en résolvant
-$$
-\int_\Omega\nabla T^{k+1}\cdot\nabla v
--\int_\Omega\frac{\mu(T^k,\nabla w^{k+1})}{k}
-|\nabla w^{k+1}|^2v
--\int_{C_2}\mathrm{flux}_{C_2}v=0.
-$$
-Les conditions imposées sont $T^{k+1}=0$ sur $C_1$,
-$T^{k+1}=100$ sur $D$ et $\mathrm{flux}_{C_2}=0$ sur $C_2$.
-La température mise à jour est ensuite utilisée dans l'étape de Newton suivante. La méthode est ainsi une itération par blocs : la dérivée de $\mu$ par rapport à $T$ n'intervient pas dans le Jacobien de Newton en $w$, car $T$ est maintenue fixe pendant cette étape.
+Le dénominateur `|∇w|² + epsilon²` dans le code est exactement `q_k²`.
+Après la correction de vitesse, le code résout le problème linéaire en
+température, puis réutilise cette température dans l’itération de Newton
+suivante. Il s’agit d’une méthode par blocs, et non d’un Newton monolithique
+sur `(w,T)` : la dérivée de `μ` par rapport à `T` n’est pas incluse dans
+le jacobien en `w`.
 
-## Paramètres et autres formules de `methode_newton.edp`
+### Paramètres et comportement des variantes couplées
 
-Le domaine numérique est délimité par les arcs du cercle unité
-$$
-C_1:\ (x,y)=(\cos t,\sin t),\quad 0\le t\le\pi,
-\qquad
-C_2:\ (x,y)=(\cos t,\sin t),\quad \pi\le t\le2\pi,
-$$
-et par le cercle intérieur
-$$
-D:\ (x,y)=(0.3+0.5\cos t,\ 0.5\sin t),\quad 0\le t\le2\pi.
-$$
-Le maillage est construit par `buildmesh(C1(25)+C2(25)+D(-30))` avec des éléments finis $P_1$. La correction vérifie $h=0$ sur $C_1$, $C_2$ et $D$; l'itération initiale est $w^0=0$.
+- `Pb_couple/probleme_coup_sans_cont.edp` : point fixe, `n = 0.1`,
+  `alpha` de `0` à `0.2` par pas de `0.01`. Le script conserve `w` et `T`
+  entre les valeurs successives de `alpha` ; malgré son nom, il effectue
+  donc une continuation en `alpha`.
+- `Pb_couple/probleme_coup_newton_sans_cont.edp` : Newton, `n = 0.2`,
+  `alpha` de `0` à `0.04` par pas de `0.001`. `w`, `T` et `TNext` sont
+  remis à zéro à chaque valeur d’alpha : il n’y a pas de continuation.
+- `Pb_couple_cont/probleme_coup_pf_cont.edp` : point fixe, `n = 0.2`,
+  `alpha` de `0` à `0.2` par pas de `0.001`, avec réutilisation de l’état
+  précédent.
+- `Pb_couple_cont/probleme_coup_newton_cont.edp` : Newton, `n = 0.2`,
+  `alpha` de `0` à `0.04` par pas de `0.001`, avec réutilisation de
+  `(w,T)` entre les valeurs successives.
 
-Le critère d'arrêt du code est la norme $L^2$ de la correction :
-$$
-\|h\|_{L^2(\Omega)}
-=\left(\int_\Omega h^2\right)^{1/2}<10^{-6},
-$$
-avec au plus $50$ itérations de Newton. Les paramètres `tolerance` et `maxIterations` déclarés pour la méthode du point fixe ne sont pas utilisés par cette boucle.
+Les paramètres des scripts dits « sans continuation » ne sont pas identiques
+entre point fixe et Newton ; ces fichiers ne constituent donc pas une
+comparaison à paramètres strictement égaux. Le notebook indique que le point
+fixe est plus robuste mais lent lorsque `alpha` augmente, et que Newton peut
+échouer pour des valeurs d’alpha trop grandes.
 
-Pour la température, le code utilise $k=1$ et définit
-$$
-f=\frac{\mu}{k}|\nabla w|^2
-=\frac{\mu}{k}\left((\partial_x w)^2+(\partial_y w)^2\right).
-$$
-Il résout la formulation faible déjà donnée plus haut, avec $T=0$ sur $C_1$, $T=100$ sur $D$ et `fluxC2` nul sur $C_2$. Le champ `mu` est initialisé à $\mu_T$ et n'est pas recalculé après la résolution de $w$; cela correspond à la loi utilisée ici puisque $n=1$. Si $n$ est modifié, il faudra recalculer `mu` à partir de $w$ pour représenter la viscosité non linéaire dans $f$.
+## 6. Continuation et méthode hybride
 
-Enfin, si `fluxC2` désigne le flux normal sortant $\partial T/\partial n$, la formulation faible usuelle comporte $-\int_{C_2}\mathrm{fluxC2}\,v\,ds$. Le code assemble le terme avec un signe $+$; cela n'affecte pas le calcul présent car `fluxC2=0`.
+### Point fixe puis Newton
 
+`Pb_couple_pf_puis_newton/probleme_coup_pf_puis_n_cont.edp` combine les
+deux algorithmes pour `n = 0.4`. Pour chaque valeur d’alpha, il commence par
+des itérations de point fixe jusqu’aux tolérances définies dans ce bloc, puis
+passe à Newton en prenant le résultat obtenu comme point de départ. Après
+chaque correction de vitesse de Newton, il recalcule la température.
+L’alpha commence à `0.015` et augmente de `0.001`, avec réutilisation de
+l’état d’une valeur à la suivante. La tolérance du point fixe est `10^-2` ;
+celle de Newton est `10^-6`.
 
-Dans le code, la loi de viscosité est régularisée pour éviter une singularité lorsque $\nabla w=0$. En posant $s=|\nabla w|^2$ et $q_\epsilon=\sqrt{s+\epsilon^2}$, elle devient
+Le notebook décrit cette approche comme un moyen de profiter de la robustesse
+du point fixe avant la convergence plus rapide de Newton. Il signale aussi
+qu’elle ne permet pas d’atteindre tous les couples `(n, alpha)` essayés.
+
+### Continuation adaptative en alpha (ancienne expérience)
+
+`Old/Pb_couple_cont_exploration/probleme_coup_newton_cont_expl.edp` fait
+une continuation de Newton avec `n = 0.6`, de `alpha = 0` à `0.2`.
+Le pas commence à `0.005` et ne descend pas sous `10^-5`. Avant chaque essai,
+le script limite la variation estimée de viscosité par
 $$
-\mu_\epsilon(s)=\mu_T q_\epsilon^{\,n-1}
-=\mu_T(s+\epsilon^2)^{(n-1)/2}.
+\Delta\alpha\,\max_\Omega|T-T_0|\leq\log(1.5).
 $$
-Sa dérivée par rapport à $s$ est
+Si Newton échoue ou si les erreurs augmentent quatre fois de suite, il
+restaure le dernier état accepté et divise le pas par `1.5`. Il arrête la
+continuation si l’échec persiste au pas minimal. Ce mécanisme de rejet et de
+reprise est la différence principale avec les balayages d’alpha à pas fixe.
+
+`Old/Pb_couple_cont_exploration/probleme_coup_pf_cont_expl.edp` est une
+version point fixe à `n = 0.1`, avec `alpha` de `0` à `0.2` par pas de
+`0.01`; elle conserve l’état entre les valeurs successives.
+
+### Continuation en beta (ancienne expérience)
+
+`Old/Pb_couple_incrément_beta/probleme_coup_newton_incr_beta.edp` fixe
+`alpha = 0.1` et `n = 0.9`, puis fait varier le chargement :
 $$
-\begin{aligned}
-\mu_\epsilon'(s)
-&=\frac{d}{ds}\left[\mu_T(s+\epsilon^2)^{(n-1)/2}\right]\\
-&=\frac{\mu_T(n-1)}{2}(s+\epsilon^2)^{(n-3)/2}\\
-&=\frac{\mu_T(n-1)}{2}q_\epsilon^{\,n-3}.
-\end{aligned}
+\beta_i=0.5\,i,\qquad i=0,\ldots,400,
 $$
+soit de `0` à `200`. Chaque résolution de Newton utilise l’état de la valeur
+précédente de `beta`. L’équation de vitesse et son jacobien sont ceux de la
+section Newton couplé ; la température est réactualisée à chaque itération.
+Ce balayage progressif est une continuation en chargement, distincte de la
+continuation en alpha.
+
+La section « Movie » du README décrit des utilitaires de visualisation, et
+non une autre formulation du problème ; elle n’ajoute donc pas de formule
+à expliquer ici.
